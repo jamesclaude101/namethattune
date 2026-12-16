@@ -1,30 +1,32 @@
 "use strict";
 
 const engine = require("../shared/engine");
-const store = require("../shared/store");
-const { json, fail, body, loadRoom, asHost, handler } = require("../shared/http");
+const { json, bearer, body, changeRoom, handler } = require("../shared/http");
 
 module.exports = handler(async function (context, req) {
-  const room = await loadRoom(context, req);
-  if (!room) return;
-  if (!asHost(context, req, room)) return;
-
-  // the host may change the settings right up until the round starts
+  const tok = bearer(req);
   const incoming = body(req);
-  if (incoming && (incoming.eras || incoming.questionCount || incoming.clockSeconds)) {
-    const settings = engine.normaliseSettings({
-      eras: incoming.eras || room.eras,
-      questionCount: incoming.questionCount || room.questionCount,
-      clockSeconds: incoming.clockSeconds || room.clockSeconds
-    });
-    room.eras = settings.eras;
-    room.questionCount = settings.questionCount;
-    room.clockSeconds = settings.clockSeconds;
-  }
 
-  const result = engine.startRound(room);
-  if (result.error) return fail(context, result.status, result.error);
+  const done = await changeRoom(context, req, function (room) {
+    if (tok !== room.hostToken) return { fail: [403, "Only the host screen can do that."] };
 
-  await store.put(room);
-  json(context, 200, engine.publicView(room));
+    // the host may change the settings right up until the round starts
+    if (incoming && (incoming.eras || incoming.questionCount || incoming.clockSeconds)) {
+      const settings = engine.normaliseSettings({
+        eras: incoming.eras || room.eras,
+        questionCount: incoming.questionCount || room.questionCount,
+        clockSeconds: incoming.clockSeconds || room.clockSeconds
+      });
+      room.eras = settings.eras;
+      room.questionCount = settings.questionCount;
+      room.clockSeconds = settings.clockSeconds;
+    }
+
+    const result = engine.startRound(room);
+    if (result.error) return { fail: [result.status, result.error] };
+    return {};
+  });
+  if (!done) return;
+
+  json(context, 200, engine.publicView(done.room));
 });

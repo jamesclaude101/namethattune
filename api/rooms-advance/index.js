@@ -1,17 +1,19 @@
 "use strict";
 
 const engine = require("../shared/engine");
-const store = require("../shared/store");
-const { json, fail, loadRoom, asHost, handler } = require("../shared/http");
+const { json, bearer, changeRoom, handler } = require("../shared/http");
 
 module.exports = handler(async function (context, req) {
-  const room = await loadRoom(context, req);
-  if (!room) return;
-  if (!asHost(context, req, room)) return;
+  const tok = bearer(req);
 
-  const result = engine.advance(room);
-  if (result.error) return fail(context, result.status, result.error);
+  const done = await changeRoom(context, req, function (room) {
+    if (tok !== room.hostToken) return { fail: [403, "Only the host screen can do that."] };
 
-  await store.put(room);
-  json(context, 200, engine.publicView(room));
+    const result = engine.advance(room);
+    if (result.error) return { fail: [result.status, result.error] };
+    return {};
+  });
+  if (!done) return;
+
+  json(context, 200, engine.publicView(done.room));
 });

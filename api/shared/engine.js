@@ -9,7 +9,7 @@ const BANK = require("./bank.json");
 
 const ERAS = ["80s", "90s", "00s", "10s", "20s"];
 const CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; // no I, O, 0, 1
-const MAX_PLAYERS = 6;
+const MAX_PLAYERS = 20;
 const MAX_NAME = 14;
 const ROOM_TTL_SECONDS = 6 * 60 * 60;
 const GRACE_MS = 1200; // tolerance for network lag on a late answer
@@ -142,8 +142,18 @@ function newRoom(settingsInput) {
 function addPlayer(room, nameInput) {
   const name = String(nameInput || "").trim().slice(0, MAX_NAME);
   if (!name) return { error: "A name is required.", status: 400 };
-  if (room.phase !== "lobby") return { error: "That game has already started.", status: 409 };
-  if (room.players.length >= MAX_PLAYERS) return { error: "That room is full (6 players).", status: 409 };
+
+  // Latecomers drop straight into the round in progress. At a party someone
+  // is always still parking, and making them watch until the next round is a
+  // worse answer than letting them in on nil points. `answers` is keyed by
+  // question index, so a player who missed the first four simply has nothing
+  // recorded against them — no backfill, no zeros they did not earn.
+  if (room.phase === "final") {
+    return { error: "That game has finished. Ask the host to start a new one.", status: 409 };
+  }
+  if (room.players.length >= MAX_PLAYERS) {
+    return { error: "That room is full (" + MAX_PLAYERS + " players).", status: 409 };
+  }
 
   const taken = room.players.some((p) => p.name.toLowerCase() === name.toLowerCase());
   if (taken) return { error: "Someone in the room already took that name.", status: 409 };
@@ -156,6 +166,8 @@ function addPlayer(room, nameInput) {
     right: 0,
     streak: 0,
     best: 0,
+    // which question they walked in on; 0 means they were here from the start
+    joinedAtIndex: room.phase === "lobby" ? 0 : room.index + 1,
     answers: {}
   };
   room.players.push(player);
@@ -278,7 +290,10 @@ function leaderboard(room) {
   return room.players
     .slice()
     .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name))
-    .map((p, i) => ({ rank: i + 1, id: p.id, name: p.name, score: p.score, right: p.right, best: p.best }));
+    .map((p, i) => ({
+      rank: i + 1, id: p.id, name: p.name, score: p.score,
+      right: p.right, best: p.best, joinedAtIndex: p.joinedAtIndex || 0
+    }));
 }
 
 /**
@@ -307,6 +322,7 @@ function publicView(room, viewerId) {
         name: p.name,
         score: p.score,
         streak: p.streak,
+        joinedAtIndex: p.joinedAtIndex || 0,
         answered: a !== undefined,
         // what they picked stays private until the reveal
         lastCorrect: revealing && a ? a.correct : null,

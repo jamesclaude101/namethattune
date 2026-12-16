@@ -1,22 +1,27 @@
 "use strict";
 
 const engine = require("../shared/engine");
-const store = require("../shared/store");
-const { json, fail, body, loadRoom, handler } = require("../shared/http");
+const { json, body, changeRoom, handler } = require("../shared/http");
 
 module.exports = handler(async function (context, req) {
-  const room = await loadRoom(context, req);
-  if (!room) return;
+  const name = body(req).name;
+  let joined = null;
 
-  const result = engine.addPlayer(room, body(req).name);
-  if (result.error) return fail(context, result.status, result.error);
-
-  await store.put(room);
+  // Twenty people scanning the same QR code land here within a second of each
+  // other. Without the conditional write the last one in would erase the
+  // players who joined while it was reading.
+  const done = await changeRoom(context, req, function (room) {
+    const result = engine.addPlayer(room, name);
+    if (result.error) return { fail: [result.status, result.error] };
+    joined = result.player; // a retry re-reads the room and re-assigns this
+    return {};
+  });
+  if (!done) return;
 
   json(context, 201, {
-    playerId: result.player.id,
-    playerToken: result.player.token,
-    name: result.player.name,
-    room: engine.publicView(room, result.player.id)
+    playerId: joined.id,
+    playerToken: joined.token,
+    name: joined.name,
+    room: engine.publicView(done.room, joined.id)
   });
 });

@@ -77,6 +77,47 @@ function asPlayer(context, req, room) {
   return player;
 }
 
+/**
+ * Validate the {code} in the route, then read-change-write that room under
+ * optimistic concurrency. `apply(room)` runs against a freshly read room on
+ * every attempt, so it re-checks its own preconditions after losing a race —
+ * an answer that arrives as the question closes is refused on the retry
+ * rather than applied to a question that has already been scored.
+ *
+ * It returns `{ fail: [status, message] }` to refuse, `{ noWrite: true }` when
+ * it changed nothing, or anything else to commit. Resolves to `{ room,
+ * outcome }`, or null once it has already answered the request.
+ */
+async function changeRoom(context, req, apply) {
+  const code = normaliseCode(req.params && req.params.code);
+  if (!/^[A-Z0-9]{4}$/.test(code)) {
+    fail(context, 400, "That room code does not look right.");
+    return null;
+  }
+
+  let result;
+  try {
+    result = await store.mutate(code, apply);
+  } catch (err) {
+    if (err && err.busy) {
+      fail(context, 503, "That room is busy right now. Try again.");
+      return null;
+    }
+    throw err;
+  }
+
+  if (!result.room) {
+    fail(context, 404, "No game with that code. It may have expired.");
+    return null;
+  }
+  const outcome = result.outcome;
+  if (outcome && outcome.fail) {
+    fail(context, outcome.fail[0], outcome.fail[1]);
+    return null;
+  }
+  return { room: result.room, outcome: outcome || {} };
+}
+
 function body(req) {
   if (!req.body) return {};
   if (typeof req.body === "string") {
@@ -101,4 +142,4 @@ function handler(fn) {
   };
 }
 
-module.exports = { json, fail, bearer, body, loadRoom, asHost, asPlayer, handler, normaliseCode };
+module.exports = { json, fail, bearer, body, loadRoom, changeRoom, asHost, asPlayer, handler, normaliseCode };
