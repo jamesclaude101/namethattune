@@ -82,7 +82,8 @@
   <section class="pane">
     <p class="eyebrow center">Join at</p>
     <p class="joinurl" data-slot="joinurl"></p>
-    <p class="eyebrow center">with the code</p>
+    <div class="qrwrap" data-slot="qr"></div>
+    <p class="eyebrow center">or type the code</p>
     <p class="roomcode" data-slot="code"></p>
     <div class="roster" data-slot="roster"></div>
     <button class="btn" data-action="start">Start the round</button>
@@ -217,6 +218,7 @@
   </section>
 </template>
 
+<script src="qr.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

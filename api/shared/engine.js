@@ -310,6 +310,7 @@ function publicView(room, viewerId) {
     index: room.index,
     total: room.questions.length || room.questionCount,
     clockSeconds: room.clockSeconds,
+    maxPlayers: MAX_PLAYERS, // the screen reads the cap from here, so it cannot drift
     eras: room.eras,
     serverNow: new Date().toISOString(),
     questionStartedAt: room.questionStartedAt,

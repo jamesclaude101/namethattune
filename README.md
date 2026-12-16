@@ -1,6 +1,6 @@
 # Name That Tune
 
-Lyrics trivia from 1985 to now. One screen hosts, up to six phones play, the
+Lyrics trivia from 1985 to now. One screen hosts, up to twenty phones play, the
 fastest correct answer wins the question.
 
 Live at **https://namethattune.checkthislist.com**
@@ -59,7 +59,7 @@ ids, duplicate prompts, repeated choices and bad metadata.
 
 **No audio.** The questions paraphrase lyrics rather than quoting them, and
 nothing is streamed. That keeps the game clear of music licensing entirely, and
-sidesteps synchronising playback across six phones. The trade-off is real: the
+sidesteps synchronising playback across twenty phones. The trade-off is real: the
 name promises audio the game does not deliver.
 
 ## Deploying

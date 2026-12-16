@@ -43,7 +43,7 @@ No auth. Useful as a smoke test after deploying.
   "bankVersion": 2,
   "questions": 77,
   "eras": ["80s", "90s", "00s", "10s", "20s"],
-  "maxPlayers": 6,
+  "maxPlayers": 20,
   "persistence": "cosmos"
 }
 ```

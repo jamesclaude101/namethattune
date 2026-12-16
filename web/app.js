@@ -349,13 +349,38 @@ function renderHostSetup() {
   return node;
 }
 
+/** The cap comes from the server, so raising it there is enough. */
+function roomCap() {
+  return (S.room && S.room.maxPlayers) || 20;
+}
+
+/** qr.js is a separate file; if it failed to load the lobby still works. */
+function global_QR() {
+  return typeof window !== "undefined" && window.QR ? window.QR : null;
+}
+
 function renderHostLobby() {
   var node = tpl("host-lobby");
   var origin = location.origin + location.pathname.replace(/index\.html$/, "");
   text(node, "joinurl", origin.replace(/^https?:\/\//, "").replace(/\/$/, ""));
   text(node, "code", S.room.code);
 
+  // The link carries the room code, so a scan lands on the join screen with
+  // the code already in it and the player only types a name. Twenty people
+  // typing a domain by hand is the slowest part of starting a game.
+  var qr = slot(node, "qr");
+  if (S.mode === "host" && global_QR()) {
+    try {
+      qr.appendChild(global_QR().svg(origin + "?c=" + S.room.code, { label: "Scan to join room " + S.room.code }));
+    } catch (err) {
+      qr.remove(); // the code and the link are still on screen
+    }
+  } else {
+    qr.remove();
+  }
+
   var roster = slot(node, "roster");
+  roster.classList.toggle("dense", S.room.players.length > 10);
   if (!S.room.players.length) {
     roster.innerHTML = '<span class="empty">Waiting for the first phone…</span>';
   } else {
@@ -371,7 +396,7 @@ function renderHostLobby() {
   var btn = node.querySelector('[data-action="start"]');
   btn.disabled = S.room.players.length === 0;
   text(node, "lobbynote", S.room.players.length
-    ? S.room.players.length + " of 6 in. Start whenever."
+    ? S.room.players.length + " of " + roomCap() + " in. Start whenever."
     : "Nobody can score until somebody joins.");
 
   return node;
@@ -433,7 +458,7 @@ function renderHostReveal() {
     text(node, "meta", r.reveal.artist + " · " + r.reveal.year);
   }
 
-  slot(node, "board").appendChild(boardLines(r, { showDelta: true }));
+  fillBoard(node, r, { showDelta: true });
   text(node, "nextbtn", r.index + 1 >= r.total ? "Show the final scores" : "Next question");
   return node;
 }
@@ -442,7 +467,7 @@ function renderHostFinal() {
   var node = tpl("host-final");
   var board = S.room.leaderboard || [];
   text(node, "winner", board.length ? board[0].name + " takes it" : "Nobody scored");
-  slot(node, "board").appendChild(boardLines(S.room, { final: true }));
+  fillBoard(node, S.room, { final: true });
   return node;
 }
 
@@ -465,13 +490,14 @@ function renderPlayerWait() {
   var node = tpl("player-wait");
   text(node, "name", (S.room.you && S.room.you.name) || "");
   var roster = slot(node, "roster");
+  roster.classList.toggle("dense", S.room.players.length > 10);
   S.room.players.forEach(function (p) {
     var el = document.createElement("span");
     el.className = "who";
     el.textContent = p.name;
     roster.appendChild(el);
   });
-  text(node, "waitnote", S.room.players.length + " of 6 here. Watch the big screen.");
+  text(node, "waitnote", S.room.players.length + " of " + roomCap() + " here. Watch the big screen.");
   return node;
 }
 
@@ -536,7 +562,7 @@ function renderPlayerFinal() {
   text(node, "summary", mine
     ? mine.score.toLocaleString() + " points · " + mine.right + " right · best streak " + mine.best
     : "");
-  slot(node, "board").appendChild(boardLines(S.room, { final: true }));
+  fillBoard(node, S.room, { final: true });
   return node;
 }
 
@@ -569,9 +595,40 @@ function placeOf(room, id) {
   return 0;
 }
 
+/**
+ * Twenty names will not fit down one side of a television at host size, so
+ * past eight players the board goes to two columns and past fourteen it tucks
+ * the rows in. Everyone still appears: people want to find themselves on the
+ * screen, and a top-five with "and 15 others" is the version nobody likes.
+ */
+function fillBoard(node, room, opts) {
+  var el = slot(node, "board");
+  var o = opts || {};
+  var n = (room.leaderboard || room.players || []).length;
+
+  // Between questions the board is the smaller half of the screen, under the
+  // question and the four answers, so a full room is cut to the top of the
+  // table. Nobody is left guessing: every player's own score and place is on
+  // their phone at the same moment. The final screen shows everyone.
+  var limit = (!o.final && n > 6) ? 6 : 0;
+
+  var shown = limit || n;
+  el.classList.toggle("two", shown > 4);
+  el.classList.toggle("tight", shown > 14);
+  el.appendChild(boardLines(room, Object.assign({}, o, { limit: limit })));
+
+  if (limit && n > limit) {
+    var rest = document.createElement("p");
+    rest.className = "note rest";
+    rest.textContent = "and " + (n - limit) + " more — check your phone for your place";
+    el.appendChild(rest);
+  }
+}
+
 function boardLines(room, opts) {
   var frag = document.createDocumentFragment();
   var rows = ranked(room);
+  if (opts && opts.limit) rows = rows.slice(0, opts.limit);
   var byId = {};
   room.players.forEach(function (p) { byId[p.id] = p; });
 

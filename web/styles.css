@@ -215,8 +215,24 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
   font-size: clamp(18px, 4vw, 30px);
   color: var(--gold);
   margin: 0;
+  text-align: center;
   word-break: break-all;
 }
+/* The scan target. White plate and quiet zone are not decoration: a code on
+   a dark background, or with no margin, is one a phone camera will not read. */
+.qrwrap { display: flex; justify-content: center; }
+.qrwrap svg {
+  width: clamp(150px, 42vw, 210px);
+  height: auto;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+.view.host .qrwrap svg { width: clamp(220px, 23vw, 310px); }
+@media (max-height: 840px) {
+  .view.host .qrwrap svg { width: clamp(180px, 18vw, 240px); }
+}
+
 .roomcode {
   font-family: var(--display);
   font-size: clamp(72px, 24vw, 200px);
@@ -351,6 +367,32 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
 .board .line.lead { border-color: var(--gold); }
 .board .line.me { border-color: var(--hot); }
 .view.host .board.big .line { padding: 16px 20px; font-size: 22px; }
+
+/* a full room on a television */
+.board.two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+.view.host .board.two.big .line { padding: 11px 15px; font-size: 19px; }
+.view.host .board.tight.big .line { padding: 8px 12px; font-size: 17px; }
+.board.tight .line .delta { font-size: 12px; }
+.board .note.rest { grid-column: 1 / -1; margin: 2px 0 0; text-align: center; }
+.roster.dense .who { font-size: 14px; padding: 7px 13px; }
+.view.host .roster.dense .who { font-size: 17px; padding: 8px 16px; }
+@media (max-width: 640px) {
+  .board.two { grid-template-columns: 1fr; }
+}
+
+/*
+ * A tab cast to a television is only as tall as the laptop driving it, and a
+ * 1366x768 screen leaves about 700px once Chrome has taken its share. Pull
+ * the host screen in rather than let the board fall off the bottom.
+ */
+@media (max-height: 840px) {
+  .view.host .pane { gap: 12px; padding: 16px 20px; }
+  .view.host .ans { min-height: 86px; font-size: clamp(17px, 1.9vw, 23px); }
+  .view.host .board.big .line { padding: 10px 14px; font-size: 19px; }
+  .view.host .board.two.big .line { padding: 8px 12px; font-size: 17px; }
+  .view.host .board.tight.big .line { padding: 6px 10px; font-size: 16px; }
+  .view.host .source { padding: 10px 14px; }
+}
 
 .winner { font-size: clamp(26px, 7vw, 48px); color: var(--gold); }
 
