@@ -106,6 +106,56 @@ async function call(method, path, payload) {
   return data;
 }
 
+/**
+ * Failures a phone should not have to care about: the room was too busy to
+ * write (503), a gateway hiccup while the API scaled up (502/504), or the
+ * radio dropped the request on the floor. Twenty people tap at once, so these
+ * are normal, not exceptional. The alternative to retrying is a player who
+ * answered in time and is scored nothing.
+ *
+ * 409 is deliberately not in here. That is the server saying the question has
+ * closed or the answer is already in, and repeating it would not change that.
+ */
+function transient(err) {
+  return !err.status || err.status === 502 || err.status === 503 || err.status === 504;
+}
+
+async function callRetrying(method, path, payload, tries) {
+  for (var attempt = 1; ; attempt++) {
+    try {
+      return await call(method, path, payload);
+    } catch (err) {
+      if (attempt >= tries || !transient(err)) throw err;
+      await sleep(100 * attempt + Math.random() * 200);
+    }
+  }
+}
+
+function sleep(ms) {
+  return new Promise(function (resolve) { setTimeout(resolve, ms); });
+}
+
+/* ------------------------------------------------------------- wake lock */
+
+var wakeLock = null;
+
+/**
+ * The tablet or laptop casting to the TV will dim and sleep part way through
+ * a round otherwise, and on this design that costs more than the picture —
+ * the host screen is a poll as well as a display. Supported in Chrome, Edge
+ * and Safari 16.4 and up; everywhere else this quietly does nothing and the
+ * host has to keep their own screen awake.
+ */
+async function holdScreenAwake() {
+  if (!("wakeLock" in navigator) || wakeLock) return;
+  try {
+    wakeLock = await navigator.wakeLock.request("screen");
+    wakeLock.addEventListener("release", function () { wakeLock = null; });
+  } catch (err) {
+    wakeLock = null; // refused, or the tab was hidden — nothing worth saying
+  }
+}
+
 /* ----------------------------------------------------------------- clocks */
 
 function msLeft() {
@@ -137,11 +187,18 @@ function stopClock() {
 
 /* ------------------------------------------------------------------ polls */
 
+/**
+ * Jittered, because twenty phones that joined off the same QR code within a
+ * few seconds of each other will otherwise poll in near lockstep for the rest
+ * of the night and arrive as a spike every time.
+ */
 function pollDelay() {
-  if (!S.room) return 1200;
-  if (S.room.phase === "question") return S.mode === "host" ? 600 : 900;
-  if (S.room.phase === "final") return 4000;
-  return 1200;
+  var base = 1200;
+  if (S.room) {
+    if (S.room.phase === "question") base = S.mode === "host" ? 600 : 1100;
+    else if (S.room.phase === "final") base = 4000;
+  }
+  return base + Math.random() * base * 0.25;
 }
 
 function stopPolling() {
@@ -611,6 +668,7 @@ async function createRoom() {
     S.code = out.code;
     S.hostToken = out.hostToken;
     S.mode = "host";
+    holdScreenAwake(); // still inside the click that opened the room
     save();
     applyRoom(out.room);
     schedulePoll();
@@ -689,10 +747,10 @@ async function sendAnswer(choiceIndex) {
   render();
 
   try {
-    await call("POST", "/rooms/" + S.code + "/answers", {
+    await callRetrying("POST", "/rooms/" + S.code + "/answers", {
       questionIndex: S.room.index,
       choiceIndex: choiceIndex
-    });
+    }, 5);
   } catch (err) {
     if (err.status === 409) {
       // question closed under us, or we already answered — the next poll sorts it out
@@ -771,7 +829,10 @@ document.addEventListener("keydown", function (e) {
 
 // a backgrounded phone stops polling; catch up the moment it comes back
 document.addEventListener("visibilitychange", function () {
-  if (!document.hidden && S.code) poll();
+  if (document.hidden || !S.code) return;
+  poll();
+  // a wake lock does not survive the tab being hidden, so take it again
+  if (S.mode === "host") holdScreenAwake();
 });
 
 /* ------------------------------------------------------------------- boot */
@@ -779,6 +840,11 @@ document.addEventListener("visibilitychange", function () {
 (function boot() {
   var params = new URLSearchParams(location.search);
   var invited = (params.get("c") || "").trim().toUpperCase();
+
+  // Wake the API up while the first person is still reading the screen. On
+  // consumption hosting a cold start costs seconds, and the one moment it is
+  // guaranteed to be cold is twenty people scanning the code at once.
+  fetch(API + "/health").catch(function () {});
 
   var saved = restore();
   if (saved && saved.code && (saved.hostToken || saved.playerToken)) {
@@ -789,6 +855,7 @@ document.addEventListener("visibilitychange", function () {
     S.playerId = saved.playerId;
     render();
     poll();
+    if (S.mode === "host") holdScreenAwake();
     return;
   }
 

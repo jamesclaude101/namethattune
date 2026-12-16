@@ -7,6 +7,7 @@
  */
 
 const DB_NAME = process.env.COSMOS_DATABASE || "namethattune";
+const ATTEMPTS = 18; // enough for a full room to serialise through one document
 const CONTAINER_NAME = process.env.COSMOS_CONTAINER || "rooms";
 
 let containerPromise = null;
@@ -68,6 +69,19 @@ function wait(ms) {
 }
 
 /**
+ * Twenty phones answering at once serialise through one document, and a read
+ * plus a conditional write is roughly 60ms, so the unluckiest writer has to
+ * survive well over a second of losing. Full jitter — a random wait anywhere
+ * up to the ceiling rather than a fixed step — is what stops the losers from
+ * re-colliding in the same order on every pass; a fixed backoff kept them in
+ * lockstep and ran a 19-player round out of attempts about one answer in ten.
+ */
+function backoff(attempt) {
+  const ceiling = Math.min(220, 15 * Math.pow(1.6, attempt));
+  return Math.floor(Math.random() * ceiling);
+}
+
+/**
  * Read a room, change it, write it back — but only if nobody else wrote to it
  * in between.
  *
@@ -94,7 +108,7 @@ async function mutate(code, apply) {
     return { room, outcome };
   }
 
-  for (let attempt = 0; attempt < 8; attempt++) {
+  for (let attempt = 0; attempt < ATTEMPTS; attempt++) {
     const room = await get(code);
     if (!room) return { room: null, outcome: null };
 
@@ -109,9 +123,7 @@ async function mutate(code, apply) {
       return { room, outcome };
     } catch (err) {
       if (!isConflict(err)) throw err;
-      // Someone beat us to it. Back off a little, with jitter so a whole room
-      // full of phones does not line up and collide again on the same tick.
-      await wait(10 * (attempt + 1) + Math.floor(Math.random() * 30));
+      await wait(backoff(attempt));
     }
   }
 
