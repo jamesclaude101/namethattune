@@ -1,10 +1,10 @@
 {
-  "version": 3,
+  "version": 4,
   "note": "Source of truth for questions. 'answer' is the correct choice; 'wrong' holds the three distractors. Choice order is shuffled per room on the server, so order here never matters. Questions paraphrase lyrics rather than quoting them.",
   "questions": [
     {
       "id": "take-on-me",
-      "prompt": "In \u201cTake On Me,\u201d how long does a-ha say it will be before the singer is gone?",
+      "prompt": "In “Take On Me,” how long does a-ha say it will be before the singer is gone?",
       "answer": "A day or two",
       "wrong": [
         "A year or two",
@@ -19,14 +19,14 @@
     },
     {
       "id": "livin-prayer",
-      "prompt": "In \u201cLivin\u2019 on a Prayer,\u201d where does Gina work?",
+      "prompt": "In “Livin’ on a Prayer,” where does Gina work?",
       "answer": "A diner",
       "wrong": [
         "A laundromat",
         "The docks",
         "A record shop"
       ],
-      "song": "Livin\u2019 on a Prayer",
+      "song": "Livin’ on a Prayer",
       "artist": "Bon Jovi",
       "year": 1986,
       "era": "80s",
@@ -34,15 +34,15 @@
     },
     {
       "id": "sweet-child",
-      "prompt": "In \u201cSweet Child o\u2019 Mine,\u201d what does Axl Rose compare her eyes to?",
+      "prompt": "In “Sweet Child o’ Mine,” what does Axl Rose compare her eyes to?",
       "answer": "The blue skies",
       "wrong": [
         "A summer rain",
         "The morning sun",
         "A clear ocean"
       ],
-      "song": "Sweet Child o\u2019 Mine",
-      "artist": "Guns N\u2019 Roses",
+      "song": "Sweet Child o’ Mine",
+      "artist": "Guns N’ Roses",
       "year": 1987,
       "era": "80s",
       "difficulty": "medium"
@@ -64,14 +64,14 @@
     },
     {
       "id": "dont-you-forget",
-      "prompt": "\u201cDon\u2019t You (Forget About Me)\u201d closed out which 1985 movie?",
+      "prompt": "“Don’t You (Forget About Me)” closed out which 1985 movie?",
       "answer": "The Breakfast Club",
       "wrong": [
         "Pretty in Pink",
         "Sixteen Candles",
-        "Ferris Bueller\u2019s Day Off"
+        "Ferris Bueller’s Day Off"
       ],
-      "song": "Don\u2019t You (Forget About Me)",
+      "song": "Don’t You (Forget About Me)",
       "artist": "Simple Minds",
       "year": 1985,
       "era": "80s",
@@ -79,7 +79,7 @@
     },
     {
       "id": "fast-car",
-      "prompt": "In \u201cFast Car,\u201d what does Tracy Chapman want in return for the ride?",
+      "prompt": "In “Fast Car,” what does Tracy Chapman want in return for the ride?",
       "answer": "A ticket to anywhere",
       "wrong": [
         "A place to stay",
@@ -94,7 +94,7 @@
     },
     {
       "id": "compton",
-      "prompt": "Which member of N.W.A takes the first verse on \u201cStraight Outta Compton\u201d?",
+      "prompt": "Which member of N.W.A takes the first verse on “Straight Outta Compton”?",
       "answer": "Ice Cube",
       "wrong": [
         "Eazy-E",
@@ -109,7 +109,7 @@
     },
     {
       "id": "orinoco",
-      "prompt": "Enya\u2019s 1988 hit \u201cOrinoco Flow\u201d is better known by which phrase from its chorus?",
+      "prompt": "Enya’s 1988 hit “Orinoco Flow” is better known by which phrase from its chorus?",
       "answer": "Sail away",
       "wrong": [
         "Drift along",
@@ -124,7 +124,7 @@
     },
     {
       "id": "bad-video",
-      "prompt": "Who directed the 18-minute video for Michael Jackson\u2019s \u201cBad\u201d?",
+      "prompt": "Who directed the 18-minute video for Michael Jackson’s “Bad”?",
       "answer": "Martin Scorsese",
       "wrong": [
         "John Landis",
@@ -139,7 +139,7 @@
     },
     {
       "id": "walk-this-way",
-      "prompt": "Run-DMC remade \u201cWalk This Way\u201d in 1986 with which band?",
+      "prompt": "Run-DMC remade “Walk This Way” in 1986 with which band?",
       "answer": "Aerosmith",
       "wrong": [
         "Kiss",
@@ -154,7 +154,7 @@
     },
     {
       "id": "push-it",
-      "prompt": "Salt-N-Pepa\u2019s \u201cPush It\u201d was originally released as what?",
+      "prompt": "Salt-N-Pepa’s “Push It” was originally released as what?",
       "answer": "A B-side",
       "wrong": [
         "A radio-only edit",
@@ -169,7 +169,7 @@
     },
     {
       "id": "like-a-prayer",
-      "prompt": "Madonna lost a sponsorship deal with which company over the \u201cLike a Prayer\u201d video?",
+      "prompt": "Madonna lost a sponsorship deal with which company over the “Like a Prayer” video?",
       "answer": "Pepsi",
       "wrong": [
         "Coca-Cola",
@@ -184,7 +184,7 @@
     },
     {
       "id": "money-nothing",
-      "prompt": "In \u201cMoney for Nothing,\u201d which guest sings the \u201cI want my MTV\u201d line?",
+      "prompt": "In “Money for Nothing,” which guest sings the “I want my MTV” line?",
       "answer": "Sting",
       "wrong": [
         "Phil Collins",
@@ -199,7 +199,7 @@
     },
     {
       "id": "we-are-the-world",
-      "prompt": "\u201cWe Are the World\u201d was co-written by Michael Jackson and whom?",
+      "prompt": "“We Are the World” was co-written by Michael Jackson and whom?",
       "answer": "Lionel Richie",
       "wrong": [
         "Quincy Jones",
@@ -214,7 +214,7 @@
     },
     {
       "id": "final-countdown",
-      "prompt": "What instrument plays the famous opening riff of \u201cThe Final Countdown\u201d?",
+      "prompt": "What instrument plays the famous opening riff of “The Final Countdown”?",
       "answer": "A synthesizer",
       "wrong": [
         "An electric guitar",
@@ -229,14 +229,14 @@
     },
     {
       "id": "tommy-docks",
-      "prompt": "In \u201cLivin\u2019 on a Prayer,\u201d where did Tommy used to work?",
+      "prompt": "In “Livin’ on a Prayer,” where did Tommy used to work?",
       "answer": "On the docks",
       "wrong": [
         "At a garage",
         "In a mill",
         "On the railroad"
       ],
-      "song": "Livin\u2019 on a Prayer",
+      "song": "Livin’ on a Prayer",
       "artist": "Bon Jovi",
       "year": 1986,
       "era": "80s",
@@ -244,7 +244,7 @@
     },
     {
       "id": "raspberry-beret",
-      "prompt": "In \u201cRaspberry Beret,\u201d where did the girl work?",
+      "prompt": "In “Raspberry Beret,” where did the girl work?",
       "answer": "A five-and-dime",
       "wrong": [
         "A diner",
@@ -259,14 +259,14 @@
     },
     {
       "id": "papa-dont-preach",
-      "prompt": "In \u201cPapa Don\u2019t Preach,\u201d what has Madonna made up her mind to do?",
+      "prompt": "In “Papa Don’t Preach,” what has Madonna made up her mind to do?",
       "answer": "Keep her baby",
       "wrong": [
         "Leave home",
         "Get married",
         "Quit her job"
       ],
-      "song": "Papa Don\u2019t Preach",
+      "song": "Papa Don’t Preach",
       "artist": "Madonna",
       "year": 1986,
       "era": "80s",
@@ -274,10 +274,10 @@
     },
     {
       "id": "into-the-groove",
-      "prompt": "\u201cInto the Groove\u201d was tied to which 1985 Madonna film?",
+      "prompt": "“Into the Groove” was tied to which 1985 Madonna film?",
       "answer": "Desperately Seeking Susan",
       "wrong": [
-        "Who\u2019s That Girl",
+        "Who’s That Girl",
         "Shanghai Surprise",
         "Dick Tracy"
       ],
@@ -289,7 +289,7 @@
     },
     {
       "id": "smooth-criminal",
-      "prompt": "Who does Michael Jackson keep asking after in \u201cSmooth Criminal\u201d?",
+      "prompt": "Who does Michael Jackson keep asking after in “Smooth Criminal”?",
       "answer": "Annie",
       "wrong": [
         "Billie",
@@ -304,7 +304,7 @@
     },
     {
       "id": "joshua-tree",
-      "prompt": "\u201cWith or Without You\u201d comes from which U2 album?",
+      "prompt": "“With or Without You” comes from which U2 album?",
       "answer": "The Joshua Tree",
       "wrong": [
         "Achtung Baby",
@@ -319,7 +319,7 @@
     },
     {
       "id": "danger-zone",
-      "prompt": "\u201cDanger Zone\u201d was the signature song of which 1986 movie?",
+      "prompt": "“Danger Zone” was the signature song of which 1986 movie?",
       "answer": "Top Gun",
       "wrong": [
         "Days of Thunder",
@@ -349,7 +349,7 @@
     },
     {
       "id": "big-chair",
-      "prompt": "\u201cEverybody Wants to Rule the World\u201d comes from which Tears for Fears album?",
+      "prompt": "“Everybody Wants to Rule the World” comes from which Tears for Fears album?",
       "answer": "Songs from the Big Chair",
       "wrong": [
         "The Hurting",
@@ -364,7 +364,7 @@
     },
     {
       "id": "west-end-girls",
-      "prompt": "Which duo had a transatlantic number one with \u201cWest End Girls\u201d?",
+      "prompt": "Which duo had a transatlantic number one with “West End Girls”?",
       "answer": "Pet Shop Boys",
       "wrong": [
         "Erasure",
@@ -379,7 +379,7 @@
     },
     {
       "id": "addicted-love",
-      "prompt": "The \u201cAddicted to Love\u201d video is remembered for a backing band made up of what?",
+      "prompt": "The “Addicted to Love” video is remembered for a backing band made up of what?",
       "answer": "Identically dressed models",
       "wrong": [
         "Puppets",
@@ -394,7 +394,7 @@
     },
     {
       "id": "sledgehammer",
-      "prompt": "What animation technique drives the \u201cSledgehammer\u201d video?",
+      "prompt": "What animation technique drives the “Sledgehammer” video?",
       "answer": "Stop motion",
       "wrong": [
         "Rotoscoping",
@@ -409,7 +409,7 @@
     },
     {
       "id": "manic-monday",
-      "prompt": "Who wrote The Bangles\u2019 \u201cManic Monday\u201d under a pseudonym?",
+      "prompt": "Who wrote The Bangles’ “Manic Monday” under a pseudonym?",
       "answer": "Prince",
       "wrong": [
         "Michael Jackson",
@@ -424,7 +424,7 @@
     },
     {
       "id": "view-to-kill",
-      "prompt": "Which band recorded the James Bond theme \u201cA View to a Kill\u201d?",
+      "prompt": "Which band recorded the James Bond theme “A View to a Kill”?",
       "answer": "Duran Duran",
       "wrong": [
         "Spandau Ballet",
@@ -439,7 +439,7 @@
     },
     {
       "id": "paradise-city",
-      "prompt": "In \u201cParadise City,\u201d what is the grass like where Guns N\u2019 Roses want to go?",
+      "prompt": "In “Paradise City,” what is the grass like where Guns N’ Roses want to go?",
       "answer": "Green",
       "wrong": [
         "Dry",
@@ -447,14 +447,14 @@
         "Long gone"
       ],
       "song": "Paradise City",
-      "artist": "Guns N\u2019 Roses",
+      "artist": "Guns N’ Roses",
       "year": 1987,
       "era": "80s",
       "difficulty": "medium"
     },
     {
       "id": "bad-name",
-      "prompt": "In \u201cYou Give Love a Bad Name,\u201d where has Bon Jovi been shot?",
+      "prompt": "In “You Give Love a Bad Name,” where has Bon Jovi been shot?",
       "answer": "Through the heart",
       "wrong": [
         "In the back",
@@ -469,7 +469,7 @@
     },
     {
       "id": "wanted-dead",
-      "prompt": "In \u201cWanted Dead or Alive,\u201d what does Bon Jovi ride?",
+      "prompt": "In “Wanted Dead or Alive,” what does Bon Jovi ride?",
       "answer": "A steel horse",
       "wrong": [
         "A midnight train",
@@ -484,7 +484,7 @@
     },
     {
       "id": "here-i-go-again",
-      "prompt": "The \u201cHere I Go Again\u201d video is best remembered for someone doing what?",
+      "prompt": "The “Here I Go Again” video is best remembered for someone doing what?",
       "answer": "Cartwheeling across car hoods",
       "wrong": [
         "Walking on water",
@@ -514,14 +514,14 @@
     },
     {
       "id": "dont-worry-happy",
-      "prompt": "What is unusual about the recording of \u201cDon\u2019t Worry, Be Happy\u201d?",
+      "prompt": "What is unusual about the recording of “Don’t Worry, Be Happy”?",
       "answer": "There are no instruments on it",
       "wrong": [
         "It was recorded in one take",
         "It has no chorus",
         "It was recorded backwards"
       ],
-      "song": "Don\u2019t Worry, Be Happy",
+      "song": "Don’t Worry, Be Happy",
       "artist": "Bobby McFerrin",
       "year": 1988,
       "era": "80s",
@@ -551,7 +551,7 @@
         "LL Cool J",
         "Salt-N-Pepa"
       ],
-      "song": "Parents Just Don\u2019t Understand",
+      "song": "Parents Just Don’t Understand",
       "artist": "DJ Jazzy Jeff & The Fresh Prince",
       "year": 1988,
       "era": "80s",
@@ -559,12 +559,12 @@
     },
     {
       "id": "fight-the-power",
-      "prompt": "\u201cFight the Power\u201d was written for which Spike Lee film?",
+      "prompt": "“Fight the Power” was written for which Spike Lee film?",
       "answer": "Do the Right Thing",
       "wrong": [
         "Malcolm X",
-        "She\u2019s Gotta Have It",
-        "Mo\u2019 Better Blues"
+        "She’s Gotta Have It",
+        "Mo’ Better Blues"
       ],
       "song": "Fight the Power",
       "artist": "Public Enemy",
@@ -574,7 +574,7 @@
     },
     {
       "id": "love-shack",
-      "prompt": "Which two words are shouted near the end of \u201cLove Shack\u201d?",
+      "prompt": "Which two words are shouted near the end of “Love Shack”?",
       "answer": "Tin roof, rusted",
       "wrong": [
         "Hot plate, melted",
@@ -582,7 +582,7 @@
         "Screen door, slamming"
       ],
       "song": "Love Shack",
-      "artist": "The B-52\u2019s",
+      "artist": "The B-52’s",
       "year": 1989,
       "era": "80s",
       "difficulty": "medium"
@@ -604,7 +604,7 @@
     },
     {
       "id": "running-up-hill",
-      "prompt": "\u201cRunning Up That Hill\u201d shot back up the charts in 2022 thanks to which show?",
+      "prompt": "“Running Up That Hill” shot back up the charts in 2022 thanks to which show?",
       "answer": "Stranger Things",
       "wrong": [
         "Wednesday",
@@ -619,7 +619,7 @@
     },
     {
       "id": "rock-me-amadeus",
-      "prompt": "Which composer is the subject of \u201cRock Me Amadeus\u201d?",
+      "prompt": "Which composer is the subject of “Rock Me Amadeus”?",
       "answer": "Mozart",
       "wrong": [
         "Beethoven",
@@ -634,7 +634,7 @@
     },
     {
       "id": "la-bamba",
-      "prompt": "Los Lobos took \u201cLa Bamba\u201d to number one from the biopic of which singer?",
+      "prompt": "Los Lobos took “La Bamba” to number one from the biopic of which singer?",
       "answer": "Ritchie Valens",
       "wrong": [
         "Buddy Holly",
@@ -679,7 +679,7 @@
     },
     {
       "id": "lovesong",
-      "prompt": "Robert Smith wrote \u201cLovesong\u201d as a present for whom?",
+      "prompt": "Robert Smith wrote “Lovesong” as a present for whom?",
       "answer": "His wife",
       "wrong": [
         "His mother",
@@ -695,13 +695,13 @@
     {
       "id": "toms-diner",
       "prompt": "Which a cappella song was famously used while developing the MP3 format?",
-      "answer": "Tom\u2019s Diner",
+      "answer": "Tom’s Diner",
       "wrong": [
         "Luka",
-        "Don\u2019t Worry, Be Happy",
+        "Don’t Worry, Be Happy",
         "Bohemian Rhapsody"
       ],
-      "song": "Tom\u2019s Diner",
+      "song": "Tom’s Diner",
       "artist": "Suzanne Vega",
       "year": 1987,
       "era": "80s",
@@ -716,7 +716,7 @@
         "Men at Work",
         "Icehouse"
       ],
-      "song": "Don\u2019t Dream It\u2019s Over",
+      "song": "Don’t Dream It’s Over",
       "artist": "Crowded House",
       "year": 1986,
       "era": "80s",
@@ -754,7 +754,7 @@
     },
     {
       "id": "red-red-wine",
-      "prompt": "UB40\u2019s \u201cRed Red Wine\u201d is a cover of a song written by whom?",
+      "prompt": "UB40’s “Red Red Wine” is a cover of a song written by whom?",
       "answer": "Neil Diamond",
       "wrong": [
         "Bob Marley",
@@ -799,7 +799,7 @@
     },
     {
       "id": "teen-spirit",
-      "prompt": "In \u201cSmells Like Teen Spirit,\u201d what does Nirvana demand now that we\u2019re all here?",
+      "prompt": "In “Smells Like Teen Spirit,” what does Nirvana demand now that we’re all here?",
       "answer": "Entertain us",
       "wrong": [
         "Set us free",
@@ -814,14 +814,14 @@
     },
     {
       "id": "gangstas",
-      "prompt": "In \u201cGangsta\u2019s Paradise,\u201d who else thinks Coolio\u2019s mind is gone?",
+      "prompt": "In “Gangsta’s Paradise,” who else thinks Coolio’s mind is gone?",
       "answer": "His mama",
       "wrong": [
         "His lady",
         "His dad",
         "His pastor"
       ],
-      "song": "Gangsta\u2019s Paradise",
+      "song": "Gangsta’s Paradise",
       "artist": "Coolio",
       "year": 1995,
       "era": "90s",
@@ -829,7 +829,7 @@
     },
     {
       "id": "barbie-girl",
-      "prompt": "In \u201cBarbie Girl,\u201d where does Barbie want to go?",
+      "prompt": "In “Barbie Girl,” where does Barbie want to go?",
       "answer": "To a party",
       "wrong": [
         "To the beach",
@@ -859,7 +859,7 @@
     },
     {
       "id": "wonderwall",
-      "prompt": "In \u201cWonderwall,\u201d what does Oasis say she\u2019s going to be?",
+      "prompt": "In “Wonderwall,” what does Oasis say she’s going to be?",
       "answer": "The one that saves me",
       "wrong": [
         "The one that leaves me",
@@ -874,7 +874,7 @@
     },
     {
       "id": "bitter-sweet",
-      "prompt": "\u201cBitter Sweet Symphony\u201d sampled an orchestral cover of which Rolling Stones song?",
+      "prompt": "“Bitter Sweet Symphony” sampled an orchestral cover of which Rolling Stones song?",
       "answer": "The Last Time",
       "wrong": [
         "Paint It Black",
@@ -889,14 +889,14 @@
     },
     {
       "id": "where-its-at",
-      "prompt": "In \u201cWhere It\u2019s At,\u201d what two things does Beck have?",
+      "prompt": "In “Where It’s At,” what two things does Beck have?",
       "answer": "Two turntables and a microphone",
       "wrong": [
         "Two guitars and a bad attitude",
         "Two left feet and a plan",
         "Two tickets and nowhere to be"
       ],
-      "song": "Where It\u2019s At",
+      "song": "Where It’s At",
       "artist": "Beck",
       "year": 1996,
       "era": "90s",
@@ -904,7 +904,7 @@
     },
     {
       "id": "torn",
-      "prompt": "\u201cTorn\u201d was a 1997 smash for Natalie Imbruglia, but which band recorded it first?",
+      "prompt": "“Torn” was a 1997 smash for Natalie Imbruglia, but which band recorded it first?",
       "answer": "Ednaswap",
       "wrong": [
         "Letters to Cleo",
@@ -919,7 +919,7 @@
     },
     {
       "id": "killing-softly",
-      "prompt": "The Fugees\u2019 \u201cKilling Me Softly\u201d is a cover of a hit by whom?",
+      "prompt": "The Fugees’ “Killing Me Softly” is a cover of a hit by whom?",
       "answer": "Roberta Flack",
       "wrong": [
         "Diana Ross",
@@ -934,7 +934,7 @@
     },
     {
       "id": "zombie",
-      "prompt": "In \u201cZombie,\u201d which year does Dolores O\u2019Riordan name?",
+      "prompt": "In “Zombie,” which year does Dolores O’Riordan name?",
       "answer": "1916",
       "wrong": [
         "1969",
@@ -949,7 +949,7 @@
     },
     {
       "id": "no-diggity",
-      "prompt": "Blackstreet says there\u2019s no diggity, and no what?",
+      "prompt": "Blackstreet says there’s no diggity, and no what?",
       "answer": "Doubt",
       "wrong": [
         "Limit",
@@ -964,7 +964,7 @@
     },
     {
       "id": "ironic",
-      "prompt": "In \u201cIronic,\u201d how many spoons does Alanis Morissette find when all she needs is a knife?",
+      "prompt": "In “Ironic,” how many spoons does Alanis Morissette find when all she needs is a knife?",
       "answer": "Ten thousand",
       "wrong": [
         "A hundred",
@@ -979,14 +979,14 @@
     },
     {
       "id": "whats-up",
-      "prompt": "4 Non Blondes\u2019 song is titled \u201cWhat\u2019s Up?\u201d \u2014 but what does the chorus actually scream?",
-      "answer": "What\u2019s going on",
+      "prompt": "4 Non Blondes’ song is titled “What’s Up?” — but what does the chorus actually scream?",
+      "answer": "What’s going on",
       "wrong": [
-        "What\u2019s up",
-        "What\u2019s the point",
+        "What’s up",
+        "What’s the point",
         "What now"
       ],
-      "song": "What\u2019s Up?",
+      "song": "What’s Up?",
       "artist": "4 Non Blondes",
       "year": 1992,
       "era": "90s",
@@ -994,7 +994,7 @@
     },
     {
       "id": "jump-around",
-      "prompt": "In \u201cJump Around,\u201d what does House of Pain do before they begin?",
+      "prompt": "In “Jump Around,” what does House of Pain do before they begin?",
       "answer": "Pack it up and pack it in",
       "wrong": [
         "Turn it up and tune it out",
@@ -1009,7 +1009,7 @@
     },
     {
       "id": "mmmbop",
-      "prompt": "Which of these is NOT one of the Hanson brothers behind \u201cMMMBop\u201d?",
+      "prompt": "Which of these is NOT one of the Hanson brothers behind “MMMBop”?",
       "answer": "Jordan",
       "wrong": [
         "Taylor",
@@ -1024,7 +1024,7 @@
     },
     {
       "id": "macarena",
-      "prompt": "The duo behind \u201cMacarena\u201d came from which country?",
+      "prompt": "The duo behind “Macarena” came from which country?",
       "answer": "Spain",
       "wrong": [
         "Mexico",
@@ -1032,14 +1032,14 @@
         "Puerto Rico"
       ],
       "song": "Macarena",
-      "artist": "Los del R\u00edo",
+      "artist": "Los del Río",
       "year": 1993,
       "era": "90s",
       "difficulty": "hard"
     },
     {
       "id": "vogue",
-      "prompt": "In \u201cVogue,\u201d what does Madonna tell you to do when nothing can save you?",
+      "prompt": "In “Vogue,” what does Madonna tell you to do when nothing can save you?",
       "answer": "Strike a pose",
       "wrong": [
         "Dance alone",
@@ -1054,7 +1054,7 @@
     },
     {
       "id": "nothing-compares",
-      "prompt": "Who wrote \u201cNothing Compares 2 U,\u201d the song Sin\u00e9ad O\u2019Connor took to number one?",
+      "prompt": "Who wrote “Nothing Compares 2 U,” the song Sinéad O’Connor took to number one?",
       "answer": "Prince",
       "wrong": [
         "Elton John",
@@ -1062,21 +1062,21 @@
         "Van Morrison"
       ],
       "song": "Nothing Compares 2 U",
-      "artist": "Sin\u00e9ad O\u2019Connor",
+      "artist": "Sinéad O’Connor",
       "year": 1990,
       "era": "90s",
       "difficulty": "medium"
     },
     {
       "id": "cant-touch-this",
-      "prompt": "\u201cU Can\u2019t Touch This\u201d is built on which Rick James song?",
+      "prompt": "“U Can’t Touch This” is built on which Rick James song?",
       "answer": "Super Freak",
       "wrong": [
         "Give It to Me Baby",
         "Mary Jane",
         "Cold Blooded"
       ],
-      "song": "U Can\u2019t Touch This",
+      "song": "U Can’t Touch This",
       "artist": "MC Hammer",
       "year": 1990,
       "era": "90s",
@@ -1084,12 +1084,12 @@
     },
     {
       "id": "ice-ice-baby",
-      "prompt": "The bassline in \u201cIce Ice Baby\u201d is lifted from which song?",
+      "prompt": "The bassline in “Ice Ice Baby” is lifted from which song?",
       "answer": "Under Pressure",
       "wrong": [
         "Another One Bites the Dust",
         "Billie Jean",
-        "Let\u2019s Dance"
+        "Let’s Dance"
       ],
       "song": "Ice Ice Baby",
       "artist": "Vanilla Ice",
@@ -1099,7 +1099,7 @@
     },
     {
       "id": "losing-religion",
-      "prompt": "Which instrument carries the main riff of \u201cLosing My Religion\u201d?",
+      "prompt": "Which instrument carries the main riff of “Losing My Religion”?",
       "answer": "A mandolin",
       "wrong": [
         "A banjo",
@@ -1114,7 +1114,7 @@
     },
     {
       "id": "man-on-moon",
-      "prompt": "R.E.M.\u2019s \u201cMan on the Moon\u201d is a tribute to which comedian?",
+      "prompt": "R.E.M.’s “Man on the Moon” is a tribute to which comedian?",
       "answer": "Andy Kaufman",
       "wrong": [
         "John Belushi",
@@ -1189,7 +1189,7 @@
     },
     {
       "id": "man-in-the-box",
-      "prompt": "Alice in Chains\u2019 breakthrough single runs the guitar through a talk box. Which one?",
+      "prompt": "Alice in Chains’ breakthrough single runs the guitar through a talk box. Which one?",
       "answer": "Man in the Box",
       "wrong": [
         "Rooster",
@@ -1219,7 +1219,7 @@
     },
     {
       "id": "come-out-play",
-      "prompt": "Which Offspring single keeps telling you to keep \u2019em separated?",
+      "prompt": "Which Offspring single keeps telling you to keep ’em separated?",
       "answer": "Come Out and Play",
       "wrong": [
         "Self Esteem",
@@ -1234,7 +1234,7 @@
     },
     {
       "id": "loser",
-      "prompt": "In \u201cLoser,\u201d what does Beck invite you to do to him?",
+      "prompt": "In “Loser,” what does Beck invite you to do to him?",
       "answer": "Kill him",
       "wrong": [
         "Leave him",
@@ -1249,7 +1249,7 @@
     },
     {
       "id": "sabotage",
-      "prompt": "Which director shot the Beastie Boys\u2019 seventies cop-show spoof for \u201cSabotage\u201d?",
+      "prompt": "Which director shot the Beastie Boys’ seventies cop-show spoof for “Sabotage”?",
       "answer": "Spike Jonze",
       "wrong": [
         "Michel Gondry",
@@ -1264,7 +1264,7 @@
     },
     {
       "id": "california-love",
-      "prompt": "Who shares the hook on 2Pac\u2019s \u201cCalifornia Love\u201d?",
+      "prompt": "Who shares the hook on 2Pac’s “California Love”?",
       "answer": "Dr. Dre",
       "wrong": [
         "Snoop Dogg",
@@ -1279,7 +1279,7 @@
     },
     {
       "id": "changes-2pac",
-      "prompt": "2Pac\u2019s \u201cChanges\u201d is built on which Bruce Hornsby song?",
+      "prompt": "2Pac’s “Changes” is built on which Bruce Hornsby song?",
       "answer": "The Way It Is",
       "wrong": [
         "Mandolin Rain",
@@ -1309,14 +1309,14 @@
     },
     {
       "id": "ill-be-missing-you",
-      "prompt": "\u201cI\u2019ll Be Missing You\u201d is built on which Police song?",
+      "prompt": "“I’ll Be Missing You” is built on which Police song?",
       "answer": "Every Breath You Take",
       "wrong": [
         "Roxanne",
         "Message in a Bottle",
         "King of Pain"
       ],
-      "song": "I\u2019ll Be Missing You",
+      "song": "I’ll Be Missing You",
       "artist": "Puff Daddy & Faith Evans",
       "year": 1997,
       "era": "90s",
@@ -1324,7 +1324,7 @@
     },
     {
       "id": "gin-juice",
-      "prompt": "In \u201cGin and Juice,\u201d what does Snoop have his mind on?",
+      "prompt": "In “Gin and Juice,” what does Snoop have his mind on?",
       "answer": "His money",
       "wrong": [
         "His car",
@@ -1355,7 +1355,7 @@
     {
       "id": "no-scrubs",
       "prompt": "According to TLC, a scrub is a guy who does what?",
-      "answer": "Thinks he\u2019s fly",
+      "answer": "Thinks he’s fly",
       "wrong": [
         "Never calls",
         "Borrows money",
@@ -1384,22 +1384,22 @@
     },
     {
       "id": "say-my-name",
-      "prompt": "Which Destiny\u2019s Child single accuses someone of acting kind of shady?",
+      "prompt": "Which Destiny’s Child single accuses someone of acting kind of shady?",
       "answer": "Say My Name",
       "wrong": [
         "Bills, Bills, Bills",
-        "Jumpin\u2019 Jumpin\u2019",
+        "Jumpin’ Jumpin’",
         "Bug a Boo"
       ],
       "song": "Say My Name",
-      "artist": "Destiny\u2019s Child",
+      "artist": "Destiny’s Child",
       "year": 1999,
       "era": "90s",
       "difficulty": "medium"
     },
     {
       "id": "believe-cher",
-      "prompt": "Cher\u2019s \u201cBelieve\u201d is credited with popularising which studio effect?",
+      "prompt": "Cher’s “Believe” is credited with popularising which studio effect?",
       "answer": "Auto-Tune",
       "wrong": [
         "The talk box",
@@ -1414,7 +1414,7 @@
     },
     {
       "id": "my-heart-go-on",
-      "prompt": "\u201cMy Heart Will Go On\u201d was the theme to which film?",
+      "prompt": "“My Heart Will Go On” was the theme to which film?",
       "answer": "Titanic",
       "wrong": [
         "The English Patient",
@@ -1429,7 +1429,7 @@
     },
     {
       "id": "always-love-you",
-      "prompt": "Whitney Houston\u2019s \u201cI Will Always Love You\u201d was written by whom?",
+      "prompt": "Whitney Houston’s “I Will Always Love You” was written by whom?",
       "answer": "Dolly Parton",
       "wrong": [
         "Carole King",
@@ -1444,7 +1444,7 @@
     },
     {
       "id": "smooth-santana",
-      "prompt": "Who sings lead on Santana\u2019s \u201cSmooth\u201d?",
+      "prompt": "Who sings lead on Santana’s “Smooth”?",
       "answer": "Rob Thomas",
       "wrong": [
         "Everlast",
@@ -1459,7 +1459,7 @@
     },
     {
       "id": "baby-got-back",
-      "prompt": "Which 1992 hit opens with two women gossiping about a stranger\u2019s figure?",
+      "prompt": "Which 1992 hit opens with two women gossiping about a stranger’s figure?",
       "answer": "Baby Got Back",
       "wrong": [
         "Rump Shaker",
@@ -1534,7 +1534,7 @@
     },
     {
       "id": "mr-jones",
-      "prompt": "In \u201cMr. Jones,\u201d who does Counting Crows say they want to be?",
+      "prompt": "In “Mr. Jones,” who does Counting Crows say they want to be?",
       "answer": "Bob Dylan",
       "wrong": [
         "Elvis Presley",
@@ -1549,7 +1549,7 @@
     },
     {
       "id": "one-headlight",
-      "prompt": "The Wallflowers\u2019 frontman is the son of which musician?",
+      "prompt": "The Wallflowers’ frontman is the son of which musician?",
       "answer": "Bob Dylan",
       "wrong": [
         "Neil Young",
@@ -1564,7 +1564,7 @@
     },
     {
       "id": "iris",
-      "prompt": "\u201cIris\u201d by the Goo Goo Dolls was written for which film?",
+      "prompt": "“Iris” by the Goo Goo Dolls was written for which film?",
       "answer": "City of Angels",
       "wrong": [
         "Armageddon",
@@ -1579,7 +1579,7 @@
     },
     {
       "id": "you-oughta-know",
-      "prompt": "Which two Red Hot Chili Peppers played on \u201cYou Oughta Know\u201d?",
+      "prompt": "Which two Red Hot Chili Peppers played on “You Oughta Know”?",
       "answer": "Flea and Dave Navarro",
       "wrong": [
         "Anthony Kiedis and Chad Smith",
@@ -1595,13 +1595,13 @@
     {
       "id": "dont-speak",
       "prompt": "Which No Doubt ballad asks you not to tell her, because it hurts?",
-      "answer": "Don\u2019t Speak",
+      "answer": "Don’t Speak",
       "wrong": [
         "Just a Girl",
         "Spiderwebs",
         "Sunday Morning"
       ],
-      "song": "Don\u2019t Speak",
+      "song": "Don’t Speak",
       "artist": "No Doubt",
       "year": 1996,
       "era": "90s",
@@ -1610,7 +1610,7 @@
     {
       "id": "closing-time",
       "prompt": "What does Semisonic say every new beginning comes from?",
-      "answer": "Some other beginning\u2019s end",
+      "answer": "Some other beginning’s end",
       "wrong": [
         "A long goodbye",
         "A closed door",
@@ -1639,7 +1639,7 @@
     },
     {
       "id": "virtual-insanity",
-      "prompt": "The \u201cVirtual Insanity\u201d video appears to show the floor doing what?",
+      "prompt": "The “Virtual Insanity” video appears to show the floor doing what?",
       "answer": "Sliding around the room",
       "wrong": [
         "Catching fire",
@@ -1669,7 +1669,7 @@
     },
     {
       "id": "lose-yourself",
-      "prompt": "In \u201cLose Yourself,\u201d what does Eminem say is already on his sweater?",
+      "prompt": "In “Lose Yourself,” what does Eminem say is already on his sweater?",
       "answer": "Vomit",
       "wrong": [
         "Spaghetti sauce",
@@ -1684,7 +1684,7 @@
     },
     {
       "id": "brightside",
-      "prompt": "In \u201cMr. Brightside,\u201d how is Brandon Flowers doing now that he\u2019s coming out of his cage?",
+      "prompt": "In “Mr. Brightside,” how is Brandon Flowers doing now that he’s coming out of his cage?",
       "answer": "Just fine",
       "wrong": [
         "Not great",
@@ -1699,7 +1699,7 @@
     },
     {
       "id": "hollaback",
-      "prompt": "What fruit does Gwen Stefani spell out in \u201cHollaback Girl\u201d?",
+      "prompt": "What fruit does Gwen Stefani spell out in “Hollaback Girl”?",
       "answer": "Bananas",
       "wrong": [
         "Cherries",
@@ -1714,7 +1714,7 @@
     },
     {
       "id": "tik-tok",
-      "prompt": "In \u201cTiK ToK,\u201d Kesha kicks the guys to the curb unless they look like whom?",
+      "prompt": "In “TiK ToK,” Kesha kicks the guys to the curb unless they look like whom?",
       "answer": "Mick Jagger",
       "wrong": [
         "David Bowie",
@@ -1729,7 +1729,7 @@
     },
     {
       "id": "hey-ya",
-      "prompt": "In \u201cHey Ya!,\u201d what does OutKast tell you to shake it like?",
+      "prompt": "In “Hey Ya!,” what does OutKast tell you to shake it like?",
       "answer": "A Polaroid picture",
       "wrong": [
         "A tambourine",
@@ -1744,7 +1744,7 @@
     },
     {
       "id": "umbrella",
-      "prompt": "Which word does Rihanna repeat right after \u201cumbrella\u201d?",
+      "prompt": "Which word does Rihanna repeat right after “umbrella”?",
       "answer": "Ella",
       "wrong": [
         "Rella",
@@ -1759,7 +1759,7 @@
     },
     {
       "id": "in-da-club",
-      "prompt": "Who produced 50 Cent\u2019s \u201cIn Da Club\u201d?",
+      "prompt": "Who produced 50 Cent’s “In Da Club”?",
       "answer": "Dr. Dre",
       "wrong": [
         "Timbaland",
@@ -1774,7 +1774,7 @@
     },
     {
       "id": "rehab",
-      "prompt": "In \u201cRehab,\u201d what is Amy Winehouse\u2019s answer when they try to make her go?",
+      "prompt": "In “Rehab,” what is Amy Winehouse’s answer when they try to make her go?",
       "answer": "No, no, no",
       "wrong": [
         "Not today",
@@ -1789,7 +1789,7 @@
     },
     {
       "id": "chasing-cars",
-      "prompt": "In \u201cChasing Cars,\u201d what does Snow Patrol ask you to do and just forget the world?",
+      "prompt": "In “Chasing Cars,” what does Snow Patrol ask you to do and just forget the world?",
       "answer": "Lie here with me",
       "wrong": [
         "Run away with me",
@@ -1804,7 +1804,7 @@
     },
     {
       "id": "single-ladies",
-      "prompt": "In \u201cSingle Ladies,\u201d what should he have done?",
+      "prompt": "In “Single Ladies,” what should he have done?",
       "answer": "Put a ring on it",
       "wrong": [
         "Called her back",
@@ -1812,21 +1812,21 @@
         "Shown up on time"
       ],
       "song": "Single Ladies (Put a Ring on It)",
-      "artist": "Beyonc\u00e9",
+      "artist": "Beyoncé",
       "year": 2008,
       "era": "00s",
       "difficulty": "easy"
     },
     {
       "id": "hips-dont-lie",
-      "prompt": "Which rapper features on Shakira\u2019s \u201cHips Don\u2019t Lie\u201d?",
+      "prompt": "Which rapper features on Shakira’s “Hips Don’t Lie”?",
       "answer": "Wyclef Jean",
       "wrong": [
         "Pitbull",
         "Nelly",
         "Sean Paul"
       ],
-      "song": "Hips Don\u2019t Lie",
+      "song": "Hips Don’t Lie",
       "artist": "Shakira ft. Wyclef Jean",
       "year": 2006,
       "era": "00s",
@@ -1834,7 +1834,7 @@
     },
     {
       "id": "boulevard",
-      "prompt": "\u201cBoulevard of Broken Dreams\u201d comes from which Green Day album?",
+      "prompt": "“Boulevard of Broken Dreams” comes from which Green Day album?",
       "answer": "American Idiot",
       "wrong": [
         "Dookie",
@@ -1849,7 +1849,7 @@
     },
     {
       "id": "toxic",
-      "prompt": "In \u201cToxic,\u201d Britney Spears says the taste of his lips is a poison what?",
+      "prompt": "In “Toxic,” Britney Spears says the taste of his lips is a poison what?",
       "answer": "Paradise",
       "wrong": [
         "Promise",
@@ -1864,7 +1864,7 @@
     },
     {
       "id": "seven-nation",
-      "prompt": "The riff on \u201cSeven Nation Army\u201d sounds like a bass. What actually played it?",
+      "prompt": "The riff on “Seven Nation Army” sounds like a bass. What actually played it?",
       "answer": "A guitar through an octave pedal",
       "wrong": [
         "A bass guitar",
@@ -1879,7 +1879,7 @@
     },
     {
       "id": "since-u-been",
-      "prompt": "Which Swedish producer co-wrote Kelly Clarkson\u2019s \u201cSince U Been Gone\u201d?",
+      "prompt": "Which Swedish producer co-wrote Kelly Clarkson’s “Since U Been Gone”?",
       "answer": "Max Martin",
       "wrong": [
         "Stargate",
@@ -1894,22 +1894,22 @@
     },
     {
       "id": "crazy-in-love",
-      "prompt": "The horn stab that opens \u201cCrazy in Love\u201d is lifted from which group?",
+      "prompt": "The horn stab that opens “Crazy in Love” is lifted from which group?",
       "answer": "The Chi-Lites",
       "wrong": [
         "The Isley Brothers",
         "The Spinners",
-        "The O\u2019Jays"
+        "The O’Jays"
       ],
       "song": "Crazy in Love",
-      "artist": "Beyonc\u00e9 ft. Jay-Z",
+      "artist": "Beyoncé ft. Jay-Z",
       "year": 2003,
       "era": "00s",
       "difficulty": "hard"
     },
     {
       "id": "gaga-debut",
-      "prompt": "What was the title of Lady Gaga\u2019s debut album?",
+      "prompt": "What was the title of Lady Gaga’s debut album?",
       "answer": "The Fame",
       "wrong": [
         "Born This Way",
@@ -1927,8 +1927,8 @@
       "prompt": "Which NSYNC single is remembered for its marionette-strings video?",
       "answer": "Bye Bye Bye",
       "wrong": [
-        "It\u2019s Gonna Be Me",
-        "Tearin\u2019 Up My Heart",
+        "It’s Gonna Be Me",
+        "Tearin’ Up My Heart",
         "Pop"
       ],
       "song": "Bye Bye Bye",
@@ -1939,14 +1939,14 @@
     },
     {
       "id": "gonna-be-me",
-      "prompt": "Justin Timberlake\u2019s pronunciation in which NSYNC song spawned a yearly meme?",
-      "answer": "It\u2019s Gonna Be Me",
+      "prompt": "Justin Timberlake’s pronunciation in which NSYNC song spawned a yearly meme?",
+      "answer": "It’s Gonna Be Me",
       "wrong": [
         "Bye Bye Bye",
         "Girlfriend",
         "This I Promise You"
       ],
-      "song": "It\u2019s Gonna Be Me",
+      "song": "It’s Gonna Be Me",
       "artist": "NSYNC",
       "year": 2000,
       "era": "00s",
@@ -1969,7 +1969,7 @@
     },
     {
       "id": "bootylicious",
-      "prompt": "\u201cBootylicious\u201d is built on a guitar riff from which Stevie Nicks song?",
+      "prompt": "“Bootylicious” is built on a guitar riff from which Stevie Nicks song?",
       "answer": "Edge of Seventeen",
       "wrong": [
         "Stand Back",
@@ -1977,14 +1977,14 @@
         "Dreams"
       ],
       "song": "Bootylicious",
-      "artist": "Destiny\u2019s Child",
+      "artist": "Destiny’s Child",
       "year": 2001,
       "era": "00s",
       "difficulty": "hard"
     },
     {
       "id": "lady-marmalade",
-      "prompt": "The 2001 \u201cLady Marmalade\u201d remake came from which film?",
+      "prompt": "The 2001 “Lady Marmalade” remake came from which film?",
       "answer": "Moulin Rouge!",
       "wrong": [
         "Chicago",
@@ -1992,14 +1992,14 @@
         "Coyote Ugly"
       ],
       "song": "Lady Marmalade",
-      "artist": "Christina Aguilera, Lil\u2019 Kim, M\u00fda & Pink",
+      "artist": "Christina Aguilera, Lil’ Kim, Mýa & Pink",
       "year": 2001,
       "era": "00s",
       "difficulty": "medium"
     },
     {
       "id": "sk8er-boi",
-      "prompt": "In \u201cSk8er Boi,\u201d what did the girl say when the boy asked her out?",
+      "prompt": "In “Sk8er Boi,” what did the girl say when the boy asked her out?",
       "answer": "See you later, boy",
       "wrong": [
         "Yes",
@@ -2059,7 +2059,7 @@
     },
     {
       "id": "bring-me-to-life",
-      "prompt": "Who sings the male vocals on Evanescence\u2019s \u201cBring Me to Life\u201d?",
+      "prompt": "Who sings the male vocals on Evanescence’s “Bring Me to Life”?",
       "answer": "Paul McCoy of 12 Stones",
       "wrong": [
         "Chester Bennington",
@@ -2078,7 +2078,7 @@
       "answer": "Welcome to the Black Parade",
       "wrong": [
         "Helena",
-        "I\u2019m Not Okay",
+        "I’m Not Okay",
         "Teenagers"
       ],
       "song": "Welcome to the Black Parade",
@@ -2089,12 +2089,12 @@
     },
     {
       "id": "misery-business",
-      "prompt": "Which single was Paramore\u2019s breakout hit in 2007?",
+      "prompt": "Which single was Paramore’s breakout hit in 2007?",
       "answer": "Misery Business",
       "wrong": [
         "Decode",
         "Ignorance",
-        "That\u2019s What You Get"
+        "That’s What You Get"
       ],
       "song": "Misery Business",
       "artist": "Paramore",
@@ -2104,7 +2104,7 @@
     },
     {
       "id": "hey-there-delilah",
-      "prompt": "\u201cHey There Delilah\u201d asks what it is like in which city?",
+      "prompt": "“Hey There Delilah” asks what it is like in which city?",
       "answer": "New York City",
       "wrong": [
         "Chicago",
@@ -2112,14 +2112,14 @@
         "Boston"
       ],
       "song": "Hey There Delilah",
-      "artist": "Plain White T\u2019s",
+      "artist": "Plain White T’s",
       "year": 2006,
       "era": "00s",
       "difficulty": "medium"
     },
     {
       "id": "feel-good-inc",
-      "prompt": "Which hip hop group delivers the laugh and the verse on \u201cFeel Good Inc.\u201d?",
+      "prompt": "Which hip hop group delivers the laugh and the verse on “Feel Good Inc.”?",
       "answer": "De La Soul",
       "wrong": [
         "A Tribe Called Quest",
@@ -2179,7 +2179,7 @@
     },
     {
       "id": "yeah-usher",
-      "prompt": "Which two guests appear on Usher\u2019s \u201cYeah!\u201d?",
+      "prompt": "Which two guests appear on Usher’s “Yeah!”?",
       "answer": "Lil Jon and Ludacris",
       "wrong": [
         "Lil Jon and T.I.",
@@ -2194,12 +2194,12 @@
     },
     {
       "id": "gold-digger",
-      "prompt": "Which Ray Charles song is sampled on \u201cGold Digger\u201d?",
+      "prompt": "Which Ray Charles song is sampled on “Gold Digger”?",
       "answer": "I Got a Woman",
       "wrong": [
         "Hit the Road Jack",
         "Georgia on My Mind",
-        "What\u2019d I Say"
+        "What’d I Say"
       ],
       "song": "Gold Digger",
       "artist": "Kanye West ft. Jamie Foxx",
@@ -2209,7 +2209,7 @@
     },
     {
       "id": "stronger-kanye",
-      "prompt": "Kanye West\u2019s \u201cStronger\u201d is built on which Daft Punk track?",
+      "prompt": "Kanye West’s “Stronger” is built on which Daft Punk track?",
       "answer": "Harder, Better, Faster, Stronger",
       "wrong": [
         "One More Time",
@@ -2224,7 +2224,7 @@
     },
     {
       "id": "through-the-wire",
-      "prompt": "What was physically true of Kanye West when he recorded \u201cThrough the Wire\u201d?",
+      "prompt": "What was physically true of Kanye West when he recorded “Through the Wire”?",
       "answer": "His jaw was wired shut",
       "wrong": [
         "He had lost his voice",
@@ -2239,14 +2239,14 @@
     },
     {
       "id": "drop-it-like",
-      "prompt": "Whose tongue click opens \u201cDrop It Like It\u2019s Hot\u201d?",
+      "prompt": "Whose tongue click opens “Drop It Like It’s Hot”?",
       "answer": "Pharrell Williams",
       "wrong": [
         "Timbaland",
         "Dr. Dre",
         "Swizz Beatz"
       ],
-      "song": "Drop It Like It\u2019s Hot",
+      "song": "Drop It Like It’s Hot",
       "artist": "Snoop Dogg ft. Pharrell",
       "year": 2004,
       "era": "00s",
@@ -2284,7 +2284,7 @@
     },
     {
       "id": "low-flo-rida",
-      "prompt": "In \u201cLow,\u201d what is she wearing with the fur?",
+      "prompt": "In “Low,” what is she wearing with the fur?",
       "answer": "Boots",
       "wrong": [
         "Gloves",
@@ -2299,7 +2299,7 @@
     },
     {
       "id": "right-round",
-      "prompt": "\u201cRight Round\u201d samples which eighties hit?",
+      "prompt": "“Right Round” samples which eighties hit?",
       "answer": "You Spin Me Round",
       "wrong": [
         "Tainted Love",
@@ -2332,7 +2332,7 @@
       "prompt": "Which Shakespeare play does Taylor Swift rewrite with a happy ending?",
       "answer": "Romeo and Juliet",
       "wrong": [
-        "A Midsummer Night\u2019s Dream",
+        "A Midsummer Night’s Dream",
         "Much Ado About Nothing",
         "Twelfth Night"
       ],
@@ -2344,7 +2344,7 @@
     },
     {
       "id": "before-he-cheats",
-      "prompt": "In \u201cBefore He Cheats,\u201d what does Carrie Underwood take to his headlights?",
+      "prompt": "In “Before He Cheats,” what does Carrie Underwood take to his headlights?",
       "answer": "A Louisville slugger",
       "wrong": [
         "A set of keys",
@@ -2374,7 +2374,7 @@
     },
     {
       "id": "the-scientist",
-      "prompt": "What is unusual about the video for Coldplay\u2019s \u201cThe Scientist\u201d?",
+      "prompt": "What is unusual about the video for Coldplay’s “The Scientist”?",
       "answer": "It runs in reverse",
       "wrong": [
         "It is entirely black and white",
@@ -2389,7 +2389,7 @@
     },
     {
       "id": "irreplaceable",
-      "prompt": "In \u201cIrreplaceable,\u201d where does Beyonc\u00e9 say everything he owns is?",
+      "prompt": "In “Irreplaceable,” where does Beyoncé say everything he owns is?",
       "answer": "To the left",
       "wrong": [
         "In the hall",
@@ -2397,7 +2397,7 @@
         "By the door"
       ],
       "song": "Irreplaceable",
-      "artist": "Beyonc\u00e9",
+      "artist": "Beyoncé",
       "year": 2006,
       "era": "00s",
       "difficulty": "easy"
@@ -2435,13 +2435,13 @@
     {
       "id": "youre-beautiful",
       "prompt": "Which 2005 ballad made its singer so famous that he later joked about apologising for it?",
-      "answer": "You\u2019re Beautiful",
+      "answer": "You’re Beautiful",
       "wrong": [
         "Bad Day",
         "Chasing Cars",
         "Fix You"
       ],
-      "song": "You\u2019re Beautiful",
+      "song": "You’re Beautiful",
       "artist": "James Blunt",
       "year": 2005,
       "era": "00s",
@@ -2449,10 +2449,10 @@
     },
     {
       "id": "empire-state",
-      "prompt": "Who sings the hook on Jay-Z\u2019s \u201cEmpire State of Mind\u201d?",
+      "prompt": "Who sings the hook on Jay-Z’s “Empire State of Mind”?",
       "answer": "Alicia Keys",
       "wrong": [
-        "Beyonc\u00e9",
+        "Beyoncé",
         "Rihanna",
         "Mary J. Blige"
       ],
@@ -2464,7 +2464,7 @@
     },
     {
       "id": "party-usa",
-      "prompt": "In \u201cParty in the U.S.A.,\u201d whose song comes on and saves the night?",
+      "prompt": "In “Party in the U.S.A.,” whose song comes on and saves the night?",
       "answer": "Jay-Z",
       "wrong": [
         "Nelly",
@@ -2479,7 +2479,7 @@
     },
     {
       "id": "i-kissed-a-girl",
-      "prompt": "Which single was Katy Perry\u2019s breakout number one?",
+      "prompt": "Which single was Katy Perry’s breakout number one?",
       "answer": "I Kissed a Girl",
       "wrong": [
         "Hot n Cold",
@@ -2524,7 +2524,7 @@
     },
     {
       "id": "call-me-maybe",
-      "prompt": "In \u201cCall Me Maybe,\u201d what did Carly Rae Jepsen throw before she met you?",
+      "prompt": "In “Call Me Maybe,” what did Carly Rae Jepsen throw before she met you?",
       "answer": "A wish in the well",
       "wrong": [
         "A coin in the fountain",
@@ -2539,7 +2539,7 @@
     },
     {
       "id": "somebody-knew",
-      "prompt": "Who sings the second verse of \u201cSomebody That I Used to Know\u201d?",
+      "prompt": "Who sings the second verse of “Somebody That I Used to Know”?",
       "answer": "Kimbra",
       "wrong": [
         "Sia",
@@ -2554,7 +2554,7 @@
     },
     {
       "id": "royals",
-      "prompt": "In \u201cRoyals,\u201d what has Lorde never seen in the flesh?",
+      "prompt": "In “Royals,” what has Lorde never seen in the flesh?",
       "answer": "A diamond",
       "wrong": [
         "A limousine",
@@ -2569,7 +2569,7 @@
     },
     {
       "id": "thrift-shop",
-      "prompt": "How much does Macklemore have in his pocket in \u201cThrift Shop\u201d?",
+      "prompt": "How much does Macklemore have in his pocket in “Thrift Shop”?",
       "answer": "Twenty dollars",
       "wrong": [
         "Fifty dollars",
@@ -2584,7 +2584,7 @@
     },
     {
       "id": "uptown-funk",
-      "prompt": "Bruno Mars sings \u201cUptown Funk,\u201d but whose single is it?",
+      "prompt": "Bruno Mars sings “Uptown Funk,” but whose single is it?",
       "answer": "Mark Ronson",
       "wrong": [
         "Pharrell Williams",
@@ -2614,7 +2614,7 @@
     },
     {
       "id": "old-town-road",
-      "prompt": "Who joined Lil Nas X on the remix that made \u201cOld Town Road\u201d unstoppable?",
+      "prompt": "Who joined Lil Nas X on the remix that made “Old Town Road” unstoppable?",
       "answer": "Billy Ray Cyrus",
       "wrong": [
         "Blake Shelton",
@@ -2629,7 +2629,7 @@
     },
     {
       "id": "bad-guy",
-      "prompt": "Which one-word tag ends every chorus of \u201cBad Guy\u201d?",
+      "prompt": "Which one-word tag ends every chorus of “Bad Guy”?",
       "answer": "Duh",
       "wrong": [
         "Huh",
@@ -2644,7 +2644,7 @@
     },
     {
       "id": "closer",
-      "prompt": "In \u201cCloser,\u201d which band\u2019s song is playing on the stereo?",
+      "prompt": "In “Closer,” which band’s song is playing on the stereo?",
       "answer": "Blink-182",
       "wrong": [
         "Green Day",
@@ -2659,7 +2659,7 @@
     },
     {
       "id": "pumped-up",
-      "prompt": "In \u201cPumped Up Kicks,\u201d what are you told to outrun?",
+      "prompt": "In “Pumped Up Kicks,” what are you told to outrun?",
       "answer": "My gun",
       "wrong": [
         "My car",
@@ -2674,7 +2674,7 @@
     },
     {
       "id": "happy",
-      "prompt": "Pharrell\u2019s \u201cHappy\u201d was written for which animated movie?",
+      "prompt": "Pharrell’s “Happy” was written for which animated movie?",
       "answer": "Despicable Me 2",
       "wrong": [
         "The Croods",
@@ -2689,7 +2689,7 @@
     },
     {
       "id": "gangnam",
-      "prompt": "\u201cGangnam Style\u201d was the first video ever to cross which YouTube milestone?",
+      "prompt": "“Gangnam Style” was the first video ever to cross which YouTube milestone?",
       "answer": "One billion views",
       "wrong": [
         "One hundred million views",
@@ -2719,7 +2719,7 @@
     },
     {
       "id": "despacito",
-      "prompt": "Which Canadian singer jumped on the \u201cDespacito\u201d remix?",
+      "prompt": "Which Canadian singer jumped on the “Despacito” remix?",
       "answer": "Justin Bieber",
       "wrong": [
         "The Weeknd",
@@ -2734,7 +2734,7 @@
     },
     {
       "id": "ho-hey",
-      "prompt": "In \u201cHo Hey,\u201d what do The Lumineers call you?",
+      "prompt": "In “Ho Hey,” what do The Lumineers call you?",
       "answer": "Sweetheart",
       "wrong": [
         "Darling",
@@ -2749,7 +2749,7 @@
     },
     {
       "id": "rolling-deep",
-      "prompt": "In \u201cRolling in the Deep,\u201d what does Adele say they could have had?",
+      "prompt": "In “Rolling in the Deep,” what does Adele say they could have had?",
       "answer": "It all",
       "wrong": [
         "One more night",
@@ -2764,7 +2764,7 @@
     },
     {
       "id": "take-me-church",
-      "prompt": "Hozier\u2019s \u201cTake Me to Church\u201d was a debut single out of which country?",
+      "prompt": "Hozier’s “Take Me to Church” was a debut single out of which country?",
       "answer": "Ireland",
       "wrong": [
         "Scotland",
@@ -2779,7 +2779,7 @@
     },
     {
       "id": "firework",
-      "prompt": "What does Katy Perry compare you to at the start of \u201cFirework\u201d?",
+      "prompt": "What does Katy Perry compare you to at the start of “Firework”?",
       "answer": "A plastic bag",
       "wrong": [
         "A paper boat",
@@ -2794,7 +2794,7 @@
     },
     {
       "id": "dark-horse",
-      "prompt": "Which rapper features on Katy Perry\u2019s \u201cDark Horse\u201d?",
+      "prompt": "Which rapper features on Katy Perry’s “Dark Horse”?",
       "answer": "Juicy J",
       "wrong": [
         "2 Chainz",
@@ -2824,7 +2824,7 @@
     },
     {
       "id": "skyfall",
-      "prompt": "Adele\u2019s \u201cSkyfall\u201d was the theme to which kind of film?",
+      "prompt": "Adele’s “Skyfall” was the theme to which kind of film?",
       "answer": "A James Bond film",
       "wrong": [
         "A Marvel film",
@@ -2839,7 +2839,7 @@
     },
     {
       "id": "we-found-love",
-      "prompt": "Which DJ produced and features on Rihanna\u2019s \u201cWe Found Love\u201d?",
+      "prompt": "Which DJ produced and features on Rihanna’s “We Found Love”?",
       "answer": "Calvin Harris",
       "wrong": [
         "David Guetta",
@@ -2854,7 +2854,7 @@
     },
     {
       "id": "diamonds",
-      "prompt": "Who wrote Rihanna\u2019s \u201cDiamonds\u201d in about fourteen minutes?",
+      "prompt": "Who wrote Rihanna’s “Diamonds” in about fourteen minutes?",
       "answer": "Sia",
       "wrong": [
         "Katy Perry",
@@ -2869,7 +2869,7 @@
     },
     {
       "id": "chandelier",
-      "prompt": "The \u201cChandelier\u201d video stars which young dancer?",
+      "prompt": "The “Chandelier” video stars which young dancer?",
       "answer": "Maddie Ziegler",
       "wrong": [
         "Millie Bobby Brown",
@@ -2884,7 +2884,7 @@
     },
     {
       "id": "titanium",
-      "prompt": "Who sings on David Guetta\u2019s \u201cTitanium\u201d?",
+      "prompt": "Who sings on David Guetta’s “Titanium”?",
       "answer": "Sia",
       "wrong": [
         "Rihanna",
@@ -2899,7 +2899,7 @@
     },
     {
       "id": "wake-me-up",
-      "prompt": "Who sings lead on Avicii\u2019s \u201cWake Me Up\u201d?",
+      "prompt": "Who sings lead on Avicii’s “Wake Me Up”?",
       "answer": "Aloe Blacc",
       "wrong": [
         "John Legend",
@@ -2914,7 +2914,7 @@
     },
     {
       "id": "get-lucky",
-      "prompt": "Besides Pharrell, which guitar legend plays on Daft Punk\u2019s \u201cGet Lucky\u201d?",
+      "prompt": "Besides Pharrell, which guitar legend plays on Daft Punk’s “Get Lucky”?",
       "answer": "Nile Rodgers",
       "wrong": [
         "Carlos Santana",
@@ -2929,12 +2929,12 @@
     },
     {
       "id": "blurred-lines",
-      "prompt": "\u201cBlurred Lines\u201d lost a famous lawsuit brought over which Marvin Gaye song?",
+      "prompt": "“Blurred Lines” lost a famous lawsuit brought over which Marvin Gaye song?",
       "answer": "Got to Give It Up",
       "wrong": [
-        "Let\u2019s Get It On",
+        "Let’s Get It On",
         "Sexual Healing",
-        "What\u2019s Going On"
+        "What’s Going On"
       ],
       "song": "Blurred Lines",
       "artist": "Robin Thicke",
@@ -2944,7 +2944,7 @@
     },
     {
       "id": "all-of-me",
-      "prompt": "John Legend wrote \u201cAll of Me\u201d for whom?",
+      "prompt": "John Legend wrote “All of Me” for whom?",
       "answer": "Chrissy Teigen",
       "wrong": [
         "His mother",
@@ -2959,7 +2959,7 @@
     },
     {
       "id": "stay-with-me",
-      "prompt": "Which songwriter got a credit on \u201cStay with Me\u201d after a resemblance was noticed?",
+      "prompt": "Which songwriter got a credit on “Stay with Me” after a resemblance was noticed?",
       "answer": "Tom Petty",
       "wrong": [
         "Bruce Springsteen",
@@ -2989,7 +2989,7 @@
     },
     {
       "id": "love-yourself",
-      "prompt": "Which singer co-wrote Justin Bieber\u2019s \u201cLove Yourself\u201d?",
+      "prompt": "Which singer co-wrote Justin Bieber’s “Love Yourself”?",
       "answer": "Ed Sheeran",
       "wrong": [
         "Shawn Mendes",
@@ -3004,7 +3004,7 @@
     },
     {
       "id": "baby-bieber",
-      "prompt": "Which rapper features on Justin Bieber\u2019s \u201cBaby\u201d?",
+      "prompt": "Which rapper features on Justin Bieber’s “Baby”?",
       "answer": "Ludacris",
       "wrong": [
         "Drake",
@@ -3019,7 +3019,7 @@
     },
     {
       "id": "starboy",
-      "prompt": "Which duo produced and features on The Weeknd\u2019s \u201cStarboy\u201d?",
+      "prompt": "Which duo produced and features on The Weeknd’s “Starboy”?",
       "answer": "Daft Punk",
       "wrong": [
         "Disclosure",
@@ -3034,7 +3034,7 @@
     },
     {
       "id": "see-you-again",
-      "prompt": "\u201cSee You Again\u201d was written as a tribute to which actor?",
+      "prompt": "“See You Again” was written as a tribute to which actor?",
       "answer": "Paul Walker",
       "wrong": [
         "Heath Ledger",
@@ -3109,8 +3109,8 @@
     },
     {
       "id": "we-are-young",
-      "prompt": "Who features on fun.\u2019s \u201cWe Are Young\u201d?",
-      "answer": "Janelle Mon\u00e1e",
+      "prompt": "Who features on fun.’s “We Are Young”?",
+      "answer": "Janelle Monáe",
       "wrong": [
         "Sia",
         "Lorde",
@@ -3139,7 +3139,7 @@
     },
     {
       "id": "wagon-wheel",
-      "prompt": "\u201cWagon Wheel\u201d grew out of an unfinished sketch by which songwriter?",
+      "prompt": "“Wagon Wheel” grew out of an unfinished sketch by which songwriter?",
       "answer": "Bob Dylan",
       "wrong": [
         "Willie Nelson",
@@ -3173,7 +3173,7 @@
       "answer": "Hotline Bling",
       "wrong": [
         "One Dance",
-        "God\u2019s Plan",
+        "God’s Plan",
         "Nice for What"
       ],
       "song": "Hotline Bling",
@@ -3188,7 +3188,7 @@
       "answer": "In My Feelings",
       "wrong": [
         "Nice for What",
-        "God\u2019s Plan",
+        "God’s Plan",
         "Started from the Bottom"
       ],
       "song": "In My Feelings",
@@ -3229,7 +3229,7 @@
     },
     {
       "id": "sunflower",
-      "prompt": "\u201cSunflower\u201d was the lead single from which animated film?",
+      "prompt": "“Sunflower” was the lead single from which animated film?",
       "answer": "Spider-Man: Into the Spider-Verse",
       "wrong": [
         "The Lego Movie 2",
@@ -3244,7 +3244,7 @@
     },
     {
       "id": "rockstar-post",
-      "prompt": "Which rapper features on Post Malone\u2019s \u201cRockstar\u201d?",
+      "prompt": "Which rapper features on Post Malone’s “Rockstar”?",
       "answer": "21 Savage",
       "wrong": [
         "Travis Scott",
@@ -3259,7 +3259,7 @@
     },
     {
       "id": "seven-rings",
-      "prompt": "\u201c7 Rings\u201d interpolates a song from which musical?",
+      "prompt": "“7 Rings” interpolates a song from which musical?",
       "answer": "The Sound of Music",
       "wrong": [
         "West Side Story",
@@ -3274,7 +3274,7 @@
     },
     {
       "id": "shallow",
-      "prompt": "\u201cShallow\u201d came from which 2018 film?",
+      "prompt": "“Shallow” came from which 2018 film?",
       "answer": "A Star Is Born",
       "wrong": [
         "Bohemian Rhapsody",
@@ -3289,8 +3289,8 @@
     },
     {
       "id": "look-what-you",
-      "prompt": "\u201cLook What You Made Me Do\u201d interpolates which nineties novelty hit?",
-      "answer": "I\u2019m Too Sexy",
+      "prompt": "“Look What You Made Me Do” interpolates which nineties novelty hit?",
+      "answer": "I’m Too Sexy",
       "wrong": [
         "Macarena",
         "Barbie Girl",
@@ -3304,7 +3304,7 @@
     },
     {
       "id": "bad-blood",
-      "prompt": "Which rapper joined Taylor Swift on the single version of \u201cBad Blood\u201d?",
+      "prompt": "Which rapper joined Taylor Swift on the single version of “Bad Blood”?",
       "answer": "Kendrick Lamar",
       "wrong": [
         "Drake",
@@ -3319,7 +3319,7 @@
     },
     {
       "id": "havana",
-      "prompt": "Which rapper features on Camila Cabello\u2019s \u201cHavana\u201d?",
+      "prompt": "Which rapper features on Camila Cabello’s “Havana”?",
       "answer": "Young Thug",
       "wrong": [
         "Travis Scott",
@@ -3364,12 +3364,12 @@
     },
     {
       "id": "fancy-iggy",
-      "prompt": "The \u201cFancy\u201d video restages which nineties teen movie?",
+      "prompt": "The “Fancy” video restages which nineties teen movie?",
       "answer": "Clueless",
       "wrong": [
         "Mean Girls",
         "10 Things I Hate About You",
-        "She\u2019s All That"
+        "She’s All That"
       ],
       "song": "Fancy",
       "artist": "Iggy Azalea ft. Charli XCX",
@@ -3394,14 +3394,14 @@
     },
     {
       "id": "cant-stop-feeling",
-      "prompt": "\u201cCan\u2019t Stop the Feeling!\u201d was written for which animated film?",
+      "prompt": "“Can’t Stop the Feeling!” was written for which animated film?",
       "answer": "Trolls",
       "wrong": [
         "Sing",
         "The Secret Life of Pets",
         "Storks"
       ],
-      "song": "Can\u2019t Stop the Feeling!",
+      "song": "Can’t Stop the Feeling!",
       "artist": "Justin Timberlake",
       "year": 2016,
       "era": "10s",
@@ -3409,7 +3409,7 @@
     },
     {
       "id": "blinding-lights",
-      "prompt": "\u201cBlinding Lights\u201d is from which album?",
+      "prompt": "“Blinding Lights” is from which album?",
       "answer": "After Hours",
       "wrong": [
         "Starboy",
@@ -3424,7 +3424,7 @@
     },
     {
       "id": "drivers-license",
-      "prompt": "In \u201cDrivers License,\u201d what color is the hair of the girl Olivia Rodrigo can\u2019t stop thinking about?",
+      "prompt": "In “Drivers License,” what color is the hair of the girl Olivia Rodrigo can’t stop thinking about?",
       "answer": "Blonde",
       "wrong": [
         "Red",
@@ -3439,7 +3439,7 @@
     },
     {
       "id": "anti-hero",
-      "prompt": "In \u201cAnti-Hero,\u201d what does Taylor Swift admit she is?",
+      "prompt": "In “Anti-Hero,” what does Taylor Swift admit she is?",
       "answer": "The problem",
       "wrong": [
         "The villain",
@@ -3454,7 +3454,7 @@
     },
     {
       "id": "flowers",
-      "prompt": "In \u201cFlowers,\u201d what can Miley Cyrus write in the sand?",
+      "prompt": "In “Flowers,” what can Miley Cyrus write in the sand?",
       "answer": "Her name",
       "wrong": [
         "His name",
@@ -3484,8 +3484,8 @@
     },
     {
       "id": "as-it-was",
-      "prompt": "Whose voice opens \u201cAs It Was\u201d before the synths come in?",
-      "answer": "Harry Styles\u2019 goddaughter",
+      "prompt": "Whose voice opens “As It Was” before the synths come in?",
+      "answer": "Harry Styles’ goddaughter",
       "wrong": [
         "His mother",
         "A sampled newsreader",
@@ -3499,7 +3499,7 @@
     },
     {
       "id": "unholy",
-      "prompt": "Which singer features on Sam Smith\u2019s \u201cUnholy\u201d?",
+      "prompt": "Which singer features on Sam Smith’s “Unholy”?",
       "answer": "Kim Petras",
       "wrong": [
         "Normani",
@@ -3514,7 +3514,7 @@
     },
     {
       "id": "good-4-u",
-      "prompt": "Which band was added to the writing credits of \u201cGood 4 U\u201d after release?",
+      "prompt": "Which band was added to the writing credits of “Good 4 U” after release?",
       "answer": "Paramore",
       "wrong": [
         "Fall Out Boy",
@@ -3529,7 +3529,7 @@
     },
     {
       "id": "not-like-us",
-      "prompt": "Who produced Kendrick Lamar\u2019s \u201cNot Like Us\u201d?",
+      "prompt": "Who produced Kendrick Lamar’s “Not Like Us”?",
       "answer": "Mustard",
       "wrong": [
         "Metro Boomin",
@@ -3544,22 +3544,22 @@
     },
     {
       "id": "texas-hold-em",
-      "prompt": "\u201cTexas Hold \u2019Em\u201d comes from which Beyonc\u00e9 album?",
+      "prompt": "“Texas Hold ’Em” comes from which Beyoncé album?",
       "answer": "Cowboy Carter",
       "wrong": [
         "Renaissance",
         "Lemonade",
         "Black Is King"
       ],
-      "song": "Texas Hold \u2019Em",
-      "artist": "Beyonc\u00e9",
+      "song": "Texas Hold ’Em",
+      "artist": "Beyoncé",
       "year": 2024,
       "era": "20s",
       "difficulty": "medium"
     },
     {
       "id": "levitating",
-      "prompt": "\u201cLevitating\u201d is from which Dua Lipa album?",
+      "prompt": "“Levitating” is from which Dua Lipa album?",
       "answer": "Future Nostalgia",
       "wrong": [
         "Radical Optimism",
@@ -3574,7 +3574,7 @@
     },
     {
       "id": "heat-waves",
-      "prompt": "\u201cHeat Waves\u201d came out in 2020. When did it finally top the US chart?",
+      "prompt": "“Heat Waves” came out in 2020. When did it finally top the US chart?",
       "answer": "2022",
       "wrong": [
         "2020",
@@ -3589,7 +3589,7 @@
     },
     {
       "id": "die-with-smile",
-      "prompt": "Which two artists duet on \u201cDie With a Smile\u201d?",
+      "prompt": "Which two artists duet on “Die With a Smile”?",
       "answer": "Lady Gaga and Bruno Mars",
       "wrong": [
         "Dua Lipa and The Weeknd",
@@ -3604,7 +3604,7 @@
     },
     {
       "id": "birds-feather",
-      "prompt": "\u201cBirds of a Feather\u201d is from which Billie Eilish album?",
+      "prompt": "“Birds of a Feather” is from which Billie Eilish album?",
       "answer": "Hit Me Hard and Soft",
       "wrong": [
         "Happier Than Ever",
@@ -3619,7 +3619,7 @@
     },
     {
       "id": "snooze",
-      "prompt": "\u201cSnooze\u201d was a long-running hit from which SZA album?",
+      "prompt": "“Snooze” was a long-running hit from which SZA album?",
       "answer": "SOS",
       "wrong": [
         "Ctrl",
@@ -3649,7 +3649,7 @@
     },
     {
       "id": "wap",
-      "prompt": "Which two rappers teamed up for 2020\u2019s most talked-about number one?",
+      "prompt": "Which two rappers teamed up for 2020’s most talked-about number one?",
       "answer": "Cardi B and Megan Thee Stallion",
       "wrong": [
         "Nicki Minaj and Doja Cat",
@@ -3679,7 +3679,7 @@
     },
     {
       "id": "kiss-me-more",
-      "prompt": "Who features on Doja Cat\u2019s \u201cKiss Me More\u201d?",
+      "prompt": "Who features on Doja Cat’s “Kiss Me More”?",
       "answer": "SZA",
       "wrong": [
         "Ariana Grande",
@@ -3694,7 +3694,7 @@
     },
     {
       "id": "paint-town-red",
-      "prompt": "\u201cPaint the Town Red\u201d samples which Dionne Warwick classic?",
+      "prompt": "“Paint the Town Red” samples which Dionne Warwick classic?",
       "answer": "Walk On By",
       "wrong": [
         "I Say a Little Prayer",
@@ -3709,7 +3709,7 @@
     },
     {
       "id": "dynamite-bts",
-      "prompt": "What made BTS\u2019s \u201cDynamite\u201d different from their earlier singles?",
+      "prompt": "What made BTS’s “Dynamite” different from their earlier singles?",
       "answer": "It was entirely in English",
       "wrong": [
         "It was entirely acoustic",
@@ -3724,7 +3724,7 @@
     },
     {
       "id": "rain-on-me",
-      "prompt": "Which two artists duet on \u201cRain on Me\u201d?",
+      "prompt": "Which two artists duet on “Rain on Me”?",
       "answer": "Lady Gaga and Ariana Grande",
       "wrong": [
         "Dua Lipa and Miley Cyrus",
@@ -3739,7 +3739,7 @@
     },
     {
       "id": "break-my-heart",
-      "prompt": "\u201cBreak My Heart\u201d interpolates the guitar line from which INXS song?",
+      "prompt": "“Break My Heart” interpolates the guitar line from which INXS song?",
       "answer": "Need You Tonight",
       "wrong": [
         "Never Tear Us Apart",
@@ -3769,7 +3769,7 @@
     },
     {
       "id": "industry-baby",
-      "prompt": "Who features on Lil Nas X\u2019s \u201cIndustry Baby\u201d?",
+      "prompt": "Who features on Lil Nas X’s “Industry Baby”?",
       "answer": "Jack Harlow",
       "wrong": [
         "Lil Baby",
@@ -3784,11 +3784,11 @@
     },
     {
       "id": "first-class",
-      "prompt": "\u201cFirst Class\u201d samples which Fergie hit?",
+      "prompt": "“First Class” samples which Fergie hit?",
       "answer": "Glamorous",
       "wrong": [
         "Fergalicious",
-        "Big Girls Don\u2019t Cry",
+        "Big Girls Don’t Cry",
         "London Bridge"
       ],
       "song": "First Class",
@@ -3799,7 +3799,7 @@
     },
     {
       "id": "stay-laroi",
-      "prompt": "Who joins The Kid LAROI on \u201cStay\u201d?",
+      "prompt": "Who joins The Kid LAROI on “Stay”?",
       "answer": "Justin Bieber",
       "wrong": [
         "Post Malone",
@@ -3829,7 +3829,7 @@
     },
     {
       "id": "sour-album",
-      "prompt": "\u201cGood 4 U\u201d and \u201cDrivers License\u201d both come from which album?",
+      "prompt": "“Good 4 U” and “Drivers License” both come from which album?",
       "answer": "Sour",
       "wrong": [
         "Guts",
@@ -3889,7 +3889,7 @@
     },
     {
       "id": "lift-me-up",
-      "prompt": "Rihanna\u2019s \u201cLift Me Up\u201d was written for which film?",
+      "prompt": "Rihanna’s “Lift Me Up” was written for which film?",
       "answer": "Black Panther: Wakanda Forever",
       "wrong": [
         "Barbie",
@@ -3919,7 +3919,7 @@
     },
     {
       "id": "fortnight",
-      "prompt": "Who features on Taylor Swift\u2019s \u201cFortnight\u201d?",
+      "prompt": "Who features on Taylor Swift’s “Fortnight”?",
       "answer": "Post Malone",
       "wrong": [
         "Ed Sheeran",
@@ -3949,14 +3949,14 @@
     },
     {
       "id": "creepin",
-      "prompt": "\u201cCreepin\u2019\u201d is a remake of which Mario Winans hit?",
-      "answer": "I Don\u2019t Wanna Know",
+      "prompt": "“Creepin’” is a remake of which Mario Winans hit?",
+      "answer": "I Don’t Wanna Know",
       "wrong": [
         "Never Really Was",
-        "Don\u2019t Know",
+        "Don’t Know",
         "Enjoy Yourself"
       ],
-      "song": "Creepin\u2019",
+      "song": "Creepin’",
       "artist": "Metro Boomin, The Weeknd & 21 Savage",
       "year": 2022,
       "era": "20s",
@@ -3964,7 +3964,7 @@
     },
     {
       "id": "calm-down",
-      "prompt": "Which Nigerian singer\u2019s \u201cCalm Down\u201d became a global hit with Selena Gomez?",
+      "prompt": "Which Nigerian singer’s “Calm Down” became a global hit with Selena Gomez?",
       "answer": "Rema",
       "wrong": [
         "Burna Boy",
@@ -3983,7 +3983,7 @@
       "answer": "Fast Car",
       "wrong": [
         "The Boys of Summer",
-        "Free Fallin\u2019",
+        "Free Fallin’",
         "Angel from Montgomery"
       ],
       "song": "Fast Car",
@@ -3994,7 +3994,7 @@
     },
     {
       "id": "stick-season",
-      "prompt": "Which Vermont singer-songwriter broke through with \u201cStick Season\u201d?",
+      "prompt": "Which Vermont singer-songwriter broke through with “Stick Season”?",
       "answer": "Noah Kahan",
       "wrong": [
         "Zach Bryan",
@@ -4024,7 +4024,7 @@
     },
     {
       "id": "lose-control-swims",
-      "prompt": "Which singer had a long-running 2023 hit with \u201cLose Control\u201d?",
+      "prompt": "Which singer had a long-running 2023 hit with “Lose Control”?",
       "answer": "Teddy Swims",
       "wrong": [
         "Benson Boone",
@@ -4069,7 +4069,7 @@
     },
     {
       "id": "bar-song",
-      "prompt": "\u201cA Bar Song (Tipsy)\u201d interpolates a 2004 hit by whom?",
+      "prompt": "“A Bar Song (Tipsy)” interpolates a 2004 hit by whom?",
       "answer": "J-Kwon",
       "wrong": [
         "Chingy",
@@ -4088,7 +4088,7 @@
       "answer": "What Was I Made For?",
       "wrong": [
         "Dance the Night",
-        "I\u2019m Just Ken",
+        "I’m Just Ken",
         "Barbie World"
       ],
       "song": "What Was I Made For?",
@@ -4099,14 +4099,14 @@
     },
     {
       "id": "im-just-ken",
-      "prompt": "Who sings \u201cI\u2019m Just Ken\u201d in the Barbie film?",
+      "prompt": "Who sings “I’m Just Ken” in the Barbie film?",
       "answer": "Ryan Gosling",
       "wrong": [
         "Simu Liu",
         "Michael Cera",
         "Will Ferrell"
       ],
-      "song": "I\u2019m Just Ken",
+      "song": "I’m Just Ken",
       "artist": "Ryan Gosling",
       "year": 2023,
       "era": "20s",
@@ -4129,7 +4129,7 @@
     },
     {
       "id": "water-tyla",
-      "prompt": "Which South African singer broke through globally with \u201cWater\u201d?",
+      "prompt": "Which South African singer broke through globally with “Water”?",
       "answer": "Tyla",
       "wrong": [
         "Ayra Starr",
@@ -4144,7 +4144,7 @@
     },
     {
       "id": "save-your-tears",
-      "prompt": "Which Weeknd single followed \u201cBlinding Lights\u201d off the same album?",
+      "prompt": "Which Weeknd single followed “Blinding Lights” off the same album?",
       "answer": "Save Your Tears",
       "wrong": [
         "Take My Breath",
@@ -4159,7 +4159,7 @@
     },
     {
       "id": "luther-gnx",
-      "prompt": "Which SZA collaboration appears on Kendrick Lamar\u2019s GNX?",
+      "prompt": "Which SZA collaboration appears on Kendrick Lamar’s GNX?",
       "answer": "Luther",
       "wrong": [
         "All the Stars",
@@ -4171,6 +4171,1806 @@
       "year": 2024,
       "era": "20s",
       "difficulty": "medium"
+    },
+    {
+      "id": "walking-on-sunshine",
+      "prompt": "Katrina and the Waves spent 1985 singing about walking on what?",
+      "answer": "Sunshine",
+      "wrong": [
+        "Water",
+        "Air",
+        "Clouds"
+      ],
+      "song": "Walking on Sunshine",
+      "artist": "Katrina and the Waves",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "we-built-this-city",
+      "prompt": "Starship's 1985 chart-topper insists the city was built on what?",
+      "answer": "Rock and roll",
+      "wrong": [
+        "Broken dreams",
+        "Gold",
+        "Sand"
+      ],
+      "song": "We Built This City",
+      "artist": "Starship",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "power-of-love-huey",
+      "prompt": "Which Huey Lewis and the News song plays as Marty McFly skateboards to school in Back to the Future?",
+      "answer": "The Power of Love",
+      "wrong": [
+        "Hip to Be Square",
+        "I Want a New Drug",
+        "The Heart of Rock & Roll"
+      ],
+      "song": "The Power of Love",
+      "artist": "Huey Lewis and the News",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "higher-love",
+      "prompt": "Steve Winwood spent 1986 asking to be brought a higher what?",
+      "answer": "Love",
+      "wrong": [
+        "Ground",
+        "Power",
+        "Truth"
+      ],
+      "song": "Higher Love",
+      "artist": "Steve Winwood",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "walk-like-an-egyptian",
+      "prompt": "The Bangles' 1986 number one tells everyone to walk like what?",
+      "answer": "An Egyptian",
+      "wrong": [
+        "A Roman",
+        "A soldier",
+        "A robot"
+      ],
+      "song": "Walk Like an Egyptian",
+      "artist": "The Bangles",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "pour-some-sugar",
+      "prompt": "Def Leppard's 1987 rock staple asks to be poured some what?",
+      "answer": "Sugar",
+      "wrong": [
+        "Honey",
+        "Whiskey",
+        "Cream"
+      ],
+      "song": "Pour Some Sugar on Me",
+      "artist": "Def Leppard",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "man-in-the-mirror",
+      "prompt": "Which Michael Jackson song says that changing the world starts with the person staring back at you in the glass?",
+      "answer": "Man in the Mirror",
+      "wrong": [
+        "Bad",
+        "Beat It",
+        "Dirty Diana"
+      ],
+      "song": "Man in the Mirror",
+      "artist": "Michael Jackson",
+      "year": 1988,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "heaven-place-on-earth",
+      "prompt": "Belinda Carlisle's 1987 number one declares that heaven is a place where?",
+      "answer": "On earth",
+      "wrong": [
+        "In your arms",
+        "Far away",
+        "Above us"
+      ],
+      "song": "Heaven Is a Place on Earth",
+      "artist": "Belinda Carlisle",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "five-hundred-miles",
+      "prompt": "The Proclaimers promise to walk how many miles, and then the same again, to fall down at someone's door?",
+      "answer": "500",
+      "wrong": [
+        "100",
+        "1,000",
+        "50"
+      ],
+      "song": "I'm Gonna Be (500 Miles)",
+      "artist": "The Proclaimers",
+      "year": 1988,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "free-fallin",
+      "prompt": "In Tom Petty's “Free Fallin’,” the singer calls himself a bad boy for doing what to a good girl?",
+      "answer": "Breaking her heart",
+      "wrong": [
+        "Leaving town without her",
+        "Lying about his job",
+        "Selling her car"
+      ],
+      "song": "Free Fallin'",
+      "artist": "Tom Petty",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "we-didnt-start-the-fire",
+      "prompt": "Billy Joel rattles off four decades of headlines, then insists he didn't start what?",
+      "answer": "The fire",
+      "wrong": [
+        "The war",
+        "The rumour",
+        "The trouble"
+      ],
+      "song": "We Didn't Start the Fire",
+      "artist": "Billy Joel",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "straight-up",
+      "prompt": "Paula Abdul's 1988 number one asks for an answer delivered how?",
+      "answer": "Straight up",
+      "wrong": [
+        "In writing",
+        "Face to face",
+        "Tomorrow"
+      ],
+      "song": "Straight Up",
+      "artist": "Paula Abdul",
+      "year": 1988,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "shout-tears-for-fears",
+      "prompt": "Which Tears for Fears song repeatedly urges you to let it all out?",
+      "answer": "Shout",
+      "wrong": [
+        "Mad World",
+        "Head Over Heels",
+        "Sowing the Seeds of Love"
+      ],
+      "song": "Shout",
+      "artist": "Tears for Fears",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "you-spin-me-round",
+      "prompt": "Dead or Alive's 1985 hit compares being spun around to which household object?",
+      "answer": "A record",
+      "wrong": [
+        "A spinning top",
+        "A wheel",
+        "A fan"
+      ],
+      "song": "You Spin Me Round (Like a Record)",
+      "artist": "Dead or Alive",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "you-can-call-me-al",
+      "prompt": "Which Paul Simon song has a video in which Chevy Chase mimes the words while Simon looks on?",
+      "answer": "You Can Call Me Al",
+      "wrong": [
+        "Graceland",
+        "The Boy in the Bubble",
+        "Diamonds on the Soles of Her Shoes"
+      ],
+      "song": "You Can Call Me Al",
+      "artist": "Paul Simon",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "still-havent-found",
+      "prompt": "Which song from U2's The Joshua Tree admits the search is still unfinished?",
+      "answer": "I Still Haven't Found What I'm Looking For",
+      "wrong": [
+        "With or Without You",
+        "Where the Streets Have No Name",
+        "Bullet the Blue Sky"
+      ],
+      "song": "I Still Haven't Found What I'm Looking For",
+      "artist": "U2",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "broken-wings",
+      "prompt": "In Mr. Mister's “Broken Wings,” what is the listener urged to learn to do?",
+      "answer": "Fly",
+      "wrong": [
+        "Swim",
+        "Let go",
+        "Forgive"
+      ],
+      "song": "Broken Wings",
+      "artist": "Mr. Mister",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "word-up-cameo",
+      "prompt": "Cameo's 1986 funk hit has everyone saying which two words?",
+      "answer": "Word up",
+      "wrong": [
+        "Get down",
+        "Come on",
+        "Hold tight"
+      ],
+      "song": "Word Up!",
+      "artist": "Cameo",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "died-in-your-arms",
+      "prompt": "Which 1986 Cutting Crew hit describes dying in someone's arms that night?",
+      "answer": "(I Just) Died in Your Arms",
+      "wrong": [
+        "I've Been in Love Before",
+        "One for the Mockingbird",
+        "Any Colour You Like"
+      ],
+      "song": "(I Just) Died in Your Arms",
+      "artist": "Cutting Crew",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "she-drives-me-crazy",
+      "prompt": "Which band had a 1989 hit about being driven crazy like no one else could?",
+      "answer": "Fine Young Cannibals",
+      "wrong": [
+        "Simply Red",
+        "Wet Wet Wet",
+        "The Housemartins"
+      ],
+      "song": "She Drives Me Crazy",
+      "artist": "Fine Young Cannibals",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "invisible-touch",
+      "prompt": "Genesis's first US number one describes a woman with an invisible what?",
+      "answer": "Touch",
+      "wrong": [
+        "Hand",
+        "Smile",
+        "Thread"
+      ],
+      "song": "Invisible Touch",
+      "artist": "Genesis",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "right-here-waiting",
+      "prompt": "Richard Marx's 1989 ballad promises that, wherever she goes, he will be right here doing what?",
+      "answer": "Waiting",
+      "wrong": [
+        "Watching",
+        "Hoping",
+        "Dreaming"
+      ],
+      "song": "Right Here Waiting",
+      "artist": "Richard Marx",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "blame-it-on-the-rain",
+      "prompt": "Which act lost its Best New Artist Grammy after it emerged that the pair fronting it had not sung on the record?",
+      "answer": "Milli Vanilli",
+      "wrong": [
+        "Technotronic",
+        "Black Box",
+        "C+C Music Factory"
+      ],
+      "song": "Blame It on the Rain",
+      "artist": "Milli Vanilli",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "beds-are-burning",
+      "prompt": "Which Australian band's 1987 hit demanded that land be given back to its traditional owners?",
+      "answer": "Midnight Oil",
+      "wrong": [
+        "INXS",
+        "Crowded House",
+        "Men at Work"
+      ],
+      "song": "Beds Are Burning",
+      "artist": "Midnight Oil",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "baby-one-more-time",
+      "prompt": "Which 1998 debut single launched Britney Spears, with a video set in a school corridor?",
+      "answer": "...Baby One More Time",
+      "wrong": [
+        "Oops!... I Did It Again",
+        "Sometimes",
+        "Crazy"
+      ],
+      "song": "...Baby One More Time",
+      "artist": "Britney Spears",
+      "year": 1998,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "i-want-it-that-way",
+      "prompt": "Which Backstreet Boys hit insists, over and over, on having it one particular way?",
+      "answer": "I Want It That Way",
+      "wrong": [
+        "Everybody (Backstreet's Back)",
+        "As Long as You Love Me",
+        "Quit Playing Games (with My Heart)"
+      ],
+      "song": "I Want It That Way",
+      "artist": "Backstreet Boys",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "livin-la-vida-loca",
+      "prompt": "Ricky Martin's 1999 crossover smash is about living what kind of life?",
+      "answer": "La vida loca",
+      "wrong": [
+        "La vida buena",
+        "La dolce vita",
+        "La bamba"
+      ],
+      "song": "Livin' la Vida Loca",
+      "artist": "Ricky Martin",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "all-star-smash-mouth",
+      "prompt": "Which Smash Mouth song became inseparable from the film Shrek?",
+      "answer": "All Star",
+      "wrong": [
+        "Walkin' on the Sun",
+        "Then the Morning Comes",
+        "Can't Get Enough of You Baby"
+      ],
+      "song": "All Star",
+      "artist": "Smash Mouth",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "all-the-small-things",
+      "prompt": "Which blink-182 single's video sent up the boy bands of the day?",
+      "answer": "All the Small Things",
+      "wrong": [
+        "What's My Age Again?",
+        "Dammit",
+        "Adam's Song"
+      ],
+      "song": "All the Small Things",
+      "artist": "blink-182",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "buddy-holly-weezer",
+      "prompt": "Which Weezer video spliced the band into footage from Happy Days?",
+      "answer": "Buddy Holly",
+      "wrong": [
+        "Say It Ain't So",
+        "Undone – The Sweater Song",
+        "Island in the Sun"
+      ],
+      "song": "Buddy Holly",
+      "artist": "Weezer",
+      "year": 1994,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "the-sign-ace-of-base",
+      "prompt": "Ace of Base's 1993 hit opens their eyes to what?",
+      "answer": "The sign",
+      "wrong": [
+        "The light",
+        "The future",
+        "The truth"
+      ],
+      "song": "The Sign",
+      "artist": "Ace of Base",
+      "year": 1993,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "kiss-from-a-rose",
+      "prompt": "Which Seal ballad was lifted to number one by the film Batman Forever?",
+      "answer": "Kiss from a Rose",
+      "wrong": [
+        "Crazy",
+        "Love's Divine",
+        "Prayer for the Dying"
+      ],
+      "song": "Kiss from a Rose",
+      "artist": "Seal",
+      "year": 1994,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "two-princes",
+      "prompt": "In the Spin Doctors' 1991 hit, how many princes are kneeling before her?",
+      "answer": "Two",
+      "wrong": [
+        "Three",
+        "One",
+        "Four"
+      ],
+      "song": "Two Princes",
+      "artist": "Spin Doctors",
+      "year": 1991,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "semi-charmed-life",
+      "prompt": "Which Third Eye Blind hit pairs a bright sing-along hook with a bleak story about addiction?",
+      "answer": "Semi-Charmed Life",
+      "wrong": [
+        "Jumper",
+        "How's It Going to Be",
+        "Never Let You Go"
+      ],
+      "song": "Semi-Charmed Life",
+      "artist": "Third Eye Blind",
+      "year": 1997,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "im-too-sexy",
+      "prompt": "Right Said Fred's 1991 novelty hit declares the singer too sexy for which item of clothing?",
+      "answer": "His shirt",
+      "wrong": [
+        "His hat",
+        "His coat",
+        "His shoes"
+      ],
+      "song": "I'm Too Sexy",
+      "artist": "Right Said Fred",
+      "year": 1991,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "end-of-the-road",
+      "prompt": "Which Boyz II Men ballad refuses to accept that the relationship has reached its finish?",
+      "answer": "End of the Road",
+      "wrong": [
+        "I'll Make Love to You",
+        "Motownphilly",
+        "On Bended Knee"
+      ],
+      "song": "End of the Road",
+      "artist": "Boyz II Men",
+      "year": 1992,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "everything-i-do-bryan-adams",
+      "prompt": "Bryan Adams' enormous 1991 ballad was the theme to which Kevin Costner film?",
+      "answer": "Robin Hood: Prince of Thieves",
+      "wrong": [
+        "Dances with Wolves",
+        "Field of Dreams",
+        "The Bodyguard"
+      ],
+      "song": "(Everything I Do) I Do It for You",
+      "artist": "Bryan Adams",
+      "year": 1991,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "all-i-wanna-do",
+      "prompt": "Sheryl Crow's 1994 breakthrough says that all she wants to do is what?",
+      "answer": "Have some fun",
+      "wrong": [
+        "Go home",
+        "Be with you",
+        "Drive all night"
+      ],
+      "song": "All I Wanna Do",
+      "artist": "Sheryl Crow",
+      "year": 1994,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "creep-radiohead",
+      "prompt": "In Radiohead's “Creep,” the singer calls himself a creep and what else?",
+      "answer": "A weirdo",
+      "wrong": [
+        "A liar",
+        "A stranger",
+        "A ghost"
+      ],
+      "song": "Creep",
+      "artist": "Radiohead",
+      "year": 1992,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nineteen-seventy-nine",
+      "prompt": "Which Smashing Pumpkins song takes its title from a year?",
+      "answer": "1979",
+      "wrong": [
+        "Tonight, Tonight",
+        "Disarm",
+        "Today"
+      ],
+      "song": "1979",
+      "artist": "The Smashing Pumpkins",
+      "year": 1995,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "common-people",
+      "prompt": "Which Pulp song skewers a wealthy art student who wants to live like ordinary people?",
+      "answer": "Common People",
+      "wrong": [
+        "Disco 2000",
+        "Babies",
+        "Mis-Shapes"
+      ],
+      "song": "Common People",
+      "artist": "Pulp",
+      "year": 1995,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "doo-wop-that-thing",
+      "prompt": "Which single from Lauryn Hill's solo debut warns both men and women about chasing the wrong thing?",
+      "answer": "Doo Wop (That Thing)",
+      "wrong": [
+        "Ex-Factor",
+        "Everything Is Everything",
+        "To Zion"
+      ],
+      "song": "Doo Wop (That Thing)",
+      "artist": "Lauryn Hill",
+      "year": 1998,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "regulate-warren-g",
+      "prompt": "Which 1994 hit pairs Warren G with Nate Dogg over a Michael McDonald sample?",
+      "answer": "Regulate",
+      "wrong": [
+        "Gin and Juice",
+        "Nuthin' but a ‘G’ Thang",
+        "Ain't No Fun"
+      ],
+      "song": "Regulate",
+      "artist": "Warren G ft. Nate Dogg",
+      "year": 1994,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "the-boy-is-mine",
+      "prompt": "Which 1998 duet has two singers arguing over the same man?",
+      "answer": "The Boy Is Mine",
+      "wrong": [
+        "No Scrubs",
+        "Say My Name",
+        "Weak"
+      ],
+      "song": "The Boy Is Mine",
+      "artist": "Brandy & Monica",
+      "year": 1998,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "runaway-train",
+      "prompt": "Which 1993 video drew attention to its cause by featuring photographs of missing children?",
+      "answer": "Runaway Train",
+      "wrong": [
+        "Jeremy",
+        "Black Hole Sun",
+        "Mr. Jones"
+      ],
+      "song": "Runaway Train",
+      "artist": "Soul Asylum",
+      "year": 1993,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "stay-lisa-loeb",
+      "prompt": "Which 1994 hit came off the Reality Bites soundtrack and was sung by an artist with no record deal at the time?",
+      "answer": "Stay (I Missed You)",
+      "wrong": [
+        "Linger",
+        "Torn",
+        "Fade Into You"
+      ],
+      "song": "Stay (I Missed You)",
+      "artist": "Lisa Loeb",
+      "year": 1994,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "firestarter-prodigy",
+      "prompt": "Which electronic act caused a stir in 1996 with a black-and-white video filmed in a disused tunnel?",
+      "answer": "The Prodigy",
+      "wrong": [
+        "The Chemical Brothers",
+        "Fatboy Slim",
+        "Underworld"
+      ],
+      "song": "Firestarter",
+      "artist": "The Prodigy",
+      "year": 1996,
+      "era": "90s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "cream-wu-tang",
+      "prompt": "In the Wu-Tang Clan song, what does the acronym C.R.E.A.M. stand for?",
+      "answer": "Cash Rules Everything Around Me",
+      "wrong": [
+        "Crime Rules Everything Around Me",
+        "Cash Runs Everything and More",
+        "Chaos Reigns Everywhere Around Me"
+      ],
+      "song": "C.R.E.A.M.",
+      "artist": "Wu-Tang Clan",
+      "year": 1993,
+      "era": "90s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "ms-jackson",
+      "prompt": "In OutKast's “Ms. Jackson,” who is the apology aimed at?",
+      "answer": "His ex-girlfriend's mother",
+      "wrong": [
+        "His own mother",
+        "A schoolteacher",
+        "A next-door neighbour"
+      ],
+      "song": "Ms. Jackson",
+      "artist": "OutKast",
+      "year": 2000,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "i-gotta-feeling",
+      "prompt": "The Black Eyed Peas' 2009 anthem has a feeling that tonight is going to be what?",
+      "answer": "A good night",
+      "wrong": [
+        "A long night",
+        "The last night",
+        "A cold night"
+      ],
+      "song": "I Gotta Feeling",
+      "artist": "The Black Eyed Peas",
+      "year": 2009,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "complicated-avril",
+      "prompt": "Avril Lavigne's debut single asks why someone had to go and make things so what?",
+      "answer": "Complicated",
+      "wrong": [
+        "Jealous",
+        "Famous",
+        "Grown up"
+      ],
+      "song": "Complicated",
+      "artist": "Avril Lavigne",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "drops-of-jupiter",
+      "prompt": "Which Train song asks whether she missed him while she was out among the stars?",
+      "answer": "Drops of Jupiter",
+      "wrong": [
+        "Hey, Soul Sister",
+        "Meet Virginia",
+        "Marry Me"
+      ],
+      "song": "Drops of Jupiter",
+      "artist": "Train",
+      "year": 2001,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "the-reason-hoobastank",
+      "prompt": "Hoobastank's 2003 ballad tells someone they are the reason that he is doing what?",
+      "answer": "Changing",
+      "wrong": [
+        "Leaving",
+        "Singing",
+        "Waiting"
+      ],
+      "song": "The Reason",
+      "artist": "Hoobastank",
+      "year": 2003,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "unwritten",
+      "prompt": "Natasha Bedingfield's 2004 hit says the rest of your story is still what?",
+      "answer": "Unwritten",
+      "wrong": [
+        "Already written",
+        "Forgotten",
+        "Not yours"
+      ],
+      "song": "Unwritten",
+      "artist": "Natasha Bedingfield",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "how-to-save-a-life",
+      "prompt": "Which band had a 2005 piano ballad about failing to reach a friend in trouble?",
+      "answer": "The Fray",
+      "wrong": [
+        "Lifehouse",
+        "Keane",
+        "Augustana"
+      ],
+      "song": "How to Save a Life",
+      "artist": "The Fray",
+      "year": 2005,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bad-day-powter",
+      "prompt": "Daniel Powter's 2005 hit tells you that you have had what sort of day?",
+      "answer": "A bad day",
+      "wrong": [
+        "A long day",
+        "The best day",
+        "A strange day"
+      ],
+      "song": "Bad Day",
+      "artist": "Daniel Powter",
+      "year": 2005,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "im-yours-mraz",
+      "prompt": "Which Jason Mraz song is a sunny ukulele-led promise that he has already given in?",
+      "answer": "I'm Yours",
+      "wrong": [
+        "I Won't Give Up",
+        "Lucky",
+        "The Remedy"
+      ],
+      "song": "I'm Yours",
+      "artist": "Jason Mraz",
+      "year": 2008,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "this-love-maroon-5",
+      "prompt": "Which Maroon 5 single from Songs About Jane opens on a piano riff and the end of a relationship?",
+      "answer": "This Love",
+      "wrong": [
+        "She Will Be Loved",
+        "Sunday Morning",
+        "Harder to Breathe"
+      ],
+      "song": "This Love",
+      "artist": "Maroon 5",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sugar-were-goin-down",
+      "prompt": "Which Fall Out Boy single broke them out of the emo scene in 2005?",
+      "answer": "Sugar, We're Goin Down",
+      "wrong": [
+        "Thnks fr th Mmrs",
+        "Dance, Dance",
+        "This Ain't a Scene"
+      ],
+      "song": "Sugar, We're Goin Down",
+      "artist": "Fall Out Boy",
+      "year": 2005,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "i-write-sins",
+      "prompt": "Which Panic! at the Disco song has a video in which the singer gatecrashes a wedding?",
+      "answer": "I Write Sins Not Tragedies",
+      "wrong": [
+        "Nine in the Afternoon",
+        "Time to Dance",
+        "But It's Better If You Do"
+      ],
+      "song": "I Write Sins Not Tragedies",
+      "artist": "Panic! at the Disco",
+      "year": 2006,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "fallin-alicia-keys",
+      "prompt": "Alicia Keys' 2001 debut single is about keeping on doing what, in and out of love?",
+      "answer": "Falling",
+      "wrong": [
+        "Running",
+        "Trying",
+        "Waiting"
+      ],
+      "song": "Fallin'",
+      "artist": "Alicia Keys",
+      "year": 2001,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "beautiful-aguilera",
+      "prompt": "Which Christina Aguilera ballad insists that words cannot bring you down?",
+      "answer": "Beautiful",
+      "wrong": [
+        "Fighter",
+        "Genie in a Bottle",
+        "Can't Hold Us Down"
+      ],
+      "song": "Beautiful",
+      "artist": "Christina Aguilera",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "last-nite-strokes",
+      "prompt": "Which Strokes single became the calling card of the early-2000s New York guitar revival?",
+      "answer": "Last Nite",
+      "wrong": [
+        "Reptilia",
+        "Someday",
+        "Hard to Explain"
+      ],
+      "song": "Last Nite",
+      "artist": "The Strokes",
+      "year": 2001,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "float-on",
+      "prompt": "Which Modest Mouse single insists that, bad luck aside, things will work out?",
+      "answer": "Float On",
+      "wrong": [
+        "Dashboard",
+        "Ocean Breathes Salty",
+        "The World at Large"
+      ],
+      "song": "Float On",
+      "artist": "Modest Mouse",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "kids-mgmt",
+      "prompt": "Which MGMT song from Oracular Spectacular rides a bright synth riff and a chorus addressed to kids?",
+      "answer": "Kids",
+      "wrong": [
+        "Electric Feel",
+        "Time to Pretend",
+        "Weekend Wars"
+      ],
+      "song": "Kids",
+      "artist": "MGMT",
+      "year": 2008,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "use-somebody",
+      "prompt": "Which Kings of Leon single from Only by the Night is about wanting someone, anyone, to notice?",
+      "answer": "Use Somebody",
+      "wrong": [
+        "Sex on Fire",
+        "Closer",
+        "Notion"
+      ],
+      "song": "Use Somebody",
+      "artist": "Kings of Leon",
+      "year": 2008,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "work-it-missy",
+      "prompt": "Which Missy Elliott single famously runs one line of its hook backwards?",
+      "answer": "Work It",
+      "wrong": [
+        "Get Ur Freak On",
+        "Lose Control",
+        "Gossip Folks"
+      ],
+      "song": "Work It",
+      "artist": "Missy Elliott",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ninety-nine-problems",
+      "prompt": "Which Jay-Z track from The Black Album is built on a Rick Rubin production and a blunt refrain about his troubles?",
+      "answer": "99 Problems",
+      "wrong": [
+        "Dirt Off Your Shoulder",
+        "Change Clothes",
+        "Encore"
+      ],
+      "song": "99 Problems",
+      "artist": "Jay-Z",
+      "year": 2003,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "somewhere-only-we-know",
+      "prompt": "Which Keane song, led by piano rather than guitar, describes going back to a place the two of them share?",
+      "answer": "Somewhere Only We Know",
+      "wrong": [
+        "Everybody's Changing",
+        "Bedshaped",
+        "This Is the Last Time"
+      ],
+      "song": "Somewhere Only We Know",
+      "artist": "Keane",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "dilemma-nelly",
+      "prompt": "Which 2002 duet pairs Nelly with Kelly Rowland and a woman texting on a kitchen appliance in the video?",
+      "answer": "Dilemma",
+      "wrong": [
+        "Hot in Herre",
+        "Ride wit Me",
+        "Air Force Ones"
+      ],
+      "song": "Dilemma",
+      "artist": "Nelly ft. Kelly Rowland",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "follow-you-into-the-dark",
+      "prompt": "Which Death Cab for Cutie song is just voice and acoustic guitar, promising to follow someone wherever they end up?",
+      "answer": "I Will Follow You into the Dark",
+      "wrong": [
+        "Soul Meets Body",
+        "Transatlanticism",
+        "Title and Registration"
+      ],
+      "song": "I Will Follow You into the Dark",
+      "artist": "Death Cab for Cutie",
+      "year": 2005,
+      "era": "00s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "a-punk",
+      "prompt": "Which Vampire Weekend single from their debut album runs under two and a half minutes and bounces on a skipping guitar line?",
+      "answer": "A-Punk",
+      "wrong": [
+        "Oxford Comma",
+        "Cape Cod Kwassa Kwassa",
+        "Mansard Roof"
+      ],
+      "song": "A-Punk",
+      "artist": "Vampire Weekend",
+      "year": 2008,
+      "era": "00s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "shape-of-you",
+      "prompt": "Which Ed Sheeran song says he is in love with the shape of someone?",
+      "answer": "Shape of You",
+      "wrong": [
+        "Perfect",
+        "Castle on the Hill",
+        "Photograph"
+      ],
+      "song": "Shape of You",
+      "artist": "Ed Sheeran",
+      "year": 2017,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "blank-space",
+      "prompt": "Which Taylor Swift song plays up her tabloid reputation for collecting ex-boyfriends?",
+      "answer": "Blank Space",
+      "wrong": [
+        "Style",
+        "Wildest Dreams",
+        "Delicate"
+      ],
+      "song": "Blank Space",
+      "artist": "Taylor Swift",
+      "year": 2014,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "radioactive",
+      "prompt": "Which Imagine Dragons single announces that the singer is waking up to ash and dust?",
+      "answer": "Radioactive",
+      "wrong": [
+        "Demons",
+        "It's Time",
+        "On Top of the World"
+      ],
+      "song": "Radioactive",
+      "artist": "Imagine Dragons",
+      "year": 2012,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "wrecking-ball",
+      "prompt": "Miley Cyrus's 2013 ballad says she came in like what?",
+      "answer": "A wrecking ball",
+      "wrong": [
+        "A hurricane",
+        "A freight train",
+        "A thunderclap"
+      ],
+      "song": "Wrecking Ball",
+      "artist": "Miley Cyrus",
+      "year": 2013,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "party-rock-anthem",
+      "prompt": "LMFAO's 2011 hit warns that every day they are doing what?",
+      "answer": "Shuffling",
+      "wrong": [
+        "Dancing",
+        "Partying",
+        "Winning"
+      ],
+      "song": "Party Rock Anthem",
+      "artist": "LMFAO",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "what-makes-you-beautiful",
+      "prompt": "One Direction's debut single says that what makes her beautiful is that she doesn't know what?",
+      "answer": "That she's beautiful",
+      "wrong": [
+        "How to dance",
+        "His name",
+        "Where he lives"
+      ],
+      "song": "What Makes You Beautiful",
+      "artist": "One Direction",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "roar-katy-perry",
+      "prompt": "Which Katy Perry song compares her newly found voice to a lion's?",
+      "answer": "Roar",
+      "wrong": [
+        "Part of Me",
+        "Wide Awake",
+        "This Is How We Do"
+      ],
+      "song": "Roar",
+      "artist": "Katy Perry",
+      "year": 2013,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "love-me-like-you-do",
+      "prompt": "Which Ellie Goulding hit was written for the Fifty Shades of Grey soundtrack?",
+      "answer": "Love Me Like You Do",
+      "wrong": [
+        "Lights",
+        "Burn",
+        "On My Mind"
+      ],
+      "song": "Love Me Like You Do",
+      "artist": "Ellie Goulding",
+      "year": 2015,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "shut-up-and-dance",
+      "prompt": "Which Walk the Moon song insists that this woman is his destiny, so stop talking and dance?",
+      "answer": "Shut Up and Dance",
+      "wrong": [
+        "Anna Sun",
+        "One Foot",
+        "Different Colors"
+      ],
+      "song": "Shut Up and Dance",
+      "artist": "Walk the Moon",
+      "year": 2014,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "moves-like-jagger",
+      "prompt": "Maroon 5's 2011 hit boasts that he has moves like which Rolling Stone?",
+      "answer": "Mick Jagger",
+      "wrong": [
+        "Keith Richards",
+        "Charlie Watts",
+        "Ronnie Wood"
+      ],
+      "song": "Moves Like Jagger",
+      "artist": "Maroon 5 ft. Christina Aguilera",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "timber-pitbull",
+      "prompt": "Which 2013 Pitbull and Kesha hit shouts a lumberjack's warning as its hook?",
+      "answer": "Timber",
+      "wrong": [
+        "Give Me Everything",
+        "Fireball",
+        "Feel This Moment"
+      ],
+      "song": "Timber",
+      "artist": "Pitbull ft. Kesha",
+      "year": 2013,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gods-plan",
+      "prompt": "Which Drake song has a video in which he gives away nearly a million dollars around Miami?",
+      "answer": "God's Plan",
+      "wrong": [
+        "Nice for What",
+        "Hotline Bling",
+        "Started from the Bottom"
+      ],
+      "song": "God's Plan",
+      "artist": "Drake",
+      "year": 2018,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cheap-thrills",
+      "prompt": "Which Sia song says she doesn't need money to have a good time tonight?",
+      "answer": "Cheap Thrills",
+      "wrong": [
+        "Chandelier",
+        "Elastic Heart",
+        "The Greatest"
+      ],
+      "song": "Cheap Thrills",
+      "artist": "Sia",
+      "year": 2016,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cant-hold-us",
+      "prompt": "Which Macklemore and Ryan Lewis single from The Heist is a breathless victory lap with a soaring Ray Dalton chorus?",
+      "answer": "Can't Hold Us",
+      "wrong": [
+        "Same Love",
+        "Downtown",
+        "White Walls"
+      ],
+      "song": "Can't Hold Us",
+      "artist": "Macklemore & Ryan Lewis",
+      "year": 2013,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "little-talks",
+      "prompt": "Which Of Monsters and Men song trades verses between a man and a woman over a brass hook?",
+      "answer": "Little Talks",
+      "wrong": [
+        "Mountain Sound",
+        "Dirty Paws",
+        "King and Lionheart"
+      ],
+      "song": "Little Talks",
+      "artist": "Of Monsters and Men",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "redbone",
+      "prompt": "Which Childish Gambino song warns, in falsetto, that you had better stay woke?",
+      "answer": "Redbone",
+      "wrong": [
+        "This Is America",
+        "Feels Like Summer",
+        "3005"
+      ],
+      "song": "Redbone",
+      "artist": "Childish Gambino",
+      "year": 2016,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "less-i-know-the-better",
+      "prompt": "Which Tame Impala song tells a jealous story over one of the decade's most recognisable basslines?",
+      "answer": "The Less I Know the Better",
+      "wrong": [
+        "Let It Happen",
+        "Elephant",
+        "Feels Like We Only Go Backwards"
+      ],
+      "song": "The Less I Know the Better",
+      "artist": "Tame Impala",
+      "year": 2015,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "latch-disclosure",
+      "prompt": "Which Disclosure track gave Sam Smith their first chart breakthrough?",
+      "answer": "Latch",
+      "wrong": [
+        "White Noise",
+        "You & Me",
+        "Omen"
+      ],
+      "song": "Latch",
+      "artist": "Disclosure ft. Sam Smith",
+      "year": 2012,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "alright-kendrick",
+      "prompt": "Which Kendrick Lamar song from To Pimp a Butterfly became a protest chant?",
+      "answer": "Alright",
+      "wrong": [
+        "King Kunta",
+        "i",
+        "The Blacker the Berry"
+      ],
+      "song": "Alright",
+      "artist": "Kendrick Lamar",
+      "year": 2015,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "i-like-it-cardi",
+      "prompt": "Which Cardi B single samples a 1960s boogaloo record and brings in Bad Bunny and J Balvin?",
+      "answer": "I Like It",
+      "wrong": [
+        "Bodak Yellow",
+        "Money",
+        "Please Me"
+      ],
+      "song": "I Like It",
+      "artist": "Cardi B, Bad Bunny & J Balvin",
+      "year": 2018,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sicko-mode",
+      "prompt": "Which Travis Scott track switches beat entirely partway through and opens with a Drake verse?",
+      "answer": "Sicko Mode",
+      "wrong": [
+        "Antidote",
+        "Goosebumps",
+        "Stargazing"
+      ],
+      "song": "Sicko Mode",
+      "artist": "Travis Scott",
+      "year": 2018,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "high-hopes",
+      "prompt": "Which Panic! at the Disco song turned a brass fanfare into a stadium singalong about ambition?",
+      "answer": "High Hopes",
+      "wrong": [
+        "Say Amen (Saturday Night)",
+        "Hey Look Ma, I Made It",
+        "Victorious"
+      ],
+      "song": "High Hopes",
+      "artist": "Panic! at the Disco",
+      "year": 2018,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "eighteen-hundred",
+      "prompt": "Which 2017 song took its title from the telephone number of a suicide prevention hotline?",
+      "answer": "1-800-273-8255",
+      "wrong": [
+        "Sad!",
+        "Lucid Dreams",
+        "Numb"
+      ],
+      "song": "1-800-273-8255",
+      "artist": "Logic ft. Alessia Cara & Khalid",
+      "year": 2017,
+      "era": "10s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "xo-tour-llif3",
+      "prompt": "Which Lil Uzi Vert song pairs a bleak refrain about his friends with one of 2017's biggest hooks?",
+      "answer": "XO Tour Llif3",
+      "wrong": [
+        "Money Longer",
+        "The Way Life Goes",
+        "Do What I Want"
+      ],
+      "song": "XO Tour Llif3",
+      "artist": "Lil Uzi Vert",
+      "year": 2017,
+      "era": "10s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "we-dont-talk-about-bruno",
+      "prompt": "In the song from Encanto, which member of the family is everyone told not to talk about?",
+      "answer": "Bruno",
+      "wrong": [
+        "Camilo",
+        "Félix",
+        "Agustín"
+      ],
+      "song": "We Don't Talk About Bruno",
+      "artist": "Cast of Encanto",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "watermelon-sugar",
+      "prompt": "Which Harry Styles song takes its title from a fruit and spent the summer of 2020 everywhere?",
+      "answer": "Watermelon Sugar",
+      "wrong": [
+        "Adore You",
+        "Golden",
+        "Falling"
+      ],
+      "song": "Watermelon Sugar",
+      "artist": "Harry Styles",
+      "year": 2020,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "peaches-bieber",
+      "prompt": "In Justin Bieber's “Peaches,” which US state do the peaches come from?",
+      "answer": "Georgia",
+      "wrong": [
+        "Florida",
+        "California",
+        "Alabama"
+      ],
+      "song": "Peaches",
+      "artist": "Justin Bieber",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "easy-on-me",
+      "prompt": "Which Adele single, her comeback after six years away, asks to be gone easy on?",
+      "answer": "Easy on Me",
+      "wrong": [
+        "Oh My God",
+        "I Drink Wine",
+        "Hold On"
+      ],
+      "song": "Easy on Me",
+      "artist": "Adele",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "last-night-wallen",
+      "prompt": "Which Morgan Wallen song dominated 2023 with a story about a fight and a promise not to leave?",
+      "answer": "Last Night",
+      "wrong": [
+        "Thinkin' Bout Me",
+        "You Proof",
+        "Wasted on You"
+      ],
+      "song": "Last Night",
+      "artist": "Morgan Wallen",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "too-sweet",
+      "prompt": "Which Hozier song from 2024 sets his own bitter tastes against a lover who likes everything sweet?",
+      "answer": "Too Sweet",
+      "wrong": [
+        "Take Me to Church",
+        "Eat Your Young",
+        "Francesca"
+      ],
+      "song": "Too Sweet",
+      "artist": "Hozier",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bones-imagine-dragons",
+      "prompt": "Which Imagine Dragons song from 2022 has a hook about rattling bones?",
+      "answer": "Bones",
+      "wrong": [
+        "Enemy",
+        "Believer",
+        "Thunder"
+      ],
+      "song": "Bones",
+      "artist": "Imagine Dragons",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "im-good-blue",
+      "prompt": "Which 2022 David Guetta and Bebe Rexha hit rebuilt a 1990s Eiffel 65 song into a club record?",
+      "answer": "I'm Good (Blue)",
+      "wrong": [
+        "Baby Don't Hurt Me",
+        "Hey Mama",
+        "Titanium"
+      ],
+      "song": "I'm Good (Blue)",
+      "artist": "David Guetta & Bebe Rexha",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "greedy-tate-mcrae",
+      "prompt": "Which Tate McRae song from 2023 became a dance-floor and TikTok staple with a one-word title about wanting more?",
+      "answer": "Greedy",
+      "wrong": [
+        "Exes",
+        "Run for the Hills",
+        "You Broke Me First"
+      ],
+      "song": "Greedy",
+      "artist": "Tate McRae",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "end-of-beginning",
+      "prompt": "Which song became a TikTok phenomenon in 2024 as an ode to Chicago, recorded by Stranger Things actor Joe Keery under the name Djo?",
+      "answer": "End of Beginning",
+      "wrong": [
+        "Stick Season",
+        "Beautiful Things",
+        "Lose Control"
+      ],
+      "song": "End of Beginning",
+      "artist": "Djo",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "taste-sabrina",
+      "prompt": "Which Sabrina Carpenter single from Short n' Sweet has a horror-film video with Jenna Ortega?",
+      "answer": "Taste",
+      "wrong": [
+        "Espresso",
+        "Please Please Please",
+        "Bed Chem"
+      ],
+      "song": "Taste",
+      "artist": "Sabrina Carpenter",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "lunch-billie",
+      "prompt": "Which Billie Eilish song from Hit Me Hard and Soft takes its title from a meal?",
+      "answer": "Lunch",
+      "wrong": [
+        "Chihiro",
+        "Birds of a Feather",
+        "Wildflower"
+      ],
+      "song": "Lunch",
+      "artist": "Billie Eilish",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "pink-pony-club",
+      "prompt": "Which Chappell Roan song is about leaving a small town to dance at a club in West Hollywood?",
+      "answer": "Pink Pony Club",
+      "wrong": [
+        "Good Luck, Babe!",
+        "HOT TO GO!",
+        "Red Wine Supernova"
+      ],
+      "song": "Pink Pony Club",
+      "artist": "Chappell Roan",
+      "year": 2020,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "beggin-maneskin",
+      "prompt": "Which band won Eurovision in 2021 and then took a cover of “Beggin’” around the world?",
+      "answer": "Måneskin",
+      "wrong": [
+        "Greta Van Fleet",
+        "The Struts",
+        "Palaye Royale"
+      ],
+      "song": "Beggin'",
+      "artist": "Måneskin",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "titi-me-pregunto",
+      "prompt": "Which Bad Bunny song from Un Verano Sin Ti is built on a Dominican dembow beat and a question from his auntie?",
+      "answer": "Tití Me Preguntó",
+      "wrong": [
+        "Me Porto Bonito",
+        "Moscow Mule",
+        "Ojitos Lindos"
+      ],
+      "song": "Tití Me Preguntó",
+      "artist": "Bad Bunny",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "something-in-the-orange",
+      "prompt": "Which Zach Bryan song turned a sparse breakup ballad into a country crossover hit in 2022?",
+      "answer": "Something in the Orange",
+      "wrong": [
+        "I Remember Everything",
+        "Heading South",
+        "Revival"
+      ],
+      "song": "Something in the Orange",
+      "artist": "Zach Bryan",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "my-love-mine-all-mine",
+      "prompt": "Which Mitski song became an unlikely global hit in 2023, singing to the moon about what the singer can call her own?",
+      "answer": "My Love Mine All Mine",
+      "wrong": [
+        "Washing Machine Heart",
+        "Nobody",
+        "Your Best American Girl"
+      ],
+      "song": "My Love Mine All Mine",
+      "artist": "Mitski",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "essence-wizkid",
+      "prompt": "Which Wizkid and Tems song is often credited with breaking Afrobeats into the American mainstream?",
+      "answer": "Essence",
+      "wrong": [
+        "Calm Down",
+        "Last Last",
+        "Peru"
+      ],
+      "song": "Essence",
+      "artist": "Wizkid ft. Tems",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "boys-a-liar",
+      "prompt": "Which PinkPantheress song was remade into a 2023 hit by adding an Ice Spice verse?",
+      "answer": "Boy's a Liar Pt. 2",
+      "wrong": [
+        "Mosquito",
+        "Pain",
+        "Just for Me"
+      ],
+      "song": "Boy's a Liar Pt. 2",
+      "artist": "PinkPantheress & Ice Spice",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "need-a-favor",
+      "prompt": "Which Jelly Roll song admits he only prays when he wants something?",
+      "answer": "Need a Favor",
+      "wrong": [
+        "Save Me",
+        "Son of a Sinner",
+        "Halfway to Hell"
+      ],
+      "song": "Need a Favor",
+      "artist": "Jelly Roll",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "thats-so-true",
+      "prompt": "Which Gracie Abrams song became her biggest hit after being added to a 2024 reissue of her album?",
+      "answer": "That's So True",
+      "wrong": [
+        "Close to You",
+        "I Love You, I'm Sorry",
+        "Risk"
+      ],
+      "song": "That's So True",
+      "artist": "Gracie Abrams",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "three-sixty-charli",
+      "prompt": "Which Charli XCX song opens the album Brat?",
+      "answer": "360",
+      "wrong": [
+        "Apple",
+        "Von Dutch",
+        "Talk Talk"
+      ],
+      "song": "360",
+      "artist": "Charli XCX",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "denial-is-a-river",
+      "prompt": "Which Doechii track is built as a conversation with herself, from the 2024 mixtape Alligator Bites Never Heal?",
+      "answer": "Denial Is a River",
+      "wrong": [
+        "Nissan Altima",
+        "Boiled Peanuts",
+        "Catfish"
+      ],
+      "song": "Denial Is a River",
+      "artist": "Doechii",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "tv-off",
+      "prompt": "Which track from Kendrick Lamar's GNX is best known for the moment he bellows his producer's name?",
+      "answer": "TV Off",
+      "wrong": [
+        "Squabble Up",
+        "Peekaboo",
+        "Man at the Garden"
+      ],
+      "song": "TV Off",
+      "artist": "Kendrick Lamar",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "hard"
     }
   ]
 }
