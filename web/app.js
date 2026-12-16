@@ -142,9 +142,10 @@ var wakeLock = null;
 /**
  * The tablet or laptop casting to the TV will dim and sleep part way through
  * a round otherwise, and on this design that costs more than the picture —
- * the host screen is a poll as well as a display. Supported in Chrome, Edge
- * and Safari 16.4 and up; everywhere else this quietly does nothing and the
- * host has to keep their own screen awake.
+ * the host screen is a poll as well as a display. Players get it too: a phone
+ * that locks itself between questions is a player who misses the next one and
+ * blames the game. Supported in Chrome, Edge and Safari 16.4 and up;
+ * everywhere else this quietly does nothing.
  */
 async function holdScreenAwake() {
   if (!("wakeLock" in navigator) || wakeLock) return;
@@ -786,6 +787,7 @@ async function joinRoom() {
     S.playerToken = out.playerToken;
     S.mode = "player";
     S.joinError = null;
+    holdScreenAwake(); // still inside the tap that joined
     save();
     applyRoom(out.room);
     schedulePoll();
@@ -889,7 +891,7 @@ document.addEventListener("visibilitychange", function () {
   if (document.hidden || !S.code) return;
   poll();
   // a wake lock does not survive the tab being hidden, so take it again
-  if (S.mode === "host") holdScreenAwake();
+  holdScreenAwake();
 });
 
 /* ------------------------------------------------------------------- boot */
@@ -912,7 +914,7 @@ document.addEventListener("visibilitychange", function () {
     S.playerId = saved.playerId;
     render();
     poll();
-    if (S.mode === "host") holdScreenAwake();
+    holdScreenAwake();
     return;
   }
 
