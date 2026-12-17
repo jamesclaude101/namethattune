@@ -128,8 +128,14 @@
 
 <template id="t-host-final">
   <section class="pane center">
-    <p class="eyebrow">That's the round</p>
-    <h2 class="winner" data-slot="winner"></h2>
+    <p class="eyebrow" data-slot="eyebrow">Lucy says</p>
+    <div class="champ" data-slot="champ">
+      <picture>
+        <source srcset="winner.webp" type="image/webp">
+        <img src="winner.gif" alt="Lucy, cheering" width="358" height="478">
+      </picture>
+      <h2 class="winner" data-slot="winner"></h2>
+    </div>
     <div class="board big" data-slot="board"></div>
     <div class="stack">
       <button class="btn" data-go="host">Run another round</button>
@@ -205,8 +211,14 @@
 
 <template id="t-player-final">
   <section class="pane center tall">
-    <p class="eyebrow">Final</p>
-    <h2 class="winner" data-slot="place"></h2>
+    <p class="eyebrow" data-slot="eyebrow">Lucy says</p>
+    <div class="champ" data-slot="champ">
+      <picture>
+        <source srcset="winner.webp" type="image/webp">
+        <img src="winner.gif" alt="Lucy, cheering" width="358" height="478">
+      </picture>
+      <h2 class="winner" data-slot="place"></h2>
+    </div>
     <p class="lede" data-slot="summary"></p>
     <div class="board" data-slot="board"></div>
     <button class="btn ghost" data-go="landing">Leave</button>

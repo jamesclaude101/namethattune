@@ -406,6 +406,48 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
 
 .winner { font-size: clamp(26px, 7vw, 48px); color: var(--gold); }
 
+/*
+ * Lucy, on the end-of-round screen. Beside the headline rather than above it:
+ * stacked, a full 20-player board plus the buttons overflow a cast screen by
+ * about 150px, and shrinking the picture never recovers it — the gap and the
+ * headline's own height are what cost the room.
+ */
+.champ { display: flex; align-items: center; justify-content: center; gap: 22px; }
+.champ picture { display: block; flex: 0 0 auto; }
+.champ img {
+  height: 148px; width: auto; display: block; border-radius: 14px;
+  box-shadow: 0 0 0 3px var(--gold), 0 8px 28px rgba(0, 0, 0, 0.45);
+}
+.view.host .champ img { height: 220px; }
+.view.host .champ.packed img { height: 160px; }
+
+/* Portrait has the room to stack, and a phone headline is short. */
+.view:not(.host) .champ { flex-direction: column; gap: 12px; }
+.view:not(.host) .champ img { height: 132px; }
+
+/* Must come after the rules above, not with the other short-screen tweaks:
+   same specificity, so whichever is written last wins. */
+@media (max-height: 840px) {
+  .view.host .champ img { height: 190px; }
+  .view.host .champ.packed img { height: 150px; }
+}
+
+/*
+ * A 720p cast screen. A full twenty-row board already overflowed this by
+ * about 65px before there was any picture on the screen, so this block is
+ * fixing that as well as making room for Lucy.
+ */
+@media (max-height: 760px) {
+  .view.host .champ { gap: 14px; }
+  .view.host .champ img,
+  .view.host .champ.packed img { height: 110px; }
+  .view.host .winner { font-size: 34px; }
+  .view.host .pane { gap: 10px; }
+  .view.host .board.big .line,
+  .view.host .board.two.big .line,
+  .view.host .board.tight.big .line { padding: 4px 10px; font-size: 14px; }
+}
+
 .statrow { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; max-width: 360px; }
 .stat {
   background: var(--surface); border: 1px solid var(--line);

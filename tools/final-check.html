@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Final screen fit check</title>
+<link rel="stylesheet" id="sheet">
+<style>
+ body{margin:0;padding:18px;background:#0b0714;font:400 12px ui-sans-serif,system-ui;color:#8d7fab}
+ .frame{border:1px solid #2a2140;border-radius:12px;overflow:hidden;background:var(--bg);display:inline-block;vertical-align:top;margin:0 12px 12px 0}
+ .frame .view{height:100%;display:flex}
+ .cap{color:#b9a7d8;margin:14px 0 6px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+</style></head><body>
+<div id="out">loading…</div>
+<script>
+(async () => {
+  // Defeat the dev server's heuristic caching, or this measures the old CSS.
+  document.getElementById('sheet').href = '../web/styles.css?b=' + Date.now();
+  await new Promise(r => setTimeout(r, 400));
+  // Use the real templates straight out of index.html, not a copy.
+  const html = await (await fetch('../web/index.html?b='+Date.now(),{cache:'no-store'})).text();
+  const doc  = new DOMParser().parseFromString(html, 'text/html');
+  doc.querySelectorAll('template').forEach(t => {
+    // index.html serves from the site root; this harness sits in tools/.
+    t.content.querySelectorAll('img[src]').forEach(i => i.setAttribute('src', '../web/' + i.getAttribute('src')));
+    t.content.querySelectorAll('source[srcset]').forEach(o => o.setAttribute('srcset', '../web/' + o.getAttribute('srcset')));
+    document.body.appendChild(t.cloneNode(true));
+  });
+
+  const NAMES=["Lucy","Jess","Alice","Kate","Dad","Ryan","Mia","Sam","Tom","Ella","Nico","Priya",
+               "Owen","Zoe","Jack","Ana","Leo","Ruby","Finn","Ivy"];
+  const lb=(n)=>NAMES.slice(0,n).map((nm,i)=>({rank:i+1,id:'id'+i,name:nm,score:9000-i*390,right:11-Math.floor(i/2),best:5}));
+  function tpl(id){return document.getElementById('t-'+id).content.cloneNode(true);}
+  function slot(n,k){return n.querySelector('[data-slot="'+k+'"]');}
+  function text(n,k,v){const e=slot(n,k); if(e) e.textContent=v;}
+  function board(node,rows,big){
+    const el=slot(node,'board'); const n=rows.length;
+    el.classList.toggle('two', n>4); el.classList.toggle('tight', n>14);
+    rows.forEach(r=>{const l=document.createElement('div');
+      l.className='line'+(r.rank===1?' lead':'')+(r.name==='Jess'?' me':'');
+      l.innerHTML='<span class="rank">'+r.rank+'</span><span class="who">'+r.name+'</span><b>'+r.score.toLocaleString()+'</b>';
+      el.appendChild(l);});
+  }
+  function host(n){
+    const node=tpl('host-final'); const rows=lb(n); const champ=rows[0];
+    text(node,'eyebrow',champ?'Lucy says':"That's the round");
+    text(node,'winner',champ?champ.name+' is the winner':'Nobody scored');
+    if(rows.length>8) slot(node,'champ').classList.add('packed');
+    board(node,rows,true); slot(node,'board').classList.add('big');
+    const v=document.createElement('div'); v.className='view host'; v.appendChild(node); return v;
+  }
+  function player(n,rank){
+    const node=tpl('player-final'); const rows=lb(n); const mine=rows[rank-1];
+    text(node,'eyebrow','Lucy says');
+    text(node,'place',rank===1?"you're the winner":'you came '+rank+(rank===2?'nd':rank===3?'rd':'th'));
+    text(node,'summary',mine.score.toLocaleString()+' points · '+mine.right+' right · best streak '+mine.best);
+    board(node,rows.slice(0,6),false);
+    const v=document.createElement('div'); v.className='view'; v.appendChild(node); return v;
+  }
+  const CASES=[
+    ['Cast 1920x1080 · 20 players',1120,859,()=>host(20)],
+    ['Cast 1280x720 · 20 players',1120,660,()=>host(20)],
+    ['Cast · 6 players',1120,859,()=>host(6)],
+    ['iPhone SE 375x667 · winner',375,667,()=>player(20,1)],
+    ['iPhone SE 375x667 · 2nd',375,667,()=>player(20,2)],
+    ['iPhone 14 390x750 · 12th',390,750,()=>player(20,12)]
+  ];
+  const out=document.getElementById('out'); out.textContent='';
+  const report=[];
+  for(const [label,w,h,mk] of CASES){
+    const c=document.createElement('div'); c.className='cap'; c.textContent=label; out.appendChild(c);
+    const f=document.createElement('div'); f.className='frame'; f.style.width=w+'px'; f.style.height=h+'px';
+    f.appendChild(mk()); out.appendChild(f);
+    const im = f.querySelector('.champ img');
+    if (im && !im.complete) await new Promise(r => { im.onload = im.onerror = r; });
+    await new Promise(r => setTimeout(r, 60));
+    const pane=f.querySelector('.pane');
+    const over=pane.scrollHeight-f.clientHeight;
+    report.push(label+' -> '+(over>0?('OVERFLOWS by '+Math.round(over)+'px'):'fits ('+Math.round(pane.scrollHeight)+'/'+h+')'));
+  }
+  const im0 = document.querySelector('.champ img');
+  report.push('image: ' + (im0.currentSrc.split('/').pop()) + ' ' + im0.naturalWidth + 'x' + im0.naturalHeight +
+              (im0.naturalWidth ? '' : '  <-- BROKEN'));
+  window.__report=report.join('\n');
+})();
+</script></body></html>

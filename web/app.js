@@ -491,7 +491,17 @@ function renderHostReveal() {
 function renderHostFinal() {
   var node = tpl("host-final");
   var board = S.room.leaderboard || [];
-  text(node, "winner", board.length ? board[0].name + " takes it" : "Nobody scored");
+  var champ = board.length && board[0].score > 0 ? board[0] : null;
+
+  // Lucy only speaks when there is something to announce; "Lucy says nobody
+  // scored" is a worse joke than it looks on a television.
+  text(node, "eyebrow", champ ? "Lucy says" : "That's the round");
+  text(node, "winner", champ ? champ.name + " is the winner" : "Nobody scored");
+
+  // A full room needs the picture smaller or the last rows and the buttons
+  // fall off the bottom of the cast screen.
+  if (board.length > 8) slot(node, "champ").classList.add("packed");
+
   fillBoard(node, S.room, { final: true });
   return node;
 }
@@ -583,7 +593,11 @@ function renderPlayerFinal() {
   var node = tpl("player-final");
   var board = S.room.leaderboard || [];
   var mine = board.find(function (row) { return row.id === S.playerId; });
-  text(node, "place", mine ? ordinal(mine.rank) + " place" : "That's a wrap");
+
+  text(node, "eyebrow", mine ? "Lucy says" : "Final");
+  text(node, "place", !mine ? "That's a wrap"
+    : mine.rank === 1 ? "you're the winner"
+    : "you came " + ordinal(mine.rank));
   text(node, "summary", mine
     ? mine.score.toLocaleString() + " points · " + mine.right + " right · best streak " + mine.best
     : "");

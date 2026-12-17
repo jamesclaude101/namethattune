@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Cast fit — real viewport</title>
+<link rel="stylesheet" id="sheet">
+<style>html,body{margin:0;height:100%;background:var(--bg,#0b0714);overflow:hidden}</style>
+</head><body>
+<script>
+(async () => {
+  document.getElementById('sheet').href='../web/styles.css?b='+Date.now();
+  await new Promise(r=>setTimeout(r,350));
+  const n = +(new URLSearchParams(location.search).get('n') || 20);
+  const html = await (await fetch('../web/index.html?b='+Date.now(),{cache:'no-store'})).text();
+  const doc  = new DOMParser().parseFromString(html,'text/html');
+  const t = doc.getElementById('t-host-final');
+  t.content.querySelectorAll('img[src]').forEach(i=>i.setAttribute('src','../web/'+i.getAttribute('src')));
+  t.content.querySelectorAll('source[srcset]').forEach(o=>o.setAttribute('srcset','../web/'+o.getAttribute('srcset')));
+  document.body.appendChild(t);
+  const NAMES=["Lucy","Jess","Alice","Kate","Dad","Ryan","Mia","Sam","Tom","Ella","Nico","Priya",
+               "Owen","Zoe","Jack","Ana","Leo","Ruby","Finn","Ivy"];
+  const node=document.getElementById('t-host-final').content.cloneNode(true);
+  const S=(k)=>node.querySelector('[data-slot="'+k+'"]');
+  S('eyebrow').textContent='Lucy says';
+  S('winner').textContent='Lucy is the winner';
+  if(n>8) S('champ').classList.add('packed');
+  const b=S('board'); b.classList.add('big');
+  b.classList.toggle('two',n>4); b.classList.toggle('tight',n>14);
+  NAMES.slice(0,n).forEach((nm,i)=>{const l=document.createElement('div');
+    l.className='line'+(i===0?' lead':'');
+    l.innerHTML='<span class="rank">'+(i+1)+'</span><span class="who">'+nm+'</span><b>'+(9000-i*390).toLocaleString()+'</b>';
+    b.appendChild(l);});
+  const v=document.createElement('div'); v.className='view host'; v.style.height='100vh'; v.style.display='flex';
+  v.appendChild(node); document.body.appendChild(v);
+  const im=v.querySelector('.champ img');
+  if(!im.complete) await new Promise(r=>{im.onload=im.onerror=r;});
+  await new Promise(r=>setTimeout(r,120));
+  const pane=v.querySelector('.pane');
+  const over=pane.scrollHeight-window.innerHeight;
+  window.__r='viewport '+window.innerWidth+'x'+window.innerHeight+' · '+n+' players · img '+
+    getComputedStyle(im).height+' -> '+(over>0?('OVERFLOWS by '+Math.round(over)+'px'):'fits, '+Math.abs(Math.round(over))+'px spare');
+})();
+</script></body></html>

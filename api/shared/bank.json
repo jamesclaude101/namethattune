@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "note": "Source of truth for questions. 'answer' is the correct choice; 'wrong' holds the three distractors. Choice order is shuffled per room on the server, so order here never matters. Questions paraphrase lyrics rather than quoting them.",
   "questions": [
     {
@@ -7468,6 +7468,1806 @@
       ],
       "song": "Mamushi",
       "artist": "Megan Thee Stallion ft. Yuki Chiba",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-tommy-docks",
+      "prompt": "In “Livin’ on a Prayer,” where was Tommy working before the union went on strike?",
+      "answer": "On the docks",
+      "wrong": [
+        "At the diner",
+        "Down the mine",
+        "On the night shift"
+      ],
+      "song": "Livin’ on a Prayer",
+      "artist": "Bon Jovi",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-africa-rains",
+      "prompt": "What does Toto bless, down in Africa?",
+      "answer": "The rains",
+      "wrong": [
+        "The road",
+        "The night",
+        "The rivers"
+      ],
+      "song": "Africa",
+      "artist": "Toto",
+      "year": 1982,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-small-town-girl",
+      "prompt": "In “Don’t Stop Believin’,” what sort of world is that small town girl living in?",
+      "answer": "A lonely world",
+      "wrong": [
+        "A faded world",
+        "A borrowed world",
+        "A midnight world"
+      ],
+      "song": "Don’t Stop Believin’",
+      "artist": "Journey",
+      "year": 1981,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-billie-jean-kid",
+      "prompt": "What does Michael Jackson insist, over and over, about Billie Jean’s baby?",
+      "answer": "The kid is not my son",
+      "wrong": [
+        "The girl is not my type",
+        "The tale is not my own",
+        "The boy is not my blood"
+      ],
+      "song": "Billie Jean",
+      "artist": "Michael Jackson",
+      "year": 1982,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-doves-cry",
+      "prompt": "Prince asks what it sounds like when something happens. When what happens?",
+      "answer": "When doves cry",
+      "wrong": [
+        "When angels fall",
+        "When lovers lie",
+        "When rivers run"
+      ],
+      "song": "When Doves Cry",
+      "artist": "Prince",
+      "year": 1984,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-material-world",
+      "prompt": "Madonna says she’s a material girl — living in what?",
+      "answer": "A material world",
+      "wrong": [
+        "A plastic world",
+        "A borrowed world",
+        "A golden world"
+      ],
+      "song": "Material Girl",
+      "artist": "Madonna",
+      "year": 1984,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-every-breath",
+      "prompt": "However many breaths you take, what will The Police be doing?",
+      "answer": "Watching you",
+      "wrong": [
+        "Waiting up",
+        "Counting them",
+        "Calling you"
+      ],
+      "song": "Every Breath You Take",
+      "artist": "The Police",
+      "year": 1983,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-paradise-city",
+      "prompt": "In “Paradise City,” the grass is green — and what else does Axl Rose promise?",
+      "answer": "The girls are pretty",
+      "wrong": [
+        "The beer is cold",
+        "The nights are long",
+        "The air is sweet"
+      ],
+      "song": "Paradise City",
+      "artist": "Guns N’ Roses",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-eye-of-tiger",
+      "prompt": "Survivor sings about the eye of the tiger and the thrill of what?",
+      "answer": "The fight",
+      "wrong": [
+        "The chase",
+        "The climb",
+        "The night"
+      ],
+      "song": "Eye of the Tiger",
+      "artist": "Survivor",
+      "year": 1982,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-spin-me-round",
+      "prompt": "Dead or Alive want you to spin them round — like what?",
+      "answer": "Like a record",
+      "wrong": [
+        "Like a top",
+        "Like a wheel",
+        "Like a dancer"
+      ],
+      "song": "You Spin Me Round (Like a Record)",
+      "artist": "Dead or Alive",
+      "year": 1984,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-air-tonight",
+      "prompt": "What can Phil Collins feel coming, and he’s been waiting for this moment all his life?",
+      "answer": "It’s in the air tonight",
+      "wrong": [
+        "It’s at the door tonight",
+        "It’s on the wind tonight",
+        "It’s in the rain tonight"
+      ],
+      "song": "In the Air Tonight",
+      "artist": "Phil Collins",
+      "year": 1981,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-sweet-dreams-made",
+      "prompt": "Eurythmics open by telling you sweet dreams are made of — what?",
+      "answer": "This",
+      "wrong": [
+        "Dust",
+        "You",
+        "Gold"
+      ],
+      "song": "Sweet Dreams (Are Made of This)",
+      "artist": "Eurythmics",
+      "year": 1983,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-yo-yo-wham",
+      "prompt": "Wham! don’t want to be left hanging on like what?",
+      "answer": "A yo-yo",
+      "wrong": [
+        "A loose thread",
+        "A spare key",
+        "A broken line"
+      ],
+      "song": "Wake Me Up Before You Go-Go",
+      "artist": "Wham!",
+      "year": 1984,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-karma-colours",
+      "prompt": "Karma chameleon — Culture Club say you come and go in which three colours?",
+      "answer": "Red, gold and green",
+      "wrong": [
+        "Black, white and blue",
+        "Red, white and gold",
+        "Green, blue and gold"
+      ],
+      "song": "Karma Chameleon",
+      "artist": "Culture Club",
+      "year": 1983,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-vegemite",
+      "prompt": "Which sandwich turns up in Men at Work’s “Down Under”?",
+      "answer": "A vegemite sandwich",
+      "wrong": [
+        "A cheese and pickle",
+        "A peanut butter one",
+        "A bacon sandwich"
+      ],
+      "song": "Down Under",
+      "artist": "Men at Work",
+      "year": 1981,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-maneater-chew",
+      "prompt": "Hall & Oates warn the boy that she’ll do what to him?",
+      "answer": "Chew him up",
+      "wrong": [
+        "Wear him down",
+        "Throw him out",
+        "Let him down"
+      ],
+      "song": "Maneater",
+      "artist": "Hall & Oates",
+      "year": 1982,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-jessies-girl",
+      "prompt": "Rick Springfield spends the whole song wondering where he can find what?",
+      "answer": "A woman like that",
+      "wrong": [
+        "A girl like her",
+        "A love like theirs",
+        "A friend like him"
+      ],
+      "song": "Jessie’s Girl",
+      "artist": "Rick Springfield",
+      "year": 1981,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-final-countdown",
+      "prompt": "Europe keep announcing that they’re leaving — how?",
+      "answer": "Together",
+      "wrong": [
+        "At midnight",
+        "For good",
+        "By morning"
+      ],
+      "song": "The Final Countdown",
+      "artist": "Europe",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-built-this-city",
+      "prompt": "Starship built this city on what?",
+      "answer": "Rock and roll",
+      "wrong": [
+        "Broken dreams",
+        "Sand and steel",
+        "A promise"
+      ],
+      "song": "We Built This City",
+      "artist": "Starship",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-girls-fun-daddy",
+      "prompt": "Cyndi Lauper tells her father that he is still what?",
+      "answer": "Number one",
+      "wrong": [
+        "The only one",
+        "Her hero",
+        "Always right"
+      ],
+      "song": "Girls Just Want to Have Fun",
+      "artist": "Cyndi Lauper",
+      "year": 1983,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-white-wedding",
+      "prompt": "Billy Idol calls it a nice day for two things — a white wedding, and a nice day to do what?",
+      "answer": "Start again",
+      "wrong": [
+        "Stay in bed",
+        "Run away",
+        "Lose your head"
+      ],
+      "song": "White Wedding",
+      "artist": "Billy Idol",
+      "year": 1982,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-dont-you-forget",
+      "prompt": "Simple Minds spend an entire song asking you not to do one thing. What?",
+      "answer": "Forget about me",
+      "wrong": [
+        "Give up on me",
+        "Walk out on me",
+        "Lie to me"
+      ],
+      "song": "Don’t You (Forget About Me)",
+      "artist": "Simple Minds",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-somebody-dance-with",
+      "prompt": "Whitney Houston wants to dance with somebody — somebody who does what?",
+      "answer": "Loves me",
+      "wrong": [
+        "Knows me",
+        "Waits for me",
+        "Holds me"
+      ],
+      "song": "I Wanna Dance with Somebody (Who Loves Me)",
+      "artist": "Whitney Houston",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-rule-the-world",
+      "prompt": "Tears for Fears welcome you to your life and warn there’s no doing what?",
+      "answer": "Turning back",
+      "wrong": [
+        "Slowing down",
+        "Starting over",
+        "Giving in"
+      ],
+      "song": "Everybody Wants to Rule the World",
+      "artist": "Tears for Fears",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-stop-collaborate",
+      "prompt": "Vanilla Ice tells you to stop, collaborate and do what?",
+      "answer": "Listen",
+      "wrong": [
+        "Dance",
+        "Hold tight",
+        "Sing along"
+      ],
+      "song": "Ice Ice Baby",
+      "artist": "Vanilla Ice",
+      "year": 1990,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-waterfalls-rivers",
+      "prompt": "TLC would rather you stuck to what, instead of chasing waterfalls?",
+      "answer": "The rivers and the lakes",
+      "wrong": [
+        "The road you know",
+        "The path ahead",
+        "The streets you grew up on"
+      ],
+      "song": "Waterfalls",
+      "artist": "TLC",
+      "year": 1995,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-ironic-chardonnay",
+      "prompt": "Which insect does Alanis Morissette find in her Chardonnay?",
+      "answer": "A black fly",
+      "wrong": [
+        "A wasp",
+        "A moth",
+        "A honeybee"
+      ],
+      "song": "Ironic",
+      "artist": "Alanis Morissette",
+      "year": 1995,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-creep-weirdo",
+      "prompt": "Radiohead’s narrator calls himself a creep. What else?",
+      "answer": "A weirdo",
+      "wrong": [
+        "A liar",
+        "A ghost",
+        "A stranger"
+      ],
+      "song": "Creep",
+      "artist": "Radiohead",
+      "year": 1992,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-corner-spotlight",
+      "prompt": "R.E.M. point out where they are: in the spotlight, and where else?",
+      "answer": "In the corner",
+      "wrong": [
+        "In the dark",
+        "At the back",
+        "On the stairs"
+      ],
+      "song": "Losing My Religion",
+      "artist": "R.E.M.",
+      "year": 1991,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-sharpest-tool",
+      "prompt": "Smash Mouth cheerfully admit they aren’t the sharpest what?",
+      "answer": "Tool in the shed",
+      "wrong": [
+        "Knife in the drawer",
+        "Pencil in the box",
+        "Blade on the rack"
+      ],
+      "song": "All Star",
+      "artist": "Smash Mouth",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-knocked-down",
+      "prompt": "Chumbawamba get knocked down — and then what?",
+      "answer": "I get up again",
+      "wrong": [
+        "I stay down",
+        "I walk away",
+        "I start again"
+      ],
+      "song": "Tubthumping",
+      "artist": "Chumbawamba",
+      "year": 1997,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-cannot-lie",
+      "prompt": "Sir Mix-a-Lot likes big butts, and he cannot do what?",
+      "answer": "Lie",
+      "wrong": [
+        "Help it",
+        "Stop",
+        "Choose"
+      ],
+      "song": "Baby Got Back",
+      "artist": "Sir Mix-a-Lot",
+      "year": 1992,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-valley-shadow",
+      "prompt": "What is Coolio walking through in “Gangsta’s Paradise”?",
+      "answer": "The valley of the shadow of death",
+      "wrong": [
+        "The streets of his old block",
+        "The fire and the smoke",
+        "The long road out of here"
+      ],
+      "song": "Gangsta’s Paradise",
+      "artist": "Coolio",
+      "year": 1995,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-listen-me-whine",
+      "prompt": "Green Day ask whether you have the time to listen to them do what?",
+      "answer": "Whine",
+      "wrong": [
+        "Explain",
+        "Complain about school",
+        "Say sorry"
+      ],
+      "song": "Basket Case",
+      "artist": "Green Day",
+      "year": 1994,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-mary-tyler-moore",
+      "prompt": "Weezer look just like Buddy Holly. Who do they say you look like?",
+      "answer": "Mary Tyler Moore",
+      "wrong": [
+        "Doris Day",
+        "Audrey Hepburn",
+        "Lucille Ball"
+      ],
+      "song": "Buddy Holly",
+      "artist": "Weezer",
+      "year": 1994,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-song-2-shout",
+      "prompt": "What does Blur shout, twice a chorus, in “Song 2”?",
+      "answer": "Woo-hoo",
+      "wrong": [
+        "Yeah-yeah",
+        "Hey-ho",
+        "Uh-huh"
+      ],
+      "song": "Song 2",
+      "artist": "Blur",
+      "year": 1997,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-cant-stay-here",
+      "prompt": "Semisonic say you don’t have to go home, but you can’t do what?",
+      "answer": "Stay here",
+      "wrong": [
+        "Sleep here",
+        "Stop now",
+        "Come back"
+      ],
+      "song": "Closing Time",
+      "artist": "Semisonic",
+      "year": 1998,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-life-after-love",
+      "prompt": "What does Cher keep asking whether you believe in?",
+      "answer": "Life after love",
+      "wrong": [
+        "Love at first sight",
+        "Second chances",
+        "Life after this"
+      ],
+      "song": "Believe",
+      "artist": "Cher",
+      "year": 1998,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-mambo-monica",
+      "prompt": "In “Mambo No. 5,” which name does Lou Bega want a little bit of “in my life”?",
+      "answer": "Monica",
+      "wrong": [
+        "Erica",
+        "Sandra",
+        "Jessica"
+      ],
+      "song": "Mambo No. 5 (A Little Bit of…)",
+      "artist": "Lou Bega",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "ly-vida-loca-cats",
+      "prompt": "Ricky Martin’s girl is into black cats, voodoo dolls and what?",
+      "answer": "Superstition",
+      "wrong": [
+        "Late nights",
+        "Fast cars",
+        "Old movies"
+      ],
+      "song": "Livin’ la Vida Loca",
+      "artist": "Ricky Martin",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-rat-in-cage",
+      "prompt": "Despite all his rage, what does Billy Corgan say he is still just?",
+      "answer": "A rat in a cage",
+      "wrong": [
+        "A boy in a room",
+        "A ghost in a shell",
+        "A dog on a chain"
+      ],
+      "song": "Bullet with Butterfly Wings",
+      "artist": "The Smashing Pumpkins",
+      "year": 1995,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-biggie-magazine",
+      "prompt": "Which magazine does Biggie say he used to read, back when it was all a dream?",
+      "answer": "Word Up!",
+      "wrong": [
+        "The Source",
+        "Vibe",
+        "Right On!"
+      ],
+      "song": "Juicy",
+      "artist": "The Notorious B.I.G.",
+      "year": 1994,
+      "era": "90s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "ly-cream-stands-for",
+      "prompt": "Wu-Tang Clan spell out C.R.E.A.M. What does it stand for?",
+      "answer": "Cash rules everything around me",
+      "wrong": [
+        "Crime rules everything around me",
+        "Cash runs every avenue made",
+        "Clan rules everything around me"
+      ],
+      "song": "C.R.E.A.M.",
+      "artist": "Wu-Tang Clan",
+      "year": 1993,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-wash-away-rain",
+      "prompt": "What does Soundgarden ask the black hole sun to wash away?",
+      "answer": "The rain",
+      "wrong": [
+        "The years",
+        "The dark",
+        "The pain"
+      ],
+      "song": "Black Hole Sun",
+      "artist": "Soundgarden",
+      "year": 1994,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-illusion-never",
+      "prompt": "Natalie Imbruglia says the illusion never changed into what?",
+      "answer": "Something real",
+      "wrong": [
+        "Someone else",
+        "Something good",
+        "Anything at all"
+      ],
+      "song": "Torn",
+      "artist": "Natalie Imbruglia",
+      "year": 1997,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-near-far",
+      "prompt": "Céline Dion names two distances her heart will cross. Which pair?",
+      "answer": "Near and far",
+      "wrong": [
+        "High and low",
+        "Here and there",
+        "Now and then"
+      ],
+      "song": "My Heart Will Go On",
+      "artist": "Céline Dion",
+      "year": 1997,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-aint-nothin-but",
+      "prompt": "Backstreet Boys want to hear you tell them why — because it ain’t nothin’ but a what?",
+      "answer": "A heartache",
+      "wrong": [
+        "A heartbeat",
+        "A bad dream",
+        "A mistake"
+      ],
+      "song": "I Want It That Way",
+      "artist": "Backstreet Boys",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-loneliness-killing",
+      "prompt": "What does Britney Spears say is killing her?",
+      "answer": "My loneliness",
+      "wrong": [
+        "My pride",
+        "This silence",
+        "The waiting"
+      ],
+      "song": "…Baby One More Time",
+      "artist": "Britney Spears",
+      "year": 1998,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-polaroid-shake",
+      "prompt": "OutKast tell you to shake it like what?",
+      "answer": "A Polaroid picture",
+      "wrong": [
+        "A tambourine",
+        "A can of paint",
+        "A salt shaker"
+      ],
+      "song": "Hey Ya!",
+      "artist": "OutKast",
+      "year": 2003,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-moms-spaghetti",
+      "prompt": "In “Lose Yourself,” what’s already on the sweater?",
+      "answer": "Mom’s spaghetti",
+      "wrong": [
+        "Last night’s dinner",
+        "Cheap cologne",
+        "Chalk dust"
+      ],
+      "song": "Lose Yourself",
+      "artist": "Eminem",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-go-shorty",
+      "prompt": "50 Cent greets shorty in the club to tell her it’s what?",
+      "answer": "Your birthday",
+      "wrong": [
+        "Your lucky night",
+        "On the house",
+        "Last call"
+      ],
+      "song": "In Da Club",
+      "artist": "50 Cent",
+      "year": 2003,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-hot-in-herre",
+      "prompt": "It’s getting hot in here, so Nelly suggests you do what?",
+      "answer": "Take off all your clothes",
+      "wrong": [
+        "Open up a window",
+        "Step outside a minute",
+        "Order something cold"
+      ],
+      "song": "Hot in Herre",
+      "artist": "Nelly",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-flip-reverse",
+      "prompt": "Missy Elliott puts her thing down, flips it and does what?",
+      "answer": "Reverses it",
+      "wrong": [
+        "Spins it",
+        "Doubles it",
+        "Drops it"
+      ],
+      "song": "Work It",
+      "artist": "Missy Elliott",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-ella-ella",
+      "prompt": "Rihanna turns the last two syllables of the title into a hook she repeats. Which syllables?",
+      "answer": "Ella",
+      "wrong": [
+        "Ever",
+        "Only",
+        "Under"
+      ],
+      "song": "Umbrella",
+      "artist": "Rihanna",
+      "year": 2007,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-used-to-rule",
+      "prompt": "How does Coldplay open “Viva la Vida”? I used to do what?",
+      "answer": "Rule the world",
+      "wrong": [
+        "Own the night",
+        "Have it all",
+        "Walk these streets"
+      ],
+      "song": "Viva la Vida",
+      "artist": "Coldplay",
+      "year": 2008,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-doesnt-even-matter",
+      "prompt": "Linkin Park tried so hard and got so far — but in the end, what?",
+      "answer": "It doesn’t even matter",
+      "wrong": [
+        "It was never enough",
+        "Nobody stayed",
+        "It all fell apart"
+      ],
+      "song": "In the End",
+      "artist": "Linkin Park",
+      "year": 2001,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-apple-bottom",
+      "prompt": "Flo Rida describes apple bottom jeans and what on her feet?",
+      "answer": "Boots with the fur",
+      "wrong": [
+        "Heels with the straps",
+        "Sneakers, brand new",
+        "Nothing at all"
+      ],
+      "song": "Low",
+      "artist": "Flo Rida",
+      "year": 2007,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-good-night",
+      "prompt": "What do the Black Eyed Peas have a feeling about tonight?",
+      "answer": "That it’s gonna be a good night",
+      "wrong": [
+        "That nobody’s sleeping",
+        "That it’s gonna rain",
+        "That she’ll be there"
+      ],
+      "song": "I Gotta Feeling",
+      "artist": "The Black Eyed Peas",
+      "year": 2009,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-cherry-chapstick",
+      "prompt": "Katy Perry kissed a girl and liked the taste of what?",
+      "answer": "Cherry ChapStick",
+      "wrong": [
+        "Strawberry gloss",
+        "Cheap champagne",
+        "Bubblegum"
+      ],
+      "song": "I Kissed a Girl",
+      "artist": "Katy Perry",
+      "year": 2008,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-any-more-obvious",
+      "prompt": "He was a boy, she was a girl — what does Avril Lavigne ask next?",
+      "answer": "Can I make it any more obvious?",
+      "wrong": [
+        "Do I have to spell it out?",
+        "What more do you want?",
+        "Need I say any more?"
+      ],
+      "song": "Sk8er Boi",
+      "artist": "Avril Lavigne",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-wake-me-up-inside",
+      "prompt": "Evanescence spend the chorus asking you to wake them up — where?",
+      "answer": "Inside",
+      "wrong": [
+        "Again",
+        "At dawn",
+        "Tonight"
+      ],
+      "song": "Bring Me to Life",
+      "artist": "Evanescence",
+      "year": 2003,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-hips-dont-lie",
+      "prompt": "Shakira is starting to feel it’s right, because what can’t lie?",
+      "answer": "My hips",
+      "wrong": [
+        "My heart",
+        "My eyes",
+        "The music"
+      ],
+      "song": "Hips Don’t Lie",
+      "artist": "Shakira",
+      "year": 2006,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-a-town-down",
+      "prompt": "Usher opens “Yeah!” with peace up and what?",
+      "answer": "A-town down",
+      "wrong": [
+        "Hands up",
+        "Lights down",
+        "Volume up"
+      ],
+      "song": "Yeah!",
+      "artist": "Usher",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-rehab-no",
+      "prompt": "They tried to make Amy Winehouse go to rehab. What did she say?",
+      "answer": "No, no, no",
+      "wrong": [
+        "Not today",
+        "Maybe later",
+        "Not a chance"
+      ],
+      "song": "Rehab",
+      "artist": "Amy Winehouse",
+      "year": 2006,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-seven-nation",
+      "prompt": "What couldn’t hold The White Stripes back?",
+      "answer": "A seven nation army",
+      "wrong": [
+        "A city of strangers",
+        "A thousand voices",
+        "An army of ghosts"
+      ],
+      "song": "Seven Nation Army",
+      "artist": "The White Stripes",
+      "year": 2003,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-lonely-road",
+      "prompt": "What kind of road does Green Day walk in “Boulevard of Broken Dreams”?",
+      "answer": "A lonely road",
+      "wrong": [
+        "A long road",
+        "A broken road",
+        "An empty road"
+      ],
+      "song": "Boulevard of Broken Dreams",
+      "artist": "Green Day",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-harder-better",
+      "prompt": "Kanye West borrows a Daft Punk line — harder, better, faster, and what?",
+      "answer": "Stronger",
+      "wrong": [
+        "Louder",
+        "Longer",
+        "Bolder"
+      ],
+      "song": "Stronger",
+      "artist": "Kanye West",
+      "year": 2007,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-if-i-lay-here",
+      "prompt": "Snow Patrol ask: if I lay here, if I just lay here, would you do what?",
+      "answer": "Lie with me and forget the world",
+      "wrong": [
+        "Stay until the morning",
+        "Tell me that it’s over",
+        "Promise not to go"
+      ],
+      "song": "Chasing Cars",
+      "artist": "Snow Patrol",
+      "year": 2006,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-too-late-apologize",
+      "prompt": "OneRepublic say they’d tell you they’re sorry, except it’s too late to do what?",
+      "answer": "Apologize",
+      "wrong": [
+        "Start again",
+        "Change your mind",
+        "Come home"
+      ],
+      "song": "Apologize",
+      "artist": "Timbaland featuring OneRepublic",
+      "year": 2007,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-see-me-rollin",
+      "prompt": "Chamillionaire reports that they see him rollin’ — and they’re doing what?",
+      "answer": "Hatin’",
+      "wrong": [
+        "Watchin’",
+        "Callin’",
+        "Followin’"
+      ],
+      "song": "Ridin’",
+      "artist": "Chamillionaire",
+      "year": 2006,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-ring-on-it",
+      "prompt": "Beyoncé says if you liked it, then you should have done what?",
+      "answer": "Put a ring on it",
+      "wrong": [
+        "Said so sooner",
+        "Held on tighter",
+        "Made your mind up"
+      ],
+      "song": "Single Ladies (Put a Ring on It)",
+      "artist": "Beyoncé",
+      "year": 2008,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-lost-my-mind",
+      "prompt": "Gnarls Barkley remember when — when what?",
+      "answer": "I lost my mind",
+      "wrong": [
+        "It all made sense",
+        "You called my name",
+        "The music stopped"
+      ],
+      "song": "Crazy",
+      "artist": "Gnarls Barkley",
+      "year": 2006,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-could-have-had-all",
+      "prompt": "Adele keeps reminding him of what they could have had. What?",
+      "answer": "It all",
+      "wrong": [
+        "One more year",
+        "A quiet life",
+        "A second chance"
+      ],
+      "song": "Rolling in the Deep",
+      "artist": "Adele",
+      "year": 2010,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-thousand-times",
+      "prompt": "Calling from the other side, how many times does Adele reckon she called?",
+      "answer": "A thousand",
+      "wrong": [
+        "A hundred",
+        "A dozen",
+        "Too many to count"
+      ],
+      "song": "Hello",
+      "artist": "Adele",
+      "year": 2015,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-call-me-maybe",
+      "prompt": "Carly Rae Jepsen hands over her number and says what?",
+      "answer": "So call me maybe",
+      "wrong": [
+        "So don’t be shy",
+        "So text me later",
+        "So use it sometime"
+      ],
+      "song": "Call Me Maybe",
+      "artist": "Carly Rae Jepsen",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-somebody-used-to",
+      "prompt": "Gotye complains that now you’re just what?",
+      "answer": "Somebody that I used to know",
+      "wrong": [
+        "A name I used to say",
+        "A face in an old photo",
+        "Someone I don’t call"
+      ],
+      "song": "Somebody That I Used to Know",
+      "artist": "Gotye",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-room-without-roof",
+      "prompt": "Pharrell says to clap along if you feel like a room without what?",
+      "answer": "A roof",
+      "wrong": [
+        "A door",
+        "A window",
+        "A sound"
+      ],
+      "song": "Happy",
+      "artist": "Pharrell Williams",
+      "year": 2013,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-just-watch",
+      "prompt": "Bruno Mars dares you — don’t believe me, just do what?",
+      "answer": "Watch",
+      "wrong": [
+        "Ask",
+        "Wait",
+        "Look"
+      ],
+      "song": "Uptown Funk",
+      "artist": "Mark Ronson featuring Bruno Mars",
+      "year": 2014,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-haters-gonna",
+      "prompt": "Taylor Swift runs through a list: players play, haters hate — and heartbreakers do what?",
+      "answer": "Break",
+      "wrong": [
+        "Lie",
+        "Leave",
+        "Cry"
+      ],
+      "song": "Shake It Off",
+      "artist": "Taylor Swift",
+      "year": 2014,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-long-list",
+      "prompt": "Taylor Swift warns she’s got a long list of what?",
+      "answer": "Ex-lovers",
+      "wrong": [
+        "Bad habits",
+        "Broken promises",
+        "Regrets"
+      ],
+      "song": "Blank Space",
+      "artist": "Taylor Swift",
+      "year": 2014,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-never-be-royals",
+      "prompt": "Lorde says we’ll never be what?",
+      "answer": "Royals",
+      "wrong": [
+        "Famous",
+        "Rich",
+        "Anybody"
+      ],
+      "song": "Royals",
+      "artist": "Lorde",
+      "year": 2013,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-came-in-like",
+      "prompt": "Miley Cyrus came in like what?",
+      "answer": "A wrecking ball",
+      "wrong": [
+        "A hurricane",
+        "A freight train",
+        "A thunderclap"
+      ],
+      "song": "Wrecking Ball",
+      "artist": "Miley Cyrus",
+      "year": 2013,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-eyes-on-me",
+      "prompt": "Walk the Moon tell you not to dare look back — keep your eyes where?",
+      "answer": "On me",
+      "wrong": [
+        "On the floor",
+        "On the door",
+        "Straight ahead"
+      ],
+      "song": "Shut Up and Dance",
+      "artist": "Walk the Moon",
+      "year": 2014,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-welcome-new-age",
+      "prompt": "Imagine Dragons welcome you to what?",
+      "answer": "The new age",
+      "wrong": [
+        "The end of days",
+        "The other side",
+        "The fallout"
+      ],
+      "song": "Radioactive",
+      "artist": "Imagine Dragons",
+      "year": 2012,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-set-world-on-fire",
+      "prompt": "fun. say tonight we are young — so let’s do what?",
+      "answer": "Set the world on fire",
+      "wrong": [
+        "Stay out till morning",
+        "Forget tomorrow",
+        "Burn it all down"
+      ],
+      "song": "We Are Young",
+      "artist": "fun.",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-twenty-dollars",
+      "prompt": "Macklemore is going to pop some tags with how much in his pocket?",
+      "answer": "Twenty dollars",
+      "wrong": [
+        "Fifty dollars",
+        "Ten dollars",
+        "A hundred bucks"
+      ],
+      "song": "Thrift Shop",
+      "artist": "Macklemore & Ryan Lewis",
+      "year": 2012,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-cell-phone",
+      "prompt": "Drake remembers that you used to call him on what?",
+      "answer": "My cell phone",
+      "wrong": [
+        "The house phone",
+        "A payphone",
+        "My work line"
+      ],
+      "song": "Hotline Bling",
+      "artist": "Drake",
+      "year": 2015,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-swing-chandelier",
+      "prompt": "What is Sia going to swing from?",
+      "answer": "The chandelier",
+      "wrong": [
+        "The rafters",
+        "A streetlight",
+        "The balcony"
+      ],
+      "song": "Chandelier",
+      "artist": "Sia",
+      "year": 2014,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-hopeless-place",
+      "prompt": "Where did Rihanna find love?",
+      "answer": "In a hopeless place",
+      "wrong": [
+        "In a crowded room",
+        "On a quiet street",
+        "In the wrong place"
+      ],
+      "song": "We Found Love",
+      "artist": "Rihanna",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-everyday-shufflin",
+      "prompt": "What is LMFAO doing every day?",
+      "answer": "Shufflin’",
+      "wrong": [
+        "Partyin’",
+        "Hustlin’",
+        "Winnin’"
+      ],
+      "song": "Party Rock Anthem",
+      "artist": "LMFAO",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-catch-grenade",
+      "prompt": "What would Bruno Mars catch for you?",
+      "answer": "A grenade",
+      "wrong": [
+        "A falling star",
+        "A bullet",
+        "A train"
+      ],
+      "song": "Grenade",
+      "artist": "Bruno Mars",
+      "year": 2010,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-turn-back-time",
+      "prompt": "Twenty One Pilots wish they could turn back time — to what?",
+      "answer": "The good old days",
+      "wrong": [
+        "The night we met",
+        "Before it all went wrong",
+        "When we were kids"
+      ],
+      "song": "Stressed Out",
+      "artist": "Twenty One Pilots",
+      "year": 2015,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-bad-guy-duh",
+      "prompt": "Billie Eilish announces she’s the bad guy, then adds one word. Which?",
+      "answer": "Duh",
+      "wrong": [
+        "Yeah",
+        "So",
+        "Obviously"
+      ],
+      "song": "Bad Guy",
+      "artist": "Billie Eilish",
+      "year": 2019,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-horse-old-town",
+      "prompt": "What is Lil Nas X taking to the old town road?",
+      "answer": "My horse",
+      "wrong": [
+        "My truck",
+        "My boots",
+        "My band"
+      ],
+      "song": "Old Town Road",
+      "artist": "Lil Nas X",
+      "year": 2019,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-let-her-go",
+      "prompt": "Passenger says you only know you love her when you do what?",
+      "answer": "Let her go",
+      "wrong": [
+        "Watch her leave",
+        "See her with someone else",
+        "Say goodbye"
+      ],
+      "song": "Let Her Go",
+      "artist": "Passenger",
+      "year": 2012,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-wake-me-when",
+      "prompt": "Avicii asks to be woken up when what?",
+      "answer": "When it’s all over",
+      "wrong": [
+        "When the sun comes up",
+        "When she calls",
+        "When summer ends"
+      ],
+      "song": "Wake Me Up",
+      "artist": "Avicii",
+      "year": 2013,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-crowded-room",
+      "prompt": "Where does The Weeknd say he saw you dancing?",
+      "answer": "In a crowded room",
+      "wrong": [
+        "At a petrol station",
+        "Out on the balcony",
+        "In the back of a cab"
+      ],
+      "song": "Save Your Tears",
+      "artist": "The Weeknd",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-watermelon-high",
+      "prompt": "Harry Styles sings about a very particular high. What flavour?",
+      "answer": "Watermelon sugar",
+      "wrong": [
+        "Strawberry wine",
+        "Peach schnapps",
+        "Cherry cola"
+      ],
+      "song": "Watermelon Sugar",
+      "artist": "Harry Styles",
+      "year": 2020,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-goodnight-harry",
+      "prompt": "A child’s voice opens “As It Was” saying goodnight to whom?",
+      "answer": "Harry",
+      "wrong": [
+        "Daddy",
+        "Mummy",
+        "Everyone"
+      ],
+      "song": "As It Was",
+      "artist": "Harry Styles",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-licence-last-week",
+      "prompt": "When did Olivia Rodrigo get her driver’s licence?",
+      "answer": "Last week",
+      "wrong": [
+        "Last month",
+        "On her birthday",
+        "That morning"
+      ],
+      "song": "drivers license",
+      "artist": "Olivia Rodrigo",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-middle-of-june",
+      "prompt": "Glass Animals’ late nights are in the middle of which month?",
+      "answer": "June",
+      "wrong": [
+        "July",
+        "May",
+        "August"
+      ],
+      "song": "Heat Waves",
+      "artist": "Glass Animals",
+      "year": 2020,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-still-a-child",
+      "prompt": "Adele asks you to go easy on her, because she was still what?",
+      "answer": "A child",
+      "wrong": [
+        "Learning",
+        "In love",
+        "Afraid"
+      ],
+      "song": "Easy on Me",
+      "artist": "Adele",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-name-in-sand",
+      "prompt": "Besides buying herself flowers, where does Miley Cyrus write her name?",
+      "answer": "In the sand",
+      "wrong": [
+        "On the wall",
+        "In the snow",
+        "Across the sky"
+      ],
+      "song": "Flowers",
+      "artist": "Miley Cyrus",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-im-the-problem",
+      "prompt": "Taylor Swift finally owns up. Who’s the problem?",
+      "answer": "It’s me",
+      "wrong": [
+        "It’s you",
+        "It’s them",
+        "It was always us"
+      ],
+      "song": "Anti-Hero",
+      "artist": "Taylor Swift",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-kill-my-ex",
+      "prompt": "SZA concedes her plan is not the best idea. What’s the plan?",
+      "answer": "Kill my ex",
+      "wrong": [
+        "Call my ex",
+        "Move back home",
+        "Burn his car"
+      ],
+      "song": "Kill Bill",
+      "artist": "SZA",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-body-shop",
+      "prompt": "In “Unholy,” where is daddy getting hot?",
+      "answer": "At the body shop",
+      "wrong": [
+        "At the office",
+        "Down the pub",
+        "At the gym"
+      ],
+      "song": "Unholy",
+      "artist": "Sam Smith and Kim Petras",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-that-me-espresso",
+      "prompt": "Sabrina Carpenter has one famously strange line about which drink?",
+      "answer": "Espresso",
+      "wrong": [
+        "Martini",
+        "Lemonade",
+        "Iced tea"
+      ],
+      "song": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-hot-to-go",
+      "prompt": "Which three letters does Chappell Roan spell out, cheerleader-style, before “to go”?",
+      "answer": "H-O-T",
+      "wrong": [
+        "G-O-O-D",
+        "R-E-D",
+        "N-O-W"
+      ],
+      "song": "Hot To Go!",
+      "artist": "Chappell Roan",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-stick-together",
+      "prompt": "Billie Eilish says birds of a feather should do what?",
+      "answer": "Stick together",
+      "wrong": [
+        "Fly together",
+        "Stay together",
+        "Sing together"
+      ],
+      "song": "Birds of a Feather",
+      "artist": "Billie Eilish",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-everybody-tipsy",
+      "prompt": "Shaboozey reports that everybody at the bar is getting what?",
+      "answer": "Tipsy",
+      "wrong": [
+        "Loud",
+        "Restless",
+        "Lucky"
+      ],
+      "song": "A Bar Song (Tipsy)",
+      "artist": "Shaboozey",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-apateu",
+      "prompt": "Which Korean word do Rosé and Bruno Mars chant over and over?",
+      "answer": "Apateu",
+      "wrong": [
+        "Saranghae",
+        "Annyeong",
+        "Kamsahamnida"
+      ],
+      "song": "APT.",
+      "artist": "Rosé and Bruno Mars",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-need-you-to-stay",
+      "prompt": "The Kid LAROI and Justin Bieber need you to do what?",
+      "answer": "Stay",
+      "wrong": [
+        "Call",
+        "Wait",
+        "Forgive me"
+      ],
+      "song": "Stay",
+      "artist": "The Kid LAROI and Justin Bieber",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-love-vermont",
+      "prompt": "Which state does Noah Kahan say he loves, even in stick season?",
+      "answer": "Vermont",
+      "wrong": [
+        "Maine",
+        "New Hampshire",
+        "Montana"
+      ],
+      "song": "Stick Season",
+      "artist": "Noah Kahan",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-bed-at-three",
+      "prompt": "Hozier takes his whiskey neat, his coffee black — and his bed at what time?",
+      "answer": "Three",
+      "wrong": [
+        "Midnight",
+        "Dawn",
+        "Two"
+      ],
+      "song": "Too Sweet",
+      "artist": "Hozier",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-world-was-ending",
+      "prompt": "If the world was ending, where do Lady Gaga and Bruno Mars want to be?",
+      "answer": "Next to you",
+      "wrong": [
+        "Back home",
+        "Out dancing",
+        "Anywhere but here"
+      ],
+      "song": "Die With A Smile",
+      "artist": "Lady Gaga and Bruno Mars",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-they-not-like-us",
+      "prompt": "Kendrick Lamar’s 2024 chant is four short words. Which?",
+      "answer": "They not like us",
+      "wrong": [
+        "We not like them",
+        "They don’t know us",
+        "You not one of us"
+      ],
+      "song": "Not Like Us",
+      "artist": "Kendrick Lamar",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-paint-town-red",
+      "prompt": "Doja Cat says she doesn’t care — she’s going to paint the town which colour?",
+      "answer": "Red",
+      "wrong": [
+        "Black",
+        "Gold",
+        "Blue"
+      ],
+      "song": "Paint the Town Red",
+      "artist": "Doja Cat",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-moonlight-starlight",
+      "prompt": "Dua Lipa calls you her moonlight and her what?",
+      "answer": "Starlight",
+      "wrong": [
+        "Sunlight",
+        "Midnight",
+        "Daylight"
+      ],
+      "song": "Levitating",
+      "artist": "Dua Lipa",
+      "year": 2020,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-stars-tonight",
+      "prompt": "BTS announce they’re in the stars tonight — so watch them do what?",
+      "answer": "Bring the fire and set the night alight",
+      "wrong": [
+        "Light the fuse and take the stage",
+        "Dance until the morning comes",
+        "Turn the whole world upside down"
+      ],
+      "song": "Dynamite",
+      "artist": "BTS",
+      "year": 2020,
+      "era": "20s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "ly-some-help",
+      "prompt": "Post Malone and Morgan Wallen insist it ain’t like they could have done this how?",
+      "answer": "By myself",
+      "wrong": [
+        "In one night",
+        "Without you",
+        "Sober"
+      ],
+      "song": "I Had Some Help",
+      "artist": "Post Malone and Morgan Wallen",
       "year": 2024,
       "era": "20s",
       "difficulty": "medium"
