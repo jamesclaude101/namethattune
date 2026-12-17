@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "note": "Source of truth for questions. 'answer' is the correct choice; 'wrong' holds the three distractors. Choice order is shuffled per room on the server, so order here never matters. Questions paraphrase lyrics rather than quoting them.",
   "questions": [
     {
@@ -769,7 +769,7 @@
     },
     {
       "id": "pump-up-jam",
-      "prompt": "Which 1989 dance hit told you to pump up the jam?",
+      "prompt": "Technotronic’s biggest hit, a 1989 dance-floor staple, is called what?",
       "answer": "Pump Up the Jam",
       "wrong": [
         "Ride on Time",
@@ -1174,7 +1174,7 @@
     },
     {
       "id": "come-as-you-are",
-      "prompt": "Which Nirvana single invites you to come as you are, as a friend?",
+      "prompt": "Which single followed “Smells Like Teen Spirit” as the second from Nevermind?",
       "answer": "Come As You Are",
       "wrong": [
         "Lithium",
@@ -2404,7 +2404,7 @@
     },
     {
       "id": "how-you-remind",
-      "prompt": "Which Nickelback single asks if this is how you remind him what he really is?",
+      "prompt": "Nickelback’s breakthrough single from Silver Side Up is called what?",
       "answer": "How You Remind Me",
       "wrong": [
         "Photograph",
@@ -3049,7 +3049,7 @@
     },
     {
       "id": "just-way-you-are",
-      "prompt": "Which Bruno Mars single insists she is amazing just the way she is?",
+      "prompt": "Which single launched Bruno Mars’s debut album Doo-Wops & Hooligans?",
       "answer": "Just the Way You Are",
       "wrong": [
         "Grenade",
@@ -3094,12 +3094,12 @@
     },
     {
       "id": "riptide",
-      "prompt": "Which ukulele-driven hit worries about a lady running down to the riptide?",
-      "answer": "Riptide",
+      "prompt": "Vance Joy’s breakthrough single is driven by which instrument?",
+      "answer": "A ukulele",
       "wrong": [
-        "Budapest",
-        "Ho Hey",
-        "Stolen Dance"
+        "A banjo",
+        "A mandolin",
+        "A harmonica"
       ],
       "song": "Riptide",
       "artist": "Vance Joy",
@@ -3859,7 +3859,7 @@
     },
     {
       "id": "about-damn-time",
-      "prompt": "Which Lizzo single declares that it is about damn time?",
+      "prompt": "Which Lizzo single won Record of the Year at the 2023 Grammys?",
       "answer": "About Damn Time",
       "wrong": [
         "Juice",
@@ -4114,7 +4114,7 @@
     },
     {
       "id": "please-please",
-      "prompt": "Which Sabrina Carpenter single asks him please not to embarrass her?",
+      "prompt": "Which Sabrina Carpenter single stars Barry Keoghan in its video?",
       "answer": "Please Please Please",
       "wrong": [
         "Espresso",
@@ -4429,12 +4429,12 @@
     },
     {
       "id": "word-up-cameo",
-      "prompt": "Cameo's 1986 funk hit has everyone saying which two words?",
-      "answer": "Word up",
+      "prompt": "Cameo’s biggest hit, from 1986, is called what?",
+      "answer": "Word Up!",
       "wrong": [
-        "Get down",
-        "Come on",
-        "Hold tight"
+        "Candy",
+        "She’s Strange",
+        "Single Life"
       ],
       "song": "Word Up!",
       "artist": "Cameo",
@@ -5134,7 +5134,7 @@
     },
     {
       "id": "kids-mgmt",
-      "prompt": "Which MGMT song from Oracular Spectacular rides a bright synth riff and a chorus addressed to kids?",
+      "prompt": "Which MGMT single from Oracular Spectacular became their biggest hit?",
       "answer": "Kids",
       "wrong": [
         "Electric Feel",
@@ -5254,7 +5254,7 @@
     },
     {
       "id": "shape-of-you",
-      "prompt": "Which Ed Sheeran song says he is in love with the shape of someone?",
+      "prompt": "Which Ed Sheeran single spent years as the most-streamed track on Spotify?",
       "answer": "Shape of You",
       "wrong": [
         "Perfect",
@@ -5971,6 +5971,1506 @@
       "year": 2024,
       "era": "20s",
       "difficulty": "hard"
+    },
+    {
+      "id": "time-of-my-life",
+      "prompt": "Which 1987 film closes with the lift danced to “(I’ve Had) The Time of My Life”?",
+      "answer": "Dirty Dancing",
+      "wrong": [
+        "Footloose",
+        "Flashdance",
+        "Fame"
+      ],
+      "song": "(I've Had) The Time of My Life",
+      "artist": "Bill Medley & Jennifer Warnes",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "kokomo",
+      "prompt": "The Beach Boys’ 1988 chart-topper is named for a tropical hideaway that does not really exist. What is it called?",
+      "answer": "Kokomo",
+      "wrong": [
+        "Montego",
+        "Barbados Bay",
+        "Port Royal"
+      ],
+      "song": "Kokomo",
+      "artist": "The Beach Boys",
+      "year": 1988,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "another-day-paradise",
+      "prompt": "Phil Collins’ 1989 number one asks a passer-by to notice a woman living on the street. What is it called?",
+      "answer": "Another Day in Paradise",
+      "wrong": [
+        "Both Sides of the Story",
+        "Against All Odds",
+        "One More Night"
+      ],
+      "song": "Another Day in Paradise",
+      "artist": "Phil Collins",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rhythm-nation-year",
+      "prompt": "Janet Jackson’s 1989 album Rhythm Nation carries which four-digit year in its title?",
+      "answer": "1814",
+      "wrong": [
+        "1776",
+        "1812",
+        "1984"
+      ],
+      "song": "Rhythm Nation",
+      "artist": "Janet Jackson",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "wild-thing-loc",
+      "prompt": "Tone Lōc’s “Wild Thing” is built on a riff sampled from which band?",
+      "answer": "Van Halen",
+      "wrong": [
+        "AC/DC",
+        "Aerosmith",
+        "ZZ Top"
+      ],
+      "song": "Wild Thing",
+      "artist": "Tone Lōc",
+      "year": 1988,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bust-a-move-bass",
+      "prompt": "Which Red Hot Chili Peppers member played the bass on Young MC’s “Bust a Move”?",
+      "answer": "Flea",
+      "wrong": [
+        "Anthony Kiedis",
+        "John Frusciante",
+        "Chad Smith"
+      ],
+      "song": "Bust a Move",
+      "artist": "Young MC",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "conga-estefan",
+      "prompt": "Gloria Estefan fronted which band on their 1985 breakthrough “Conga”?",
+      "answer": "Miami Sound Machine",
+      "wrong": [
+        "Latin Quarter",
+        "Sound Factory",
+        "Havana Nights"
+      ],
+      "song": "Conga",
+      "artist": "Miami Sound Machine",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "heart-alone",
+      "prompt": "Which band, led by sisters Ann and Nancy Wilson, topped the charts in 1987 with “Alone”?",
+      "answer": "Heart",
+      "wrong": [
+        "Berlin",
+        "The Pretenders",
+        "Pat Benatar"
+      ],
+      "song": "Alone",
+      "artist": "Heart",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "welcome-jungle",
+      "prompt": "“Welcome to the Jungle” opens which 1987 debut album?",
+      "answer": "Appetite for Destruction",
+      "wrong": [
+        "Use Your Illusion I",
+        "Hollywood Rose",
+        "Lies"
+      ],
+      "song": "Welcome to the Jungle",
+      "artist": "Guns N’ Roses",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nothing-stop-us",
+      "prompt": "Starship’s “Nothing’s Gonna Stop Us Now” was written for which 1987 film?",
+      "answer": "Mannequin",
+      "wrong": [
+        "Pretty in Pink",
+        "Weird Science",
+        "Teen Wolf"
+      ],
+      "song": "Nothing’s Gonna Stop Us Now",
+      "artist": "Starship",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tiffany-alone-now",
+      "prompt": "Tiffany’s 1987 number one was a cover of a 1967 hit by which group?",
+      "answer": "Tommy James and the Shondells",
+      "wrong": [
+        "The Turtles",
+        "The Monkees",
+        "The Association"
+      ],
+      "song": "I Think We’re Alone Now",
+      "artist": "Tiffany",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "bizarre-love",
+      "prompt": "“Bizarre Love Triangle” came from a band formed by the surviving members of Joy Division. Which band?",
+      "answer": "New Order",
+      "wrong": [
+        "Depeche Mode",
+        "Echo & the Bunnymen",
+        "The Smiths"
+      ],
+      "song": "Bizarre Love Triangle",
+      "artist": "New Order",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "true-colors",
+      "prompt": "Cyndi Lauper reached number one in 1986 with which ballad?",
+      "answer": "True Colors",
+      "wrong": [
+        "Time After Time",
+        "She Bop",
+        "All Through the Night"
+      ],
+      "song": "True Colors",
+      "artist": "Cyndi Lauper",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "in-your-eyes",
+      "prompt": "Which Peter Gabriel song does John Cusack hold a boombox aloft for in Say Anything...?",
+      "answer": "In Your Eyes",
+      "wrong": [
+        "Solsbury Hill",
+        "Red Rain",
+        "Don’t Give Up"
+      ],
+      "song": "In Your Eyes",
+      "artist": "Peter Gabriel",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bryan-heaven",
+      "prompt": "Bryan Adams reached number one in 1985 with which one-word ballad?",
+      "answer": "Heaven",
+      "wrong": [
+        "Angel",
+        "Forever",
+        "Always"
+      ],
+      "song": "Heaven",
+      "artist": "Bryan Adams",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "thunderdome",
+      "prompt": "Tina Turner’s “We Don’t Need Another Hero” came from which Mad Max film?",
+      "answer": "Beyond Thunderdome",
+      "wrong": [
+        "The Road Warrior",
+        "Fury Road",
+        "Mad Max 2"
+      ],
+      "song": "We Don’t Need Another Hero",
+      "artist": "Tina Turner",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "glory-days",
+      "prompt": "Which 1985 Bruce Springsteen single looks back on a washed-up ballplayer and an old classmate?",
+      "answer": "Glory Days",
+      "wrong": [
+        "Thunder Road",
+        "My Hometown",
+        "Badlands"
+      ],
+      "song": "Glory Days",
+      "artist": "Bruce Springsteen",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "st-elmos",
+      "prompt": "John Parr’s 1985 number one was the theme to which Brat Pack film?",
+      "answer": "St. Elmo’s Fire",
+      "wrong": [
+        "The Breakfast Club",
+        "Sixteen Candles",
+        "Pretty in Pink"
+      ],
+      "song": "St. Elmo’s Fire (Man in Motion)",
+      "artist": "John Parr",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "cant-fight-feeling",
+      "prompt": "REO Speedwagon spent three weeks at number one in 1985 with which power ballad?",
+      "answer": "Can’t Fight This Feeling",
+      "wrong": [
+        "Keep On Loving You",
+        "Take It on the Run",
+        "Time for Me to Fly"
+      ],
+      "song": "Can’t Fight This Feeling",
+      "artist": "REO Speedwagon",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "eurythmics-duo",
+      "prompt": "Annie Lennox and Dave Stewart recorded as which duo?",
+      "answer": "Eurythmics",
+      "wrong": [
+        "Yazoo",
+        "Soft Cell",
+        "Tears for Fears"
+      ],
+      "song": "Would I Lie to You?",
+      "artist": "Eurythmics",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "enter-sandman",
+      "prompt": "Metallica’s 1991 breakthrough single turns a bedtime figure into a nightmare. What is it called?",
+      "answer": "Enter Sandman",
+      "wrong": [
+        "Master of Puppets",
+        "The Unforgiven",
+        "Fade to Black"
+      ],
+      "song": "Enter Sandman",
+      "artist": "Metallica",
+      "year": 1991,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nothing-else-matters",
+      "prompt": "Which Metallica ballad opens on a clean, undistorted arpeggio?",
+      "answer": "Nothing Else Matters",
+      "wrong": [
+        "Sad but True",
+        "Wherever I May Roam",
+        "The Unforgiven"
+      ],
+      "song": "Nothing Else Matters",
+      "artist": "Metallica",
+      "year": 1992,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "my-name-is",
+      "prompt": "Eminem’s first major-label single introduced his alter ego over a Labi Siffre sample. What is it called?",
+      "answer": "My Name Is",
+      "wrong": [
+        "The Real Slim Shady",
+        "Stan",
+        "Role Model"
+      ],
+      "song": "My Name Is",
+      "artist": "Eminem",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "g-thang",
+      "prompt": "“Nuthin’ but a ‘G’ Thang” came from which Dr. Dre album?",
+      "answer": "The Chronic",
+      "wrong": [
+        "Doggystyle",
+        "2001",
+        "All Eyez on Me"
+      ],
+      "song": "Nuthin’ but a ‘G’ Thang",
+      "artist": "Dr. Dre ft. Snoop Doggy Dogg",
+      "year": 1992,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mo-money",
+      "prompt": "“Mo Money Mo Problems” is built on a sample of which Diana Ross hit?",
+      "answer": "I’m Coming Out",
+      "wrong": [
+        "Upside Down",
+        "Love Hangover",
+        "Ain’t No Mountain High Enough"
+      ],
+      "song": "Mo Money Mo Problems",
+      "artist": "The Notorious B.I.G.",
+      "year": 1997,
+      "era": "90s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "black-or-white",
+      "prompt": "Which Michael Jackson single from 1991 ends its video with faces morphing into one another?",
+      "answer": "Black or White",
+      "wrong": [
+        "Remember the Time",
+        "Scream",
+        "They Don’t Care About Us"
+      ],
+      "song": "Black or White",
+      "artist": "Michael Jackson",
+      "year": 1991,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "november-rain",
+      "prompt": "Which Guns N’ Roses epic runs almost nine minutes and features an orchestral arrangement?",
+      "answer": "November Rain",
+      "wrong": [
+        "Estranged",
+        "Civil War",
+        "Don’t Cry"
+      ],
+      "song": "November Rain",
+      "artist": "Guns N’ Roses",
+      "year": 1992,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "genie-bottle",
+      "prompt": "Christina Aguilera’s 1999 debut single reached number one with which title?",
+      "answer": "Genie in a Bottle",
+      "wrong": [
+        "What a Girl Wants",
+        "Come On Over Baby",
+        "I Turn to You"
+      ],
+      "song": "Genie in a Bottle",
+      "artist": "Christina Aguilera",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "truly-madly",
+      "prompt": "Savage Garden, who topped the charts in 1997, came from which country?",
+      "answer": "Australia",
+      "wrong": [
+        "Ireland",
+        "Canada",
+        "New Zealand"
+      ],
+      "song": "Truly Madly Deeply",
+      "artist": "Savage Garden",
+      "year": 1997,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "miss-a-thing",
+      "prompt": "Aerosmith’s only US number one came from the soundtrack to which 1998 film?",
+      "answer": "Armageddon",
+      "wrong": [
+        "Deep Impact",
+        "Con Air",
+        "The Rock"
+      ],
+      "song": "I Don’t Want to Miss a Thing",
+      "artist": "Aerosmith",
+      "year": 1998,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "un-break",
+      "prompt": "Which Toni Braxton ballad spent eleven weeks at number one in 1996?",
+      "answer": "Un-Break My Heart",
+      "wrong": [
+        "You’re Makin’ Me High",
+        "Breathe Again",
+        "He Wasn’t Man Enough"
+      ],
+      "song": "Un-Break My Heart",
+      "artist": "Toni Braxton",
+      "year": 1996,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "return-mack",
+      "prompt": "Mark Morrison’s 1996 hit about a comeback is called what?",
+      "answer": "Return of the Mack",
+      "wrong": [
+        "Back for Good",
+        "Here Comes the Hotstepper",
+        "Movin’ On Up"
+      ],
+      "song": "Return of the Mack",
+      "artist": "Mark Morrison",
+      "year": 1996,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mambo-no-5",
+      "prompt": "Lou Bega’s 1999 hit runs through a list of women’s names over a mambo sample. What is it called?",
+      "answer": "Mambo No. 5",
+      "wrong": [
+        "Rhythm Divine",
+        "Bailamos",
+        "The Cup of Life"
+      ],
+      "song": "Mambo No. 5",
+      "artist": "Lou Bega",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "whats-my-age",
+      "prompt": "Which blink-182 single has a chorus asking the same question about growing up?",
+      "answer": "What’s My Age Again?",
+      "wrong": [
+        "Dammit",
+        "Adam’s Song",
+        "First Date"
+      ],
+      "song": "What’s My Age Again?",
+      "artist": "blink-182",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "linger-cranberries",
+      "prompt": "Which Cranberries single preceded “Zombie” and gave them their first US hit?",
+      "answer": "Linger",
+      "wrong": [
+        "Dreams",
+        "Ode to My Family",
+        "Salvation"
+      ],
+      "song": "Linger",
+      "artist": "The Cranberries",
+      "year": 1993,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "tearin-up",
+      "prompt": "“Tearin’ Up My Heart” was an early single by which boy band?",
+      "answer": "NSYNC",
+      "wrong": [
+        "Backstreet Boys",
+        "98 Degrees",
+        "Five"
+      ],
+      "song": "Tearin’ Up My Heart",
+      "artist": "NSYNC",
+      "year": 1997,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bills-bills",
+      "prompt": "Which Destiny’s Child single complains about a boyfriend running up her expenses?",
+      "answer": "Bills, Bills, Bills",
+      "wrong": [
+        "Bug a Boo",
+        "Jumpin’ Jumpin’",
+        "Independent Women"
+      ],
+      "song": "Bills, Bills, Bills",
+      "artist": "Destiny’s Child",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "breakfast-tiffanys",
+      "prompt": "Deep Blue Something’s 1995 hit is named after a film starring whom?",
+      "answer": "Audrey Hepburn",
+      "wrong": [
+        "Grace Kelly",
+        "Natalie Wood",
+        "Lauren Bacall"
+      ],
+      "song": "Breakfast at Tiffany’s",
+      "artist": "Deep Blue Something",
+      "year": 1995,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "blue-da-ba-dee",
+      "prompt": "Eiffel 65’s 1999 dance novelty describes a man who lives in a world of which colour?",
+      "answer": "Blue",
+      "wrong": [
+        "Green",
+        "Grey",
+        "Red"
+      ],
+      "song": "Blue (Da Ba Dee)",
+      "artist": "Eiffel 65",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "good-riddance",
+      "prompt": "Green Day’s acoustic graduation staple is formally titled “Good Riddance”, followed by what in brackets?",
+      "answer": "(Time of Your Life)",
+      "wrong": [
+        "(So Long)",
+        "(The Last Song)",
+        "(Hope You Had Fun)"
+      ],
+      "song": "Good Riddance (Time of Your Life)",
+      "artist": "Green Day",
+      "year": 1997,
+      "era": "90s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "real-slim-shady",
+      "prompt": "Which Eminem single from 2000 asks the genuine article to stand up?",
+      "answer": "The Real Slim Shady",
+      "wrong": [
+        "Without Me",
+        "The Way I Am",
+        "Sing for the Moment"
+      ],
+      "song": "The Real Slim Shady",
+      "artist": "Eminem",
+      "year": 2000,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "clocks-coldplay",
+      "prompt": "Which Coldplay single is driven by a cascading repeated piano figure?",
+      "answer": "Clocks",
+      "wrong": [
+        "Yellow",
+        "Trouble",
+        "Speed of Sound"
+      ],
+      "song": "Clocks",
+      "artist": "Coldplay",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "poker-face",
+      "prompt": "Which Lady Gaga single followed “Just Dance” to number one in 2009?",
+      "answer": "Poker Face",
+      "wrong": [
+        "Paparazzi",
+        "LoveGame",
+        "Telephone"
+      ],
+      "song": "Poker Face",
+      "artist": "Lady Gaga",
+      "year": 2008,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "american-idiot",
+      "prompt": "Green Day’s 2004 rock opera takes its name from its lead single. What is it?",
+      "answer": "American Idiot",
+      "wrong": [
+        "Holiday",
+        "Jesus of Suburbia",
+        "Minority"
+      ],
+      "song": "American Idiot",
+      "artist": "Green Day",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "numb-linkin",
+      "prompt": "Which Linkin Park single is the closing track on their 2003 album Meteora?",
+      "answer": "Numb",
+      "wrong": [
+        "Faint",
+        "Somewhere I Belong",
+        "Breaking the Habit"
+      ],
+      "song": "Numb",
+      "artist": "Linkin Park",
+      "year": 2003,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "justified",
+      "prompt": "Justin Timberlake’s first solo album, home to “Cry Me a River”, was called what?",
+      "answer": "Justified",
+      "wrong": [
+        "FutureSex/LoveSounds",
+        "Man of the Woods",
+        "The 20/20 Experience"
+      ],
+      "song": "Cry Me a River",
+      "artist": "Justin Timberlake",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "promiscuous",
+      "prompt": "Nelly Furtado’s 2006 number one is a duet with which producer?",
+      "answer": "Timbaland",
+      "wrong": [
+        "Pharrell Williams",
+        "will.i.am",
+        "Jermaine Dupri"
+      ],
+      "song": "Promiscuous",
+      "artist": "Nelly Furtado ft. Timbaland",
+      "year": 2006,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bleeding-love",
+      "prompt": "Leona Lewis won which UK talent show before “Bleeding Love”?",
+      "answer": "The X Factor",
+      "wrong": [
+        "Pop Idol",
+        "The Voice",
+        "Britain’s Got Talent"
+      ],
+      "song": "Bleeding Love",
+      "artist": "Leona Lewis",
+      "year": 2007,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "milkshake",
+      "prompt": "Which production duo, built around Pharrell Williams and Chad Hugo, made Kelis’s “Milkshake”?",
+      "answer": "The Neptunes",
+      "wrong": [
+        "The Matrix",
+        "Stargate",
+        "Timbaland & Magoo"
+      ],
+      "song": "Milkshake",
+      "artist": "Kelis",
+      "year": 2003,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ryan-tedder",
+      "prompt": "Ryan Tedder, a songwriter behind hits for Adele and Beyoncé, fronts which band?",
+      "answer": "OneRepublic",
+      "wrong": [
+        "The Fray",
+        "Snow Patrol",
+        "Train"
+      ],
+      "song": "Apologize",
+      "artist": "OneRepublic",
+      "year": 2007,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "fix-you",
+      "prompt": "Which Coldplay song builds from an organ to a guitar line that arrives late?",
+      "answer": "Fix You",
+      "wrong": [
+        "The Scientist",
+        "Yellow",
+        "Trouble"
+      ],
+      "song": "Fix You",
+      "artist": "Coldplay",
+      "year": 2005,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "last-resort",
+      "prompt": "Papa Roach’s 2000 breakthrough opens with a riff and a shout about suffocating. What is it called?",
+      "answer": "Last Resort",
+      "wrong": [
+        "Broken Home",
+        "She Loves Me Not",
+        "Getting Away with Murder"
+      ],
+      "song": "Last Resort",
+      "artist": "Papa Roach",
+      "year": 2000,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "beautiful-day",
+      "prompt": "Which U2 single won Record of the Year at the 2001 Grammys?",
+      "answer": "Beautiful Day",
+      "wrong": [
+        "Vertigo",
+        "Walk On",
+        "Elevation"
+      ],
+      "song": "Beautiful Day",
+      "artist": "U2",
+      "year": 2000,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "get-low",
+      "prompt": "“Get Low” was a 2003 hit for Lil Jon alongside which duo?",
+      "answer": "The East Side Boyz",
+      "wrong": [
+        "The Ying Yang Twins",
+        "Three 6 Mafia",
+        "Trillville"
+      ],
+      "song": "Get Low",
+      "artist": "Lil Jon & The East Side Boyz",
+      "year": 2003,
+      "era": "00s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "dont-stop-music",
+      "prompt": "Rihanna’s “Don’t Stop the Music” samples a vocal hook from which Michael Jackson song?",
+      "answer": "Wanna Be Startin’ Somethin’",
+      "wrong": [
+        "Rock with You",
+        "Off the Wall",
+        "Don’t Stop ’Til You Get Enough"
+      ],
+      "song": "Don’t Stop the Music",
+      "artist": "Rihanna",
+      "year": 2007,
+      "era": "00s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "smooth-criminal-aaf",
+      "prompt": "Alien Ant Farm scored a 2001 hit with a cover of which Michael Jackson song?",
+      "answer": "Smooth Criminal",
+      "wrong": [
+        "Beat It",
+        "Bad",
+        "Thriller"
+      ],
+      "song": "Smooth Criminal",
+      "artist": "Alien Ant Farm",
+      "year": 2001,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "hanging-moment",
+      "prompt": "Which song topped Billboard’s 2001 year-end chart despite never reaching number one on the weekly Hot 100?",
+      "answer": "Hanging by a Moment",
+      "wrong": [
+        "Fallin’",
+        "All for You",
+        "Drops of Jupiter"
+      ],
+      "song": "Hanging by a Moment",
+      "artist": "Lifehouse",
+      "year": 2001,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "valerie-ronson",
+      "prompt": "Amy Winehouse sang “Valerie” on an album by which producer?",
+      "answer": "Mark Ronson",
+      "wrong": [
+        "Salaam Remi",
+        "Danger Mouse",
+        "Nigel Godrich"
+      ],
+      "song": "Valerie",
+      "artist": "Mark Ronson ft. Amy Winehouse",
+      "year": 2007,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "beautiful-girls",
+      "prompt": "Sean Kingston’s 2007 number one is built on the melody of which Ben E. King classic?",
+      "answer": "Stand by Me",
+      "wrong": [
+        "Spanish Harlem",
+        "Save the Last Dance for Me",
+        "Under the Boardwalk"
+      ],
+      "song": "Beautiful Girls",
+      "artist": "Sean Kingston",
+      "year": 2007,
+      "era": "00s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chasing-pavements",
+      "prompt": "Which Adele single won Best Female Pop Vocal Performance at the 2009 Grammys?",
+      "answer": "Chasing Pavements",
+      "wrong": [
+        "Hometown Glory",
+        "Make You Feel My Love",
+        "Right as Rain"
+      ],
+      "song": "Chasing Pavements",
+      "artist": "Adele",
+      "year": 2008,
+      "era": "00s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sorry-bieber",
+      "prompt": "Which Justin Bieber single from Purpose is best known for a dance video he does not appear in?",
+      "answer": "Sorry",
+      "wrong": [
+        "What Do You Mean?",
+        "Company",
+        "Love Yourself"
+      ],
+      "song": "Sorry",
+      "artist": "Justin Bieber",
+      "year": 2015,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "perfect-sheeran",
+      "prompt": "Which Ed Sheeran ballad took the 2017 UK Christmas number one after a duet version with Beyoncé?",
+      "answer": "Perfect",
+      "wrong": [
+        "Happier",
+        "Photograph",
+        "Dive"
+      ],
+      "song": "Perfect",
+      "artist": "Ed Sheeran",
+      "year": 2017,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "believer",
+      "prompt": "Which Imagine Dragons single opens with a drum hit and a one-word shout?",
+      "answer": "Believer",
+      "wrong": [
+        "Thunder",
+        "Demons",
+        "Whatever It Takes"
+      ],
+      "song": "Believer",
+      "artist": "Imagine Dragons",
+      "year": 2017,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "lean-on",
+      "prompt": "“Lean On” was a global smash for Major Lazer alongside which French producer?",
+      "answer": "DJ Snake",
+      "wrong": [
+        "David Guetta",
+        "Madeon",
+        "Gesaffelstein"
+      ],
+      "song": "Lean On",
+      "artist": "Major Lazer & DJ Snake",
+      "year": 2015,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "dance-monkey",
+      "prompt": "Tones and I, who had a worldwide hit in 2019, comes from which country?",
+      "answer": "Australia",
+      "wrong": [
+        "New Zealand",
+        "Ireland",
+        "South Africa"
+      ],
+      "song": "Dance Monkey",
+      "artist": "Tones and I",
+      "year": 2019,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "someone-you-loved",
+      "prompt": "Lewis Capaldi’s 2019 breakout ballad is called what?",
+      "answer": "Someone You Loved",
+      "wrong": [
+        "Before You Go",
+        "Bruises",
+        "Hold Me While You Wait"
+      ],
+      "song": "Someone You Loved",
+      "artist": "Lewis Capaldi",
+      "year": 2018,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "thank-u-next",
+      "prompt": "Which Ariana Grande single names several of her exes and thanks them?",
+      "answer": "Thank U, Next",
+      "wrong": [
+        "7 Rings",
+        "Breathin",
+        "No Tears Left to Cry"
+      ],
+      "song": "Thank U, Next",
+      "artist": "Ariana Grande",
+      "year": 2018,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "one-dance",
+      "prompt": "Drake’s “One Dance” features Kyla and which Nigerian singer?",
+      "answer": "Wizkid",
+      "wrong": [
+        "Burna Boy",
+        "Davido",
+        "Mr Eazi"
+      ],
+      "song": "One Dance",
+      "artist": "Drake",
+      "year": 2016,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "24k-magic",
+      "prompt": "Which Bruno Mars album and single share a name referencing gold?",
+      "answer": "24K Magic",
+      "wrong": [
+        "Unorthodox Jukebox",
+        "Doo-Wops & Hooligans",
+        "Treasure"
+      ],
+      "song": "24K Magic",
+      "artist": "Bruno Mars",
+      "year": 2016,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "mirrors-jt",
+      "prompt": "Which Justin Timberlake single from 2013 runs over eight minutes in its album version?",
+      "answer": "Mirrors",
+      "wrong": [
+        "Suit & Tie",
+        "Take Back the Night",
+        "TKO"
+      ],
+      "song": "Mirrors",
+      "artist": "Justin Timberlake",
+      "year": 2013,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "thousand-years",
+      "prompt": "Christina Perri’s “A Thousand Years” was written for which film series?",
+      "answer": "The Twilight Saga",
+      "wrong": [
+        "The Hunger Games",
+        "Divergent",
+        "The Fault in Our Stars"
+      ],
+      "song": "A Thousand Years",
+      "artist": "Christina Perri",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "let-her-go",
+      "prompt": "Passenger’s 2012 hit turns on realising you love someone only after what?",
+      "answer": "Letting them go",
+      "wrong": [
+        "Moving away",
+        "Growing older",
+        "Saying too much"
+      ],
+      "song": "Let Her Go",
+      "artist": "Passenger",
+      "year": 2012,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "let-it-go",
+      "prompt": "Which Disney film gave Idina Menzel the song “Let It Go”?",
+      "answer": "Frozen",
+      "wrong": [
+        "Tangled",
+        "Moana",
+        "Brave"
+      ],
+      "song": "Let It Go",
+      "artist": "Idina Menzel",
+      "year": 2013,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "rude-magic",
+      "prompt": "“Rude”, a 2014 number one about asking a father for permission, was by which band?",
+      "answer": "MAGIC!",
+      "wrong": [
+        "Walk the Moon",
+        "American Authors",
+        "Echosmith"
+      ],
+      "song": "Rude",
+      "artist": "MAGIC!",
+      "year": 2014,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "something-just-like",
+      "prompt": "“Something Just Like This” paired The Chainsmokers with which band?",
+      "answer": "Coldplay",
+      "wrong": [
+        "Imagine Dragons",
+        "OneRepublic",
+        "Bastille"
+      ],
+      "song": "Something Just Like This",
+      "artist": "The Chainsmokers & Coldplay",
+      "year": 2017,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "formation",
+      "prompt": "Which Beyoncé single was released the day before her 2016 Super Bowl halftime appearance?",
+      "answer": "Formation",
+      "wrong": [
+        "Sorry",
+        "Hold Up",
+        "Freedom"
+      ],
+      "song": "Formation",
+      "artist": "Beyoncé",
+      "year": 2016,
+      "era": "10s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "levels-avicii",
+      "prompt": "Avicii’s “Levels” is built on a vocal sample from which soul singer?",
+      "answer": "Etta James",
+      "wrong": [
+        "Aretha Franklin",
+        "Nina Simone",
+        "Tina Turner"
+      ],
+      "song": "Levels",
+      "artist": "Avicii",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "mask-off",
+      "prompt": "Future’s “Mask Off” is carried by a sample of which instrument?",
+      "answer": "A flute",
+      "wrong": [
+        "A saxophone",
+        "A clarinet",
+        "A trumpet"
+      ],
+      "song": "Mask Off",
+      "artist": "Future",
+      "year": 2017,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bad-and-boujee",
+      "prompt": "“Bad and Boujee” was a number one for which Atlanta trio?",
+      "answer": "Migos",
+      "wrong": [
+        "Rae Sremmurd",
+        "Travis Scott & Quavo",
+        "Future & Young Thug"
+      ],
+      "song": "Bad and Boujee",
+      "artist": "Migos",
+      "year": 2016,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "congratulations",
+      "prompt": "Post Malone’s “Congratulations” features which rapper?",
+      "answer": "Quavo",
+      "wrong": [
+        "Swae Lee",
+        "21 Savage",
+        "Ty Dolla $ign"
+      ],
+      "song": "Congratulations",
+      "artist": "Post Malone",
+      "year": 2016,
+      "era": "10s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "apt-rose",
+      "prompt": "“APT.” paired Bruno Mars with which BLACKPINK member?",
+      "answer": "ROSÉ",
+      "wrong": [
+        "Jennie",
+        "Lisa",
+        "Jisoo"
+      ],
+      "song": "APT.",
+      "artist": "ROSÉ & Bruno Mars",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "austin-dasha",
+      "prompt": "Dasha’s line-dance hit that took over TikTok in 2024 is named after which city?",
+      "answer": "Austin",
+      "wrong": [
+        "Nashville",
+        "Houston",
+        "Memphis"
+      ],
+      "song": "Austin",
+      "artist": "Dasha",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "i-had-some-help",
+      "prompt": "“I Had Some Help” teamed Post Malone with which country star?",
+      "answer": "Morgan Wallen",
+      "wrong": [
+        "Luke Combs",
+        "Jelly Roll",
+        "Zach Bryan"
+      ],
+      "song": "I Had Some Help",
+      "artist": "Post Malone & Morgan Wallen",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "million-dollar-baby",
+      "prompt": "Tommy Richman’s 2024 breakout single is called what?",
+      "answer": "Million Dollar Baby",
+      "wrong": [
+        "Devil Is a Lie",
+        "Thought You Were the One",
+        "Last Dance"
+      ],
+      "song": "Million Dollar Baby",
+      "artist": "Tommy Richman",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "dance-the-night",
+      "prompt": "Dua Lipa’s “Dance the Night” was written for which 2023 film?",
+      "answer": "Barbie",
+      "wrong": [
+        "Wonka",
+        "Saltburn",
+        "Elvis"
+      ],
+      "song": "Dance the Night",
+      "artist": "Dua Lipa",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bad-habits",
+      "prompt": "Which Ed Sheeran single from 2021 has him in lurid pink vampire make-up in the video?",
+      "answer": "Bad Habits",
+      "wrong": [
+        "Shivers",
+        "Overpass Graffiti",
+        "Eyes Closed"
+      ],
+      "song": "Bad Habits",
+      "artist": "Ed Sheeran",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "butter-bts",
+      "prompt": "Which 2021 single was BTS’s second all-English song, debuting at number one in the US?",
+      "answer": "Butter",
+      "wrong": [
+        "Permission to Dance",
+        "Life Goes On",
+        "My Universe"
+      ],
+      "song": "Butter",
+      "artist": "BTS",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "abcdefu",
+      "prompt": "GAYLE’s 2021 breakout song spells its title out of the opening letters of what?",
+      "answer": "The alphabet",
+      "wrong": [
+        "A phone keypad",
+        "A deck of cards",
+        "A periodic table"
+      ],
+      "song": "abcdefu",
+      "artist": "GAYLE",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "seven-jungkook",
+      "prompt": "Jung Kook’s 2023 solo single “Seven” features which American rapper?",
+      "answer": "Latto",
+      "wrong": [
+        "Doja Cat",
+        "Ice Spice",
+        "GloRilla"
+      ],
+      "song": "Seven",
+      "artist": "Jung Kook",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "houdini-dua",
+      "prompt": "Which song was the lead single from Dua Lipa’s 2024 album Radical Optimism?",
+      "answer": "Houdini",
+      "wrong": [
+        "Training Season",
+        "Illusion",
+        "Levitating"
+      ],
+      "song": "Houdini",
+      "artist": "Dua Lipa",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "lovin-on-me",
+      "prompt": "Jack Harlow’s 2023 number one samples a 1995 track and repeats a line about being picky. What is it called?",
+      "answer": "Lovin On Me",
+      "wrong": [
+        "First Class",
+        "Industry Baby",
+        "Churchill Downs"
+      ],
+      "song": "Lovin On Me",
+      "artist": "Jack Harlow",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "stargazing-myles",
+      "prompt": "Myles Smith, who broke through in 2024 with “Stargazing”, is from which country?",
+      "answer": "England",
+      "wrong": [
+        "Ireland",
+        "Canada",
+        "Australia"
+      ],
+      "song": "Stargazing",
+      "artist": "Myles Smith",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sailor-song",
+      "prompt": "Gigi Perez’s 2024 sleeper hit, carried by a sparse guitar, is called what?",
+      "answer": "Sailor Song",
+      "wrong": [
+        "Chemistry",
+        "Fable",
+        "Lifeguard"
+      ],
+      "song": "Sailor Song",
+      "artist": "Gigi Perez",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "feather-sabrina",
+      "prompt": "Which Sabrina Carpenter single had a video filmed in a Brooklyn church that drew complaints?",
+      "answer": "Feather",
+      "wrong": [
+        "Nonsense",
+        "Espresso",
+        "Because I Liked a Boy"
+      ],
+      "song": "Feather",
+      "artist": "Sabrina Carpenter",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "agora-hills",
+      "prompt": "Doja Cat’s album Scarlet produced which single named after a Los Angeles area?",
+      "answer": "Agora Hills",
+      "wrong": [
+        "Paint the Town Red",
+        "Attention",
+        "Demons"
+      ],
+      "song": "Agora Hills",
+      "artist": "Doja Cat",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "karol-g",
+      "prompt": "Which Colombian singer released the album Mañana Será Bonito in 2023?",
+      "answer": "Karol G",
+      "wrong": [
+        "Rosalía",
+        "Becky G",
+        "Shakira"
+      ],
+      "song": "TQG",
+      "artist": "Karol G & Shakira",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ghost-bieber",
+      "prompt": "Which Justin Bieber single from Justice has Diane Keaton playing his grandmother in the video?",
+      "answer": "Ghost",
+      "wrong": [
+        "Peaches",
+        "Holy",
+        "Anyone"
+      ],
+      "song": "Ghost",
+      "artist": "Justin Bieber",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cold-heart",
+      "prompt": "Dua Lipa’s “Cold Heart” remix pairs her with which veteran singer?",
+      "answer": "Elton John",
+      "wrong": [
+        "Sting",
+        "Phil Collins",
+        "George Michael"
+      ],
+      "song": "Cold Heart",
+      "artist": "Elton John & Dua Lipa",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "enemy-arcane",
+      "prompt": "Imagine Dragons’ “Enemy” was written as the theme for which animated series?",
+      "answer": "Arcane",
+      "wrong": [
+        "Castlevania",
+        "Blue Eye Samurai",
+        "Cyberpunk: Edgerunners"
+      ],
+      "song": "Enemy",
+      "artist": "Imagine Dragons & JID",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "mamushi",
+      "prompt": "Megan Thee Stallion’s “Mamushi” features a guest rapping in which language?",
+      "answer": "Japanese",
+      "wrong": [
+        "Korean",
+        "Portuguese",
+        "Spanish"
+      ],
+      "song": "Mamushi",
+      "artist": "Megan Thee Stallion ft. Yuki Chiba",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "medium"
     }
   ]
 }

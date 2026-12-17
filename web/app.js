@@ -28,6 +28,7 @@ var S = {
   seenPlayers: [],
   pendingChoice: null, // locked in locally before the server confirms
   painted: null,       // signature of what the DOM currently shows
+  cap: null,           // server's player cap, learned from /health
   error: null
 };
 
@@ -368,14 +369,14 @@ function renderHostSetup() {
   var pool = slot(node, "pool");
   if (!S.settings.eras.length) pool.textContent = "Pick at least one era.";
   else pool.textContent = S.settings.eras.length + " era" +
-    (S.settings.eras.length > 1 ? "s" : "") + " selected · up to 6 players";
+    (S.settings.eras.length > 1 ? "s" : "") + " selected · up to " + roomCap() + " players";
 
   return node;
 }
 
 /** The cap comes from the server, so raising it there is enough. */
 function roomCap() {
-  return (S.room && S.room.maxPlayers) || 20;
+  return (S.room && S.room.maxPlayers) || S.cap || 20;
 }
 
 /** qr.js is a separate file; if it failed to load the lobby still works. */
@@ -949,7 +950,14 @@ document.addEventListener("visibilitychange", function () {
   // Wake the API up while the first person is still reading the screen. On
   // consumption hosting a cold start costs seconds, and the one moment it is
   // guaranteed to be cold is twenty people scanning the code at once.
-  fetch(API + "/health").catch(function () {});
+  fetch(API + "/health")
+    .then(function (r) { return r.json(); })
+    .then(function (h) {
+      if (!h || !h.maxPlayers) return;
+      S.cap = h.maxPlayers;
+      if (S.screen === "host-setup") render();
+    })
+    .catch(function () {});
 
   var saved = restore();
   if (saved && saved.code && (saved.hostToken || saved.playerToken)) {

@@ -46,7 +46,7 @@ elapsed time comes from the server's own timestamp on the question. This is not
 paranoia about cheating at a party game — it is what makes a second client
 (iOS) a few hundred lines instead of a reimplementation.
 
-**No realtime service.** Six players in one room do not need WebSockets. The
+**No realtime service.** Twenty players in one room do not need WebSockets. The
 host screen polls every 600ms, and that poll is also what closes a question
 whose clock has run out. That removes a billable service, a reconnect state
 machine, and the whole class of "my phone fell asleep" bugs. If it ever feels
