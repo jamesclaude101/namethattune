@@ -7488,94 +7488,94 @@
       "difficulty": "easy"
     },
     {
-      "id": "ly-africa-rains",
-      "prompt": "What does Toto bless, down in Africa?",
-      "answer": "The rains",
+      "id": "ly-money-mtv",
+      "prompt": "Dire Straits spend the chorus demanding one thing. What?",
+      "answer": "My MTV",
       "wrong": [
-        "The road",
-        "The night",
-        "The rivers"
+        "My money",
+        "My own show",
+        "My record deal"
       ],
-      "song": "Africa",
-      "artist": "Toto",
-      "year": 1982,
+      "song": "Money for Nothing",
+      "artist": "Dire Straits",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ly-walking-sunshine",
+      "prompt": "What are Katrina and the Waves walking on?",
+      "answer": "Sunshine",
+      "wrong": [
+        "Water",
+        "Air",
+        "Broken glass"
+      ],
+      "song": "Walking on Sunshine",
+      "artist": "Katrina and the Waves",
+      "year": 1985,
       "era": "80s",
       "difficulty": "easy"
     },
     {
-      "id": "ly-small-town-girl",
-      "prompt": "In “Don’t Stop Believin’,” what sort of world is that small town girl living in?",
-      "answer": "A lonely world",
+      "id": "ly-man-in-mirror",
+      "prompt": "To make the world a better place, who is Michael Jackson starting with?",
+      "answer": "The man in the mirror",
       "wrong": [
-        "A faded world",
-        "A borrowed world",
-        "A midnight world"
+        "The child next door",
+        "The people in the street",
+        "Himself, one day"
       ],
-      "song": "Don’t Stop Believin’",
-      "artist": "Journey",
-      "year": 1981,
-      "era": "80s",
-      "difficulty": "easy"
-    },
-    {
-      "id": "ly-billie-jean-kid",
-      "prompt": "What does Michael Jackson insist, over and over, about Billie Jean’s baby?",
-      "answer": "The kid is not my son",
-      "wrong": [
-        "The girl is not my type",
-        "The tale is not my own",
-        "The boy is not my blood"
-      ],
-      "song": "Billie Jean",
+      "song": "Man in the Mirror",
       "artist": "Michael Jackson",
-      "year": 1982,
+      "year": 1988,
       "era": "80s",
       "difficulty": "easy"
     },
     {
-      "id": "ly-doves-cry",
-      "prompt": "Prince asks what it sounds like when something happens. When what happens?",
-      "answer": "When doves cry",
+      "id": "ly-addicted-love",
+      "prompt": "Robert Palmer says you might as well face it — you’re addicted to what?",
+      "answer": "Love",
       "wrong": [
-        "When angels fall",
-        "When lovers lie",
-        "When rivers run"
+        "Her",
+        "The night",
+        "Trouble"
       ],
-      "song": "When Doves Cry",
-      "artist": "Prince",
-      "year": 1984,
+      "song": "Addicted to Love",
+      "artist": "Robert Palmer",
+      "year": 1986,
       "era": "80s",
       "difficulty": "easy"
     },
     {
-      "id": "ly-material-world",
-      "prompt": "Madonna says she’s a material girl — living in what?",
-      "answer": "A material world",
+      "id": "ly-life-mystery",
+      "prompt": "Madonna opens “Like a Prayer” by calling life what?",
+      "answer": "A mystery",
       "wrong": [
-        "A plastic world",
-        "A borrowed world",
-        "A golden world"
+        "A gift",
+        "A prayer",
+        "A long road"
       ],
-      "song": "Material Girl",
+      "song": "Like a Prayer",
       "artist": "Madonna",
-      "year": 1984,
+      "year": 1989,
       "era": "80s",
-      "difficulty": "easy"
+      "difficulty": "medium"
     },
     {
-      "id": "ly-every-breath",
-      "prompt": "However many breaths you take, what will The Police be doing?",
-      "answer": "Watching you",
+      "id": "ly-still-havent-found",
+      "prompt": "U2 have climbed the highest mountains and run through the fields — but still haven’t done what?",
+      "answer": "Found what I’m looking for",
       "wrong": [
-        "Waiting up",
-        "Counting them",
-        "Calling you"
+        "Found my way home",
+        "Said what I mean",
+        "Let any of it go"
       ],
-      "song": "Every Breath You Take",
-      "artist": "The Police",
-      "year": 1983,
+      "song": "I Still Haven’t Found What I’m Looking For",
+      "artist": "U2",
+      "year": 1987,
       "era": "80s",
-      "difficulty": "easy"
+      "difficulty": "medium"
     },
     {
       "id": "ly-paradise-city",
@@ -7593,137 +7593,137 @@
       "difficulty": "easy"
     },
     {
-      "id": "ly-eye-of-tiger",
-      "prompt": "Survivor sings about the eye of the tiger and the thrill of what?",
-      "answer": "The fight",
+      "id": "ly-fun-and-games",
+      "prompt": "Welcoming you to the jungle, what does Axl Rose say they’ve got?",
+      "answer": "Fun and games",
       "wrong": [
-        "The chase",
-        "The climb",
-        "The night"
+        "Everything you need",
+        "Nothing left to lose",
+        "Room for one more"
       ],
-      "song": "Eye of the Tiger",
-      "artist": "Survivor",
-      "year": 1982,
-      "era": "80s",
-      "difficulty": "easy"
-    },
-    {
-      "id": "ly-spin-me-round",
-      "prompt": "Dead or Alive want you to spin them round — like what?",
-      "answer": "Like a record",
-      "wrong": [
-        "Like a top",
-        "Like a wheel",
-        "Like a dancer"
-      ],
-      "song": "You Spin Me Round (Like a Record)",
-      "artist": "Dead or Alive",
-      "year": 1984,
-      "era": "80s",
-      "difficulty": "easy"
-    },
-    {
-      "id": "ly-air-tonight",
-      "prompt": "What can Phil Collins feel coming, and he’s been waiting for this moment all his life?",
-      "answer": "It’s in the air tonight",
-      "wrong": [
-        "It’s at the door tonight",
-        "It’s on the wind tonight",
-        "It’s in the rain tonight"
-      ],
-      "song": "In the Air Tonight",
-      "artist": "Phil Collins",
-      "year": 1981,
-      "era": "80s",
-      "difficulty": "easy"
-    },
-    {
-      "id": "ly-sweet-dreams-made",
-      "prompt": "Eurythmics open by telling you sweet dreams are made of — what?",
-      "answer": "This",
-      "wrong": [
-        "Dust",
-        "You",
-        "Gold"
-      ],
-      "song": "Sweet Dreams (Are Made of This)",
-      "artist": "Eurythmics",
-      "year": 1983,
-      "era": "80s",
-      "difficulty": "easy"
-    },
-    {
-      "id": "ly-yo-yo-wham",
-      "prompt": "Wham! don’t want to be left hanging on like what?",
-      "answer": "A yo-yo",
-      "wrong": [
-        "A loose thread",
-        "A spare key",
-        "A broken line"
-      ],
-      "song": "Wake Me Up Before You Go-Go",
-      "artist": "Wham!",
-      "year": 1984,
+      "song": "Welcome to the Jungle",
+      "artist": "Guns N’ Roses",
+      "year": 1987,
       "era": "80s",
       "difficulty": "medium"
     },
     {
-      "id": "ly-karma-colours",
-      "prompt": "Karma chameleon — Culture Club say you come and go in which three colours?",
-      "answer": "Red, gold and green",
+      "id": "ly-worry-double",
+      "prompt": "Bobby McFerrin says every life has some trouble — but when you worry, what happens?",
+      "answer": "You make it double",
       "wrong": [
-        "Black, white and blue",
-        "Red, white and gold",
-        "Green, blue and gold"
+        "You make it worse",
+        "It finds you twice",
+        "You lose the day"
       ],
-      "song": "Karma Chameleon",
-      "artist": "Culture Club",
-      "year": 1983,
+      "song": "Don’t Worry, Be Happy",
+      "artist": "Bobby McFerrin",
+      "year": 1988,
       "era": "80s",
       "difficulty": "medium"
     },
     {
-      "id": "ly-vegemite",
-      "prompt": "Which sandwich turns up in Men at Work’s “Down Under”?",
-      "answer": "A vegemite sandwich",
+      "id": "ly-touch-faith",
+      "prompt": "Depeche Mode tell you to reach out and touch what?",
+      "answer": "Faith",
       "wrong": [
-        "A cheese and pickle",
-        "A peanut butter one",
-        "A bacon sandwich"
+        "Me",
+        "The light",
+        "Nothing"
       ],
-      "song": "Down Under",
-      "artist": "Men at Work",
-      "year": 1981,
+      "song": "Personal Jesus",
+      "artist": "Depeche Mode",
+      "year": 1989,
       "era": "80s",
       "difficulty": "medium"
     },
     {
-      "id": "ly-maneater-chew",
-      "prompt": "Hall & Oates warn the boy that she’ll do what to him?",
-      "answer": "Chew him up",
+      "id": "ly-loves-her-mama",
+      "prompt": "Tom Petty’s good girl loves horses, Jesus and America — and who else?",
+      "answer": "Her mama",
       "wrong": [
-        "Wear him down",
-        "Throw him out",
-        "Let him down"
+        "Her daddy",
+        "The radio",
+        "Elvis"
       ],
-      "song": "Maneater",
-      "artist": "Hall & Oates",
-      "year": 1982,
+      "song": "Free Fallin’",
+      "artist": "Tom Petty",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "ly-anyone-around",
+      "prompt": "Tiffany thinks you’re alone now, because there doesn’t seem to be what?",
+      "answer": "Anyone around",
+      "wrong": [
+        "Any way back",
+        "Anyone listening",
+        "Anywhere to go"
+      ],
+      "song": "I Think We’re Alone Now",
+      "artist": "Tiffany",
+      "year": 1987,
       "era": "80s",
       "difficulty": "medium"
     },
     {
-      "id": "ly-jessies-girl",
-      "prompt": "Rick Springfield spends the whole song wondering where he can find what?",
-      "answer": "A woman like that",
+      "id": "ly-tin-roof",
+      "prompt": "Two words are shouted near the end of “Love Shack” to describe the roof. Which?",
+      "answer": "Tin roof, rusted",
       "wrong": [
-        "A girl like her",
-        "A love like theirs",
-        "A friend like him"
+        "Tin roof, leaking",
+        "Shack roof, falling",
+        "Old roof, sagging"
       ],
-      "song": "Jessie’s Girl",
-      "artist": "Rick Springfield",
-      "year": 1981,
+      "song": "Love Shack",
+      "artist": "The B-52’s",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "hard"
+    },
+    {
+      "id": "ly-right-to-party",
+      "prompt": "What do the Beastie Boys insist you gotta fight for?",
+      "answer": "Your right to party",
+      "wrong": [
+        "Your side of town",
+        "The last word",
+        "Whatever you want"
+      ],
+      "song": "(You Gotta) Fight for Your Right (To Party!)",
+      "artist": "Beastie Boys",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-youre-to-blame",
+      "prompt": "Shot through the heart — and who does Bon Jovi blame?",
+      "answer": "You",
+      "wrong": [
+        "Her",
+        "Love itself",
+        "Nobody"
+      ],
+      "song": "You Give Love a Bad Name",
+      "artist": "Bon Jovi",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ly-world-turning",
+      "prompt": "Billy Joel didn’t start the fire — it was always burning since when?",
+      "answer": "Since the world’s been turning",
+      "wrong": [
+        "Since long before us",
+        "Since the lights went out",
+        "Since the day we came"
+      ],
+      "song": "We Didn’t Start the Fire",
+      "artist": "Billy Joel",
+      "year": 1989,
       "era": "80s",
       "difficulty": "medium"
     },
@@ -7758,32 +7758,32 @@
       "difficulty": "easy"
     },
     {
-      "id": "ly-girls-fun-daddy",
-      "prompt": "Cyndi Lauper tells her father that he is still what?",
-      "answer": "Number one",
+      "id": "ly-true-colours",
+      "prompt": "What does Cyndi Lauper see shining through?",
+      "answer": "Your true colors",
       "wrong": [
-        "The only one",
-        "Her hero",
-        "Always right"
+        "A better day",
+        "The real you",
+        "A light in you"
       ],
-      "song": "Girls Just Want to Have Fun",
+      "song": "True Colors",
       "artist": "Cyndi Lauper",
-      "year": 1983,
+      "year": 1986,
       "era": "80s",
       "difficulty": "medium"
     },
     {
-      "id": "ly-white-wedding",
-      "prompt": "Billy Idol calls it a nice day for two things — a white wedding, and a nice day to do what?",
-      "answer": "Start again",
+      "id": "ly-one-of-my-kind",
+      "prompt": "INXS need you tonight because you’re one of what?",
+      "answer": "My kind",
       "wrong": [
-        "Stay in bed",
-        "Run away",
-        "Lose your head"
+        "A kind",
+        "The lucky ones",
+        "Them"
       ],
-      "song": "White Wedding",
-      "artist": "Billy Idol",
-      "year": 1982,
+      "song": "Need You Tonight",
+      "artist": "INXS",
+      "year": 1987,
       "era": "80s",
       "difficulty": "medium"
     },
