@@ -6727,9 +6727,9 @@
       "prompt": "Which Coldplay song builds from an organ to a guitar line that arrives late?",
       "answer": "Fix You",
       "wrong": [
-        "The Scientist",
-        "Yellow",
-        "Trouble"
+        "Viva la Vida",
+        "Paradise",
+        "The Scientist"
       ],
       "song": "Fix You",
       "artist": "Coldplay",
