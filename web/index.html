@@ -88,6 +88,7 @@
     <div class="roster" data-slot="roster"></div>
     <button class="btn" data-action="start">Start the round</button>
     <p class="note" data-slot="lobbynote"></p>
+    <button class="linkish endgame" data-action="end">End game</button>
   </section>
 </template>
 
@@ -99,6 +100,7 @@
       <div class="spacer"></div>
       <div class="slot right"><span class="eyebrow">Locked in</span><b data-slot="answered"></b></div>
       <div class="ring" data-slot="ring"><span data-slot="clock"></span></div>
+      <button class="linkish endgame" data-action="end">End game</button>
     </div>
     <div class="bar"><i data-slot="prog"></i></div>
     <h2 class="prompt" data-slot="prompt"></h2>
@@ -111,6 +113,7 @@
     <div class="hostbar">
       <div class="slot"><span class="eyebrow">Question</span><b data-slot="qnum"></b></div>
       <div class="spacer"></div>
+      <button class="linkish endgame" data-action="end">End game</button>
     </div>
     <h2 class="prompt small" data-slot="prompt"></h2>
     <div class="grid" data-slot="choices"></div>
@@ -207,6 +210,16 @@
     <p class="lede" data-slot="summary"></p>
     <div class="board" data-slot="board"></div>
     <button class="btn ghost" data-go="landing">Leave</button>
+  </section>
+</template>
+
+<template id="t-ended">
+  <section class="pane center tall">
+    <p class="eyebrow">Game over</p>
+    <h2 class="pagetitle">The host ended this game.</h2>
+    <p class="lede" data-slot="endnote"></p>
+    <div class="board" data-slot="board"></div>
+    <button class="btn" data-go="landing">Start over</button>
   </section>
 </template>
 

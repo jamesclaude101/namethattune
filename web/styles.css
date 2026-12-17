@@ -188,6 +188,16 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
   align-self: center;
 }
 
+/*
+ * Deliberately the quietest control on the screen. On the reveal pane it
+ * shares a template with "Next question", which the host taps all night, so
+ * it sits up in the bar instead — small, dim, and a confirm away from firing.
+ */
+.endgame { flex: 0 0 auto; font-size: 13px; opacity: 0.55; }
+.endgame:hover { opacity: 1; color: var(--bad); }
+.view.host .endgame { font-size: 15px; }
+.endgame:disabled { opacity: 0.4; text-decoration: none; }
+
 .note { color: var(--muted); font-size: 13px; text-align: center; margin: 0; }
 .note.err { color: var(--bad); min-height: 1.2em; }
 

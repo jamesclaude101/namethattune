@@ -28,6 +28,8 @@ lobby ──start──> question ──┬─(all answered | clock expired | ho
                             └───────────────── next question <──────── advance ─┤
                                                                                 │
                                                                       final <───┘
+
+any phase ──host end──> ended        (terminal; no joins, no answers, no advance)
 ```
 
 ---
@@ -141,7 +143,7 @@ There is no timer service. Poll at ~600ms as host, ~900ms as a player.
 }
 ```
 
-- During `final`, a `leaderboard` array is added:
+- During `final` **and** `ended`, a `leaderboard` array is added:
 
 ```json
 "leaderboard": [
@@ -220,6 +222,27 @@ Players who never answered are given a zero and lose their streak at the
 `question → reveal` transition.
 
 Returns the public view. `409` if there is nothing to advance.
+
+---
+
+## `POST /rooms/{code}/end`
+
+Host token. Stops the game dead from any phase and puts the room in `ended`.
+Returns the public view. `409` if the room is already `ended`.
+
+The room is **not** deleted: it stays until its six-hour TTL so that every
+phone still polling gets a real answer instead of a `404`, which a client
+cannot tell apart from a room that expired. An `ended` room refuses joins
+(`409`) and answers (`409`), and `advance` returns `409`.
+
+This exists because the host screen is the only thing driving a round. There
+is no timer service, so a host who closes the tab leaves every phone frozen on
+a question — and the players' own screens have no way out mid-round, which is
+deliberate, so a mis-tap cannot drop someone out of a live game. One host tap
+is the way out for the whole room.
+
+A client that sees `phase: "ended"` should stop polling and forget its stored
+session, so a reload does not restore into a dead room.
 
 ---
 

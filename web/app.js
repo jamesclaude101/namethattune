@@ -217,6 +217,12 @@ async function poll() {
   try {
     var room = await call("GET", "/rooms/" + S.code);
     applyRoom(room);
+    if (room.phase === "ended") {
+      stopPolling();
+      stopClock();
+      clearSession();
+      return;
+    }
   } catch (err) {
     if (err.status === 404) {
       fatal("That game is over or expired.");
@@ -267,6 +273,7 @@ function viewSignature() {
 function screenName() {
   if (S.error) return "error";
   if (!S.room) return S.screen;
+  if (S.room.phase === "ended") return "ended";
   if (S.mode === "host") {
     if (S.room.phase === "lobby") return "host-lobby";
     if (S.room.phase === "question") return "host-question";
@@ -303,6 +310,7 @@ function render() {
     case "player-locked":  node = renderPlayerLocked(); break;
     case "player-reveal":  node = renderPlayerReveal(); break;
     case "player-final":   node = renderPlayerFinal(); break;
+    case "ended":          node = renderEnded(); break;
     default:               node = renderError(); break;
   }
 
@@ -321,6 +329,21 @@ function render() {
 
 function renderLanding() {
   return tpl("landing");
+}
+
+function renderEnded() {
+  var node = tpl("ended");
+  var board = (S.room && S.room.leaderboard) || [];
+  var scored = board.some(function (row) { return row.score > 0; });
+
+  slot(node, "endnote").textContent = scored
+    ? "Here is where it stood."
+    : "Nothing was scored.";
+
+  if (scored) fillBoard(node, S.room, { final: true });
+  else slot(node, "board").remove();
+
+  return node;
 }
 
 function renderError() {
@@ -761,6 +784,28 @@ async function advanceRoom() {
   }
 }
 
+/**
+ * Kill the room from any phase. Confirmed because on the reveal screen this
+ * sits on the same pane as "Next question", and because the host screen is
+ * the only one that can do it — there is no undo and no second chance to ask.
+ */
+async function endGame() {
+  if (!window.confirm("End this game for everyone? The round cannot be resumed.")) return;
+
+  var btn = view.querySelector('[data-action="end"]');
+  if (btn) { btn.disabled = true; btn.textContent = "Ending…"; }
+
+  stopPolling();
+  stopClock();
+  try {
+    await call("POST", "/rooms/" + S.code + "/end");
+  } catch (err) {
+    // The room may already be gone or ended; either way the host is leaving,
+    // and the phones settle themselves off their own polls.
+  }
+  goLanding();
+}
+
 async function joinRoom() {
   var codeEl = document.getElementById("f-code");
   var nameEl = document.getElementById("f-name");
@@ -839,6 +884,7 @@ view.addEventListener("click", function (e) {
     if (which === "create") createRoom();
     else if (which === "start") startRound();
     else if (which === "advance") advanceRoom();
+    else if (which === "end") endGame();
     else if (which === "join") joinRoom();
     return;
   }

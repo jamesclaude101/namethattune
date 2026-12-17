@@ -151,6 +151,9 @@ function addPlayer(room, nameInput) {
   if (room.phase === "final") {
     return { error: "That game has finished. Ask the host to start a new one.", status: 409 };
   }
+  if (room.phase === "ended") {
+    return { error: "The host ended that game. Ask them for a new code.", status: 409 };
+  }
   if (room.players.length >= MAX_PLAYERS) {
     return { error: "That room is full (" + MAX_PLAYERS + " players).", status: 409 };
   }
@@ -273,6 +276,23 @@ function advance(room) {
 }
 
 /**
+ * Stop the game dead, from any phase. The host screen is the only thing
+ * driving the round, so abandoning a tab leaves every phone frozen on a
+ * question with nothing to tap — the players' own screens have no way out
+ * mid-round by design, to stop a mis-tap dropping someone out of a live game.
+ * This is the way out: one host tap puts the room in `ended`, and the next
+ * poll from each phone sends it home. The room is left in place rather than
+ * deleted so those polls get an answer instead of a 404 reading as "expired".
+ */
+function endRound(room) {
+  if (room.phase === "ended") return { error: "That game is already over.", status: 409 };
+  room.phase = "ended";
+  room.questionStartedAt = null;
+  room.endedAt = new Date().toISOString();
+  return { ok: true };
+}
+
+/**
  * Called on every host poll: closes a question whose clock has run out or
  * whose players have all answered. Returns true if the room changed and
  * needs saving. This is why the game needs no timer service.
@@ -355,7 +375,7 @@ function publicView(room, viewerId) {
     };
   }
 
-  if (room.phase === "final") view.leaderboard = leaderboard(room);
+  if (room.phase === "final" || room.phase === "ended") view.leaderboard = leaderboard(room);
 
   if (viewerId) {
     const me = room.players.find((p) => p.id === viewerId);
@@ -391,6 +411,7 @@ module.exports = {
   addPlayer,
   startRound,
   submitAnswer,
+  endRound,
   advance,
   settle,
   publicView,
