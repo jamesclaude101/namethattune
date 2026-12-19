@@ -8,9 +8,31 @@
 const BANK = require("./bank.json");
 
 const ERAS = ["80s", "90s", "00s", "10s", "20s"];
+const GENRES = ["pop", "rock", "alt", "hiphop", "dance", "country"];
 const CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; // no I, O, 0, 1
 const MAX_PLAYERS = 20;
-const MAX_NAME = 14;
+const MAX_NAME = 24;
+
+/**
+ * Trim a name to MAX_NAME *characters as a person sees them*.
+ *
+ * String.slice counts UTF-16 code units, so it cuts an emoji in half and
+ * leaves a lone surrogate in the room document — "A\u{1F3B5}B\u{1F3B6}C\u{1F3A4}D\u{1F941}E\u{1F3B8}"
+ * came back as "A\u{1F3B5}B\u{1F3B6}C\u{1F3A4}D\u{1F941}E\\ud83c" on the live site. Intl.Segmenter
+ * keeps families, flags and skin-tone modifiers whole; Array.from is the
+ * fallback and at least never splits a surrogate pair.
+ */
+function trimName(input) {
+  const raw = String(input == null ? "" : input).trim();
+  let units;
+  if (typeof Intl !== "undefined" && typeof Intl.Segmenter === "function") {
+    units = Array.from(new Intl.Segmenter(undefined, { granularity: "grapheme" }).segment(raw),
+                       (s) => s.segment);
+  } else {
+    units = Array.from(raw);
+  }
+  return units.slice(0, MAX_NAME).join("").trim();
+}
 const ROOM_TTL_SECONDS = 6 * 60 * 60;
 const GRACE_MS = 1200; // tolerance for network lag on a late answer
 
@@ -46,10 +68,14 @@ function shuffle(arr) {
 function normaliseSettings(input) {
   const raw = input || {};
   const eras = Array.isArray(raw.eras) ? raw.eras.filter((e) => ERAS.includes(e)) : [];
+  // No genres chosen means every genre, which is also what the old rooms that
+  // predate this field will send.
+  const genres = Array.isArray(raw.genres) ? raw.genres.filter((g) => GENRES.includes(g)) : [];
   const count = parseInt(raw.questionCount, 10);
   const clock = parseInt(raw.clockSeconds, 10);
   return {
     eras: eras.length ? eras : DEFAULTS.eras,
+    genres: genres.length === GENRES.length ? [] : genres,
     questionCount: [5, 10, 15, 20].includes(count) ? count : DEFAULTS.questionCount,
     clockSeconds: [15, 20, 30].includes(clock) ? clock : DEFAULTS.clockSeconds
   };
@@ -60,7 +86,25 @@ function normaliseSettings(input) {
  * can never dominate. Returns fewer questions than asked if the pool is short.
  */
 function dealQuestions(settings) {
-  const inPlay = BANK.questions.filter((q) => settings.eras.includes(q.era));
+  const eraOk = BANK.questions.filter((q) => settings.eras.includes(q.era));
+  const picky = settings.genres && settings.genres.length;
+  let inPlay = picky ? eraOk.filter((q) => settings.genres.includes(q.genre)) : eraOk;
+
+  // Era and genre together can starve a round — "late '80s country" is a
+  // handful of questions, not ten. Widening beats failing: take everything
+  // that matches both, then top up from the chosen eras regardless of genre,
+  // rather than serving a four-question round or an error. publicView tells
+  // the host it happened so the screen can be honest about it.
+  let widened = false;
+  if (picky && inPlay.length < settings.questionCount) {
+    // True even when the chosen genres matched nothing at all. There is no
+    // country music before the 2010s in this bank, and a host who picks
+    // "late '80s country" and silently gets a pop round is owed the news.
+    widened = true;
+    const have = new Set(inPlay.map((q) => q.id));
+    inPlay = inPlay.concat(shuffle(eraOk.filter((q) => !have.has(q.id))));
+  }
+
   const byEra = {};
   for (const q of shuffle(inPlay)) {
     if (!byEra[q.era]) byEra[q.era] = [];
@@ -98,7 +142,7 @@ function dealQuestions(settings) {
     if (!took) break; // pool exhausted
   }
 
-  return shuffle(picks).map((q) => {
+  const dealt = shuffle(picks).map((q) => {
     const choices = shuffle([q.answer].concat(q.wrong));
     return {
       id: q.id,
@@ -109,14 +153,24 @@ function dealQuestions(settings) {
       artist: q.artist,
       year: q.year,
       era: q.era,
+      genre: q.genre || null,
+      preview: q.preview || null,
       difficulty: q.difficulty
     };
   });
+
+  // Returned, not stashed on the function: Azure reuses the Node process, so
+  // two rooms starting in the same instant would otherwise read each other's
+  // flag.
+  return { questions: dealt, widened };
 }
 
-function poolSize(eras) {
+function poolSize(eras, genres) {
   const list = Array.isArray(eras) && eras.length ? eras : ERAS;
-  return BANK.questions.filter((q) => list.includes(q.era)).length;
+  const g = Array.isArray(genres) && genres.length ? genres : null;
+  return BANK.questions.filter(
+    (q) => list.includes(q.era) && (!g || g.includes(q.genre))
+  ).length;
 }
 
 function newRoom(settingsInput) {
@@ -128,6 +182,7 @@ function newRoom(settingsInput) {
     hostToken: token(),
     phase: "lobby", // lobby | question | reveal | final
     eras: settings.eras,
+    genres: settings.genres || [],
     questionCount: settings.questionCount,
     clockSeconds: settings.clockSeconds,
     index: -1,
@@ -140,7 +195,7 @@ function newRoom(settingsInput) {
 }
 
 function addPlayer(room, nameInput) {
-  const name = String(nameInput || "").trim().slice(0, MAX_NAME);
+  const name = trimName(nameInput);
   if (!name) return { error: "A name is required.", status: 400 };
 
   // Latecomers drop straight into the round in progress. At a party someone
@@ -181,12 +236,15 @@ function startRound(room) {
   if (room.phase !== "lobby") return { error: "That game has already started.", status: 409 };
   if (!room.players.length) return { error: "Nobody has joined yet.", status: 409 };
 
-  room.questions = dealQuestions({
+  const deal = dealQuestions({
     eras: room.eras,
+    genres: room.genres || [],
     questionCount: room.questionCount,
     clockSeconds: room.clockSeconds
   });
-  if (!room.questions.length) return { error: "No questions match those eras.", status: 409 };
+  room.questions = deal.questions;
+  if (!room.questions.length) return { error: "No questions match those settings.", status: 409 };
+  room.widened = deal.widened;
 
   room.index = 0;
   room.phase = "question";
@@ -244,6 +302,50 @@ function submitAnswer(room, player, choiceIndexInput) {
   if (!(choiceIndex >= 0 && choiceIndex <= 3)) return { error: "Pick one of the four answers.", status: 400 };
 
   return { result: scoreAnswer(room, player, choiceIndex, Date.now()) };
+}
+
+/**
+ * Play again with the people already in the room.
+ *
+ * The old "Run another round" button was a link back to host setup, which
+ * made a brand-new room with a new code — so everyone had to rejoin and
+ * retype their name, which at a party is where the energy goes to die.
+ *
+ * This drops the room back to the lobby with its players intact. That covers
+ * both things James asked for at once: nobody rejoins, AND because the lobby
+ * is open again, anyone who turned up late can still scan the same code and
+ * get in before the host presses start.
+ *
+ * Scores reset to zero — his call. Each round is its own contest.
+ */
+function replay(room) {
+  if (room.phase === "ended") {
+    return { error: "That game is already over. Start a new one.", status: 409 };
+  }
+  if (room.phase === "lobby") {
+    return { error: "You have not played a round yet.", status: 409 };
+  }
+
+  for (const p of room.players) {
+    p.score = 0;
+    p.streak = 0;
+    p.best = 0;
+    p.right = 0;
+    p.answers = [];
+    // Everyone is present from the first question now, so nobody carries a
+    // "joined late" handicap into a round they were actually here for.
+    p.joinedAtIndex = 0;
+  }
+
+  // startRound deals a fresh set; holding on to the old questions would only
+  // risk showing the same ones again.
+  room.questions = [];
+  room.index = -1;
+  room.questionStartedAt = null;
+  room.phase = "lobby";
+  room.roundNumber = (room.roundNumber || 1) + 1;
+
+  return { ok: true };
 }
 
 /** Move the room forward one beat. Host-driven, plus lazy time-outs. */
@@ -332,6 +434,12 @@ function publicView(room, viewerId) {
     clockSeconds: room.clockSeconds,
     maxPlayers: MAX_PLAYERS, // the screen reads the cap from here, so it cannot drift
     eras: room.eras,
+    genres: room.genres || [],
+    widened: !!room.widened,
+    // How many questions actually match the room's eras and genres. The lobby
+    // shows it, so a host who picked "late '80s country" finds out before the
+    // round rather than halfway through it.
+    pool: poolSize(room.eras, room.genres),
     serverNow: new Date().toISOString(),
     questionStartedAt: room.questionStartedAt,
     msRemaining: room.phase === "question" ? Math.max(0, room.clockSeconds * 1000 - msElapsed(room)) : 0,
@@ -366,12 +474,38 @@ function publicView(room, viewerId) {
   }
 
   if (q && revealing) {
+    // Who picked what. Each player's choice was always recorded; it simply was
+    // never surfaced. It goes out at the reveal and not a moment earlier — on
+    // the question screen it would leak the shape of the room's thinking while
+    // the clock is still running, and the late answerers are exactly the ones
+    // who would use it.
+    const tally = [0, 0, 0, 0];
+    const pickedBy = [[], [], [], []];
+    let noAnswer = 0;
+    for (const p of room.players) {
+      const a = p.answers[room.index];
+      const c = a ? a.choiceIndex : null;
+      if (c === null || c === undefined) {
+        noAnswer++;
+      } else {
+        tally[c]++;
+        pickedBy[c].push(p.name);
+      }
+    }
     view.reveal = {
       correctIndex: q.correctIndex,
       correctText: q.choices[q.correctIndex],
       song: q.song,
       artist: q.artist,
-      year: q.year
+      year: q.year,
+      // A 30-second preview from Apple, hot-linked, played on the host screen
+      // only. Apple chooses the segment, so it cannot be aimed at the lyric
+      // the question is about.
+      preview: q.preview || null,
+      tally,
+      pickedBy,
+      noAnswer,
+      answered: tally[0] + tally[1] + tally[2] + tally[3]
     };
   }
 
@@ -400,6 +534,8 @@ function publicView(room, viewerId) {
 
 module.exports = {
   ERAS,
+  GENRES,
+  trimName,
   MAX_PLAYERS,
   DEFAULTS,
   bankVersion: BANK.version,
@@ -413,6 +549,7 @@ module.exports = {
   submitAnswer,
   endRound,
   advance,
+  replay,
   settle,
   publicView,
   leaderboard,

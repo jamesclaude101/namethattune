@@ -37,6 +37,7 @@
       <button class="btn ghost" data-go="join">Join with a code</button>
     </div>
     <p class="note">Host on the biggest screen in the room. Everyone else plays on their phone.</p>
+    <p class="note fine">Song clips are 30-second previews from Apple.</p>
   </section>
 </template>
 
@@ -52,6 +53,17 @@
           <button class="chip on" data-era="00s">'00s</button>
           <button class="chip on" data-era="10s">'10s</button>
           <button class="chip on" data-era="20s">'20s</button>
+        </div>
+      </div>
+      <div class="field">
+        <span class="eyebrow">Genres in play</span>
+        <div class="chips" data-chips="genres">
+          <button class="chip on" data-genre="pop">Pop</button>
+          <button class="chip on" data-genre="rock">Rock</button>
+          <button class="chip on" data-genre="alt">Alternative</button>
+          <button class="chip on" data-genre="hiphop">Hip-hop &amp; R&amp;B</button>
+          <button class="chip on" data-genre="dance">Dance</button>
+          <button class="chip on" data-genre="country">Country</button>
         </div>
       </div>
       <div class="field">
@@ -113,6 +125,7 @@
     <div class="hostbar">
       <div class="slot"><span class="eyebrow">Question</span><b data-slot="qnum"></b></div>
       <div class="spacer"></div>
+      <button class="linkish" data-action="mute" data-slot="mute">Sound on</button>
       <button class="linkish endgame" data-action="end">End game</button>
     </div>
     <h2 class="prompt small" data-slot="prompt"></h2>
@@ -121,7 +134,7 @@
       <span class="song" data-slot="song"></span>
       <span class="meta" data-slot="meta"></span>
     </div>
-    <div class="board" data-slot="board"></div>
+    <div class="bars" data-slot="bars"></div>
     <button class="btn" data-action="advance" data-slot="nextbtn">Next question</button>
   </section>
 </template>
@@ -138,7 +151,8 @@
     </div>
     <div class="board big" data-slot="board"></div>
     <div class="stack">
-      <button class="btn" data-go="host">Run another round</button>
+      <button class="btn" data-action="replay">Play again, same players</button>
+      <button class="linkish" data-go="host">Start a brand-new game</button>
       <button class="btn ghost" data-go="landing">Done</button>
     </div>
   </section>
@@ -157,7 +171,7 @@
       </label>
       <label class="field">
         <span class="eyebrow">Your name</span>
-        <input id="f-name" class="input" autocomplete="off" maxlength="14" placeholder="Jimmy">
+        <input id="f-name" class="input" autocomplete="off" maxlength="60" placeholder="Jimmy 🎸">
       </label>
     </div>
     <button class="btn" data-action="join">Join the game</button>

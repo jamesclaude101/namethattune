@@ -1,40 +1,89 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Cast fit — real viewport</title>
-<link rel="stylesheet" id="sheet">
-<style>html,body{margin:0;height:100%;background:var(--bg,#0b0714);overflow:hidden}</style>
-</head><body>
+<html lang="en"><head><meta charset="utf-8"><title>Cast fit</title>
+<style>
+ body{margin:0;background:#0b0714;font:12px ui-sans-serif,system-ui;color:#b9a7d8;padding:12px}
+ .row{margin-bottom:14px}
+ .cap{margin:4px 0;color:#ffd166;font-weight:700}
+ iframe{border:1px solid #2a2140;border-radius:8px;background:#150C22;transform-origin:top left}
+</style></head><body>
+<div id="out"></div>
 <script>
+const SIZES = [[1920,1080,'1080p TV'],[2560,1440,'1440p TV'],[1366,768,'small laptop'],[1280,720,'720p cast']];
+const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe',
+               'Sam','Ada','Eli','Nia','Joe','Rae','Max','Ivy','Gus','Pip'];
 (async () => {
-  document.getElementById('sheet').href='../web/styles.css?b='+Date.now();
-  await new Promise(r=>setTimeout(r,350));
-  const n = +(new URLSearchParams(location.search).get('n') || 20);
+  const css  = await (await fetch('../web/styles.css?b='+Date.now(),{cache:'no-store'})).text();
   const html = await (await fetch('../web/index.html?b='+Date.now(),{cache:'no-store'})).text();
   const doc  = new DOMParser().parseFromString(html,'text/html');
-  const t = doc.getElementById('t-host-final');
-  t.content.querySelectorAll('img[src]').forEach(i=>i.setAttribute('src','../web/'+i.getAttribute('src')));
-  t.content.querySelectorAll('source[srcset]').forEach(o=>o.setAttribute('srcset','../web/'+o.getAttribute('srcset')));
-  document.body.appendChild(t);
-  const NAMES=["Lucy","Jess","Alice","Kate","Dad","Ryan","Mia","Sam","Tom","Ella","Nico","Priya",
-               "Owen","Zoe","Jack","Ana","Leo","Ruby","Finn","Ivy"];
-  const node=document.getElementById('t-host-final').content.cloneNode(true);
-  const S=(k)=>node.querySelector('[data-slot="'+k+'"]');
-  S('eyebrow').textContent='Lucy says';
-  S('winner').textContent='Lucy is the winner';
-  if(n>8) S('champ').classList.add('packed');
-  const b=S('board'); b.classList.add('big');
-  b.classList.toggle('two',n>4); b.classList.toggle('tight',n>14);
-  NAMES.slice(0,n).forEach((nm,i)=>{const l=document.createElement('div');
-    l.className='line'+(i===0?' lead':'');
-    l.innerHTML='<span class="rank">'+(i+1)+'</span><span class="who">'+nm+'</span><b>'+(9000-i*390).toLocaleString()+'</b>';
-    b.appendChild(l);});
-  const v=document.createElement('div'); v.className='view host'; v.style.height='100vh'; v.style.display='flex';
-  v.appendChild(node); document.body.appendChild(v);
-  const im=v.querySelector('.champ img');
-  if(!im.complete) await new Promise(r=>{im.onload=im.onerror=r;});
-  await new Promise(r=>setTimeout(r,120));
-  const pane=v.querySelector('.pane');
-  const over=pane.scrollHeight-window.innerHeight;
-  window.__r='viewport '+window.innerWidth+'x'+window.innerHeight+' · '+n+' players · img '+
-    getComputedStyle(im).height+' -> '+(over>0?('OVERFLOWS by '+Math.round(over)+'px'):'fits, '+Math.abs(Math.round(over))+'px spare');
+  const out  = document.getElementById('out');
+  const results = [];
+
+  for (const screen of ['host-reveal','host-final']) {
+    for (const [w,h,label] of SIZES) {
+      const wrap=document.createElement('div'); wrap.className='row';
+      const cap=document.createElement('div'); cap.className='cap'; cap.textContent='…';
+      const f=document.createElement('iframe');
+      const scale = Math.min(1, 900/w);
+      f.style.width=w+'px'; f.style.height=h+'px'; f.style.transform='scale('+scale+')';
+      const holder=document.createElement('div');
+      holder.style.height=(h*scale+6)+'px'; holder.style.overflow='hidden';
+      holder.appendChild(f);
+      wrap.appendChild(cap); wrap.appendChild(holder); out.appendChild(wrap);
+
+      f.srcdoc='<!doctype html><meta charset="utf-8"><style>html,body{margin:0;height:100%}'+css+
+        '</style><div class="view host" style="height:100vh;display:flex;margin:0 auto">'+
+        doc.getElementById('t-'+screen).innerHTML+'</div>';
+      await new Promise(r=>f.onload=r);
+      const d=f.contentDocument, win=f.contentWindow;
+      const S=k=>d.querySelector('[data-slot="'+k+'"]');
+
+      if (screen==='host-reveal') {
+        S('qnum').textContent='7/10';
+        S('prompt').textContent='Simple Minds spend an entire song asking you not to do one thing. What?';
+        ['Forget about me','Call my name','Walk away now','Let me down'].forEach((c,i)=>{
+          const b=d.createElement('button'); b.className='ans t'+(i+1)+(i===0?' win':' dim');
+          b.innerHTML='<span class="sh"></span><span>'+c+'</span>'; S('choices').appendChild(b);
+        });
+        S('song').textContent='“Don’t You (Forget About Me)”';
+        S('meta').textContent='Simple Minds · 1985';
+        const tally=[9,5,3,2], peak=9;
+        for(let i=0;i<4;i++){
+          const row=d.createElement('div');
+          row.className='bar t'+(i+1)+(i===0?' right':'');
+          const fill=d.createElement('div'); fill.className='fill';
+          fill.style.width=(tally[i]/peak*100)+'%'; row.appendChild(fill);
+          const lab=d.createElement('div'); lab.className='barlab';
+          const b=d.createElement('b'); b.textContent=tally[i]; lab.appendChild(b);
+          const who=d.createElement('span'); who.className='who';
+          who.textContent=NAMES.slice(0,tally[i]).join(', '); lab.appendChild(who);
+          row.appendChild(lab); S('bars').appendChild(row);
+        }
+        S('nextbtn').textContent='Next question';
+      } else {
+        S('eyebrow').textContent='Lucy says';
+        S('winner').textContent='Kate is the winner';
+        // mirror fillBoard: two past 4 names, tight past 14
+        const board=S('board');
+        board.className='board big'+(NAMES.length>4?' two':'')+(NAMES.length>14?' tight':'');
+        if (NAMES.length>8) S('champ').classList.add('packed');
+        NAMES.forEach((n,i)=>{
+          const line=d.createElement('div'); line.className='line';
+          line.innerHTML='<span class="rank">'+(i+1)+'</span><span class="who">'+n+
+            '</span><span class="pts">'+(2480-i*90)+'</span>';
+          board.appendChild(line);
+        });
+      }
+      await new Promise(r=>setTimeout(r,250));
+      const pane=d.querySelector('.pane');
+      const over=pane.scrollHeight-win.innerHeight;
+      const verdict=over>0?('OVERFLOWS by '+Math.round(over)+'px'):('fits, '+Math.abs(Math.round(over))+'px spare');
+      const extra = screen==='host-reveal'
+        ? ' | answer '+win.getComputedStyle(d.querySelector('.ans')).fontSize
+        : ' | Lucy '+win.getComputedStyle(d.querySelector('.champ img')).height;
+      cap.textContent=screen+'  '+label+' '+w+'x'+h+'  →  '+verdict+extra;
+      results.push(cap.textContent);
+    }
+  }
+  window.__r=results.join('\n');
 })();
 </script></body></html>
