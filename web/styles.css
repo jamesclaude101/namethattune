@@ -14,7 +14,7 @@
   --bad: #FF5C57;
   --t1: #D93F3A;
   --t2: #2D72E0;
-  --t3: #E09A1E;
+  --t3: #A86A00; /* was #E09A1E: white on it measured 2.38:1 */
   --t4: #15935A;
   --display: "Archivo Black", "Arial Black", sans-serif;
   --body: "Archivo", "Helvetica Neue", Arial, sans-serif;
@@ -250,6 +250,7 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
 
 .roomcode {
   font-family: var(--display);
+  text-align: center;
   font-size: clamp(72px, 24vw, 200px);
   line-height: 1;
   letter-spacing: 0.08em;
@@ -392,7 +393,13 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
   border-radius: 10px; padding: 11px 14px;
 }
 .board .line .rank { font-family: var(--mono); color: var(--muted); flex: 0 0 auto; width: 2ch; }
-.board .line .who { flex: 1; font-weight: 700; min-width: 0; overflow-wrap: break-word; }
+/* A name of 24 unbroken characters, or a dozen emoji, used to widen every
+   row past the board and clip the scores off the right of a phone. */
+.board .line { max-width: 100%; }
+.board .line .who {
+  flex: 1; font-weight: 700; min-width: 0;
+  overflow: hidden; text-overflow: ellipsis; overflow-wrap: anywhere;
+}
 .board .line b { font-family: var(--mono); color: var(--gold); }
 .board .line .delta { font-family: var(--mono); font-size: 13px; color: var(--good); flex: 0 0 auto; }
 .board .line .delta.zero { color: var(--muted); }
@@ -484,18 +491,21 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 /* ---------- who picked what ----------
+ * These were called .bar, which silently took over the 5px question progress
+ * bar further up this file and rendered it as an empty 34px box on the
+ * television. Hence .vbar.
  * Four bars in the answer colours, under the answer tiles they belong to.
  * This took over the slot where a six-name leaderboard used to sit between
  * questions: across a room the standings are far less interesting than
  * watching half the party pick the same wrong answer.
  */
-.bars { display: flex; flex-direction: column; gap: 7px; width: 100%; }
-.bar {
+.vbars { display: flex; flex-direction: column; gap: 7px; width: 100%; }
+.vbar {
   position: relative; display: flex; align-items: center;
   min-height: 34px; border-radius: 9px; overflow: hidden;
   background: var(--surface); border: 1px solid var(--line);
 }
-.bar .fill {
+.vbar .fill {
   position: absolute; inset: 0 auto 0 0;
   background: currentColor; opacity: 0.85;
   /* Grows from nothing when the reveal lands, so the room watches the vote
@@ -504,37 +514,37 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
   animation: growbar 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 @keyframes growbar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-@media (prefers-reduced-motion: reduce) { .bar .fill { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .vbar .fill { animation: none; } }
 
-.bar.t1 { color: var(--t1); } .bar.t2 { color: var(--t2); }
-.bar.t3 { color: var(--t3); } .bar.t4 { color: var(--t4); }
-.bar.empty .fill { opacity: 0; }
+.vbar.t1 { color: var(--t1); } .vbar.t2 { color: var(--t2); }
+.vbar.t3 { color: var(--t3); } .vbar.t4 { color: var(--t4); }
+.vbar.empty .fill { opacity: 0; }
 
-.barlab {
+.vlab {
   position: relative; display: flex; align-items: baseline; gap: 10px;
   padding: 6px 12px; width: 100%; min-width: 0;
 }
-.barlab b { font-size: 17px; color: #fff; flex: 0 0 auto; min-width: 1.1em; }
-.barlab .who {
+.vlab b { font-size: 17px; color: #fff; flex: 0 0 auto; min-width: 1.1em; }
+.vlab .who {
   color: #fff; font-weight: 600; font-size: 14px; min-width: 0;
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
 }
-.bar.empty .barlab b,
-.bar.empty .barlab .who { color: var(--muted); font-weight: 500; text-shadow: none; }
+.vbar.empty .vlab b,
+.vbar.empty .vlab .who { color: var(--muted); font-weight: 500; text-shadow: none; }
 
 /* The right answer gets a tick rather than another colour: the four bars are
    already colour-coded to the tiles and a fifth colour would fight them. */
-.bar.right::after {
+.vbar.right::after {
   content: "\2713"; position: relative; margin-left: auto; padding-right: 12px;
   color: var(--good); font-weight: 900; font-size: 19px; flex: 0 0 auto;
 }
-.bar.right { border-color: var(--good); }
+.vbar.right { border-color: var(--good); }
 
-.view.host .bar { min-height: clamp(40px, 5.2vh, 60px); }
-.view.host .barlab b { font-size: clamp(20px, 2.4vh, 30px); }
-.view.host .barlab .who { font-size: clamp(16px, 2vh, 25px); }
-.view.host .bar.right::after { font-size: clamp(22px, 2.6vh, 32px); }
+.view.host .vbar { min-height: clamp(40px, 5.2vh, 60px); }
+.view.host .vlab b { font-size: clamp(20px, 2.4vh, 30px); }
+.view.host .vlab .who { font-size: clamp(16px, 2vh, 25px); }
+.view.host .vbar.right::after { font-size: clamp(22px, 2.6vh, 32px); }
 
 /*
  * A full room on the final screen.
@@ -559,3 +569,34 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
 /* Credit for the preview clips, kept to the landing screen so it is stated
    once rather than on every reveal. */
 .note.fine { font-size: 12px; opacity: 0.62; margin-top: -4px; }
+
+
+/*
+ * The host lobby on a 720p cast screen with a full room.
+ *
+ * The room code can be 200px tall, the QR another 310px, and twenty name
+ * pills wrap to three rows — which put "Start the round" about 146px below
+ * the bottom of the screen, where nobody could reach it, because a cast tab
+ * cannot be scrolled. Pull the two giant elements in.
+ */
+@media (max-height: 820px) {
+  .view.host .pane { gap: 12px; }
+  .view.host .roomcode { font-size: clamp(80px, 15vh, 130px); }
+  .view.host .qrwrap svg { width: clamp(200px, 32vh, 260px); }
+  .view.host .joinurl { font-size: clamp(18px, 2.4vh, 26px); }
+  .view.host .eyebrow { font-size: clamp(13px, 1.7vh, 18px); }
+}
+@media (max-height: 760px) {
+  .view.host .pane { gap: 8px; }
+  .view.host .roomcode { font-size: clamp(72px, 14vh, 110px); }
+  .view.host .qrwrap svg { width: clamp(180px, 29vh, 220px); }
+  .view.host .roster.dense .who { font-size: 15px; padding: 5px 11px; }
+  /* the reveal was scrolling by 11px at 1280x720 */
+  .view.host .source { padding: 8px 12px; }
+  .view.host .vbar { min-height: 34px; }
+}
+
+/* On a full room the popular answer is the interesting one, and truncating
+   its names to "...Wolfgang Ama..." hid exactly what the host wanted to see. */
+.vlab .who { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; }
+.vbar { min-height: 34px; height: auto; }

@@ -354,7 +354,8 @@ function applyRoom(room) {
  */
 function viewSignature() {
   var r = S.room;
-  var head = [screenName(), S.pendingChoice, S.error, S.joinError || null];
+  var head = [screenName(), S.pendingChoice, S.error, S.joinError || null,
+              S.answerState || null, S.answerError || null];
   if (!r) return JSON.stringify(head);
   return JSON.stringify(head.concat([
     r.phase, r.index, r.total, r.answeredCount,
@@ -444,6 +445,8 @@ function renderEnded() {
 function renderError() {
   var node = tpl("error");
   text(node, "msg", S.error || "Something went sideways.");
+  var msg = slot(node, "msg");
+  msg.setAttribute("role", "alert");
   return node;
 }
 
@@ -460,6 +463,8 @@ function renderHostSetup() {
       else if (key === "genres") chip.classList.toggle("on",
         !S.settings.genres.length || S.settings.genres.indexOf(chip.dataset.genre) > -1);
       else chip.classList.toggle("on", String(S.settings[key]) === chip.dataset.value);
+      // A chip is a toggle, so say so rather than leaving it to colour alone.
+      chip.setAttribute("aria-pressed", chip.classList.contains("on") ? "true" : "false");
     });
   });
 
@@ -637,7 +642,7 @@ function answerBars(r) {
   for (var i = 0; i < 4; i++) {
     var n = rev.tally[i] || 0;
     var row = document.createElement("div");
-    row.className = "bar t" + (i + 1) + (i === rev.correctIndex ? " right" : "") + (n ? "" : " empty");
+    row.className = "vbar t" + (i + 1) + (i === rev.correctIndex ? " right" : "") + (n ? "" : " empty");
 
     var fill = document.createElement("div");
     fill.className = "fill";
@@ -645,7 +650,7 @@ function answerBars(r) {
     row.appendChild(fill);
 
     var lab = document.createElement("div");
-    lab.className = "barlab";
+    lab.className = "vlab";
 
     var count = document.createElement("b");
     count.textContent = n;
@@ -712,6 +717,8 @@ function renderJoin() {
   setTimeout(function () {
     var codeInput = document.getElementById("f-code");
     if (codeInput && S.prefillCode) codeInput.value = S.prefillCode;
+    var nameEl2 = node.querySelector("#f-name");
+    if (nameEl2 && S.prefillName) nameEl2.value = S.prefillName;
     var target = codeInput && !codeInput.value ? codeInput : document.getElementById("f-name");
     if (target) target.focus();
   }, 0);
@@ -748,7 +755,18 @@ function renderPlayerLocked() {
   var r = S.room;
   var picked = S.pendingChoice !== null ? S.pendingChoice : (r.you ? r.you.picked : null);
   var label = (r.question && picked !== null && r.question.choices[picked]) || "Your answer";
+
+  // Confirmed once our own view carries the pick back from the server.
+  var confirmed = !!(r.you && r.you.picked !== null && r.you.picked !== undefined) ||
+    S.answerState === "in";
+
+  text(node, "eyebrow", confirmed ? "Locked in" : "Sending\u2026");
   text(node, "picked", label);
+  text(node, "lede", confirmed ? "Nothing to do but sweat."
+    : "Hold on \u2014 making sure that reached the room.");
+  // The clock keeps running whether or not the answer landed, so it belongs
+  // on this screen too: a player who sees it stop knows to tap again.
+  text(node, "clock", String(Math.max(0, Math.ceil(msLeft() / 1000))));
   text(node, "waiting", r.answeredCount + " of " + r.players.length + " locked in");
   return node;
 }
@@ -761,7 +779,12 @@ function renderPlayerReveal() {
 
   var v = slot(node, "verdict");
   v.className = "verdict " + (ok ? "ok" : "no");
-  v.textContent = ok ? (you.streak >= 3 ? "Streak ×" + you.streak : "Correct") : "Nope";
+  // "Nope" was shown both to someone who guessed wrong and to someone whose
+  // answer never arrived, which is how a player blames the game rather than
+  // their own thumbs.
+  var answered = you.picked !== null && you.picked !== undefined;
+  v.textContent = ok ? (you.streak >= 3 ? "Streak ×" + you.streak : "Correct")
+    : answered ? "Nope" : "Time's up";
 
   text(node, "pts", ok ? "+" + you.lastPoints : "+0");
   text(node, "correct", r.reveal ? revealLine(r.reveal) : "");
@@ -988,12 +1011,23 @@ async function startRound() {
 async function advanceRoom() {
   var btn = view.querySelector('[data-action="advance"]');
   if (btn) btn.disabled = true;
+
+  // Tell the server what this screen was showing. A poll settles a question
+  // whose clock has run out, so without this a click landing just after that
+  // would push the room on a second beat and skip the reveal entirely.
+  var at = S.room ? { phase: S.room.phase, index: S.room.index } : null;
+
   try {
-    var room = await call("POST", "/rooms/" + S.code + "/advance");
+    var room = await call("POST", "/rooms/" + S.code + "/advance", { at: at });
     applyRoom(room);
     schedulePoll();
   } catch (err) {
+    // 409 means the room had already moved on by itself. That is not a
+    // failure worth showing anyone — this screen is simply a beat behind, so
+    // catch up instead of complaining.
     if (btn) btn.disabled = false;
+    if (err && err.status === 409) poll();
+    else schedulePoll();
   }
 }
 
@@ -1052,6 +1086,9 @@ async function joinRoom() {
   } catch (err) {
     S.joinError = err.message;
     S.prefillCode = code;
+    // Retyping a name on a phone, at a party, after an error the player did
+    // not cause, is how someone gives up and just watches.
+    S.prefillName = name;
     render();
   }
 }
@@ -1061,6 +1098,11 @@ async function sendAnswer(choiceIndex) {
   if (S.pendingChoice !== null) return;
 
   S.pendingChoice = choiceIndex; // lock the UI immediately; the clock is unforgiving
+  // ...but do not claim it arrived. On party wi-fi with twenty phones this is
+  // the likeliest way to lose a point, and a screen reading "Locked in" when
+  // nothing was sent is how the game gets blamed for it.
+  S.answerState = "sending";
+  S.answerError = null;
   render();
 
   try {
@@ -1068,14 +1110,18 @@ async function sendAnswer(choiceIndex) {
       questionIndex: S.room.index,
       choiceIndex: choiceIndex
     }, 5);
+    S.answerState = "in";
   } catch (err) {
     if (err.status === 409) {
-      // question closed under us, or we already answered — the next poll sorts it out
+      // closed under us, or already answered — the poll sorts it out
+      S.answerState = "in";
     } else {
       S.pendingChoice = null;
-      render();
+      S.answerState = null;
+      S.answerError = "That did not go through. Tap again.";
     }
   }
+  render();
   poll();
 }
 

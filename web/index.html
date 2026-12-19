@@ -48,39 +48,39 @@
       <div class="field">
         <span class="eyebrow">Eras in play</span>
         <div class="chips" data-chips="eras">
-          <button class="chip on" data-era="80s">Late '80s</button>
-          <button class="chip on" data-era="90s">'90s</button>
-          <button class="chip on" data-era="00s">'00s</button>
-          <button class="chip on" data-era="10s">'10s</button>
-          <button class="chip on" data-era="20s">'20s</button>
+          <button class="chip on" aria-pressed="false" data-era="80s">Late '80s</button>
+          <button class="chip on" aria-pressed="false" data-era="90s">'90s</button>
+          <button class="chip on" aria-pressed="false" data-era="00s">'00s</button>
+          <button class="chip on" aria-pressed="false" data-era="10s">'10s</button>
+          <button class="chip on" aria-pressed="false" data-era="20s">'20s</button>
         </div>
       </div>
       <div class="field">
         <span class="eyebrow">Genres in play</span>
         <div class="chips" data-chips="genres">
-          <button class="chip on" data-genre="pop">Pop</button>
-          <button class="chip on" data-genre="rock">Rock</button>
-          <button class="chip on" data-genre="alt">Alternative</button>
-          <button class="chip on" data-genre="hiphop">Hip-hop &amp; R&amp;B</button>
-          <button class="chip on" data-genre="dance">Dance</button>
-          <button class="chip on" data-genre="country">Country</button>
+          <button class="chip on" aria-pressed="false" data-genre="pop">Pop</button>
+          <button class="chip on" aria-pressed="false" data-genre="rock">Rock</button>
+          <button class="chip on" aria-pressed="false" data-genre="alt">Alternative</button>
+          <button class="chip on" aria-pressed="false" data-genre="hiphop">Hip-hop &amp; R&amp;B</button>
+          <button class="chip on" aria-pressed="false" data-genre="dance">Dance</button>
+          <button class="chip on" aria-pressed="false" data-genre="country">Country</button>
         </div>
       </div>
       <div class="field">
         <span class="eyebrow">Round length</span>
         <div class="chips" data-chips="questionCount">
-          <button class="chip" data-value="5">5</button>
-          <button class="chip on" data-value="10">10</button>
-          <button class="chip" data-value="15">15</button>
-          <button class="chip" data-value="20">20</button>
+          <button class="chip" aria-pressed="false" data-value="5">5</button>
+          <button class="chip on" aria-pressed="false" data-value="10">10</button>
+          <button class="chip" aria-pressed="false" data-value="15">15</button>
+          <button class="chip" aria-pressed="false" data-value="20">20</button>
         </div>
       </div>
       <div class="field">
         <span class="eyebrow">Seconds per question</span>
         <div class="chips" data-chips="clockSeconds">
-          <button class="chip" data-value="15">15</button>
-          <button class="chip on" data-value="20">20</button>
-          <button class="chip" data-value="30">30</button>
+          <button class="chip" aria-pressed="false" data-value="15">15</button>
+          <button class="chip on" aria-pressed="false" data-value="20">20</button>
+          <button class="chip" aria-pressed="false" data-value="30">30</button>
         </div>
       </div>
     </div>
@@ -111,7 +111,7 @@
       <div class="tags" data-slot="tags"></div>
       <div class="spacer"></div>
       <div class="slot right"><span class="eyebrow">Locked in</span><b data-slot="answered"></b></div>
-      <div class="ring" data-slot="ring"><span data-slot="clock"></span></div>
+      <div class="ring" data-slot="ring" role="timer" aria-label="Seconds left"><span data-slot="clock"></span></div>
       <button class="linkish endgame" data-action="end">End game</button>
     </div>
     <div class="bar"><i data-slot="prog"></i></div>
@@ -134,7 +134,7 @@
       <span class="song" data-slot="song"></span>
       <span class="meta" data-slot="meta"></span>
     </div>
-    <div class="bars" data-slot="bars"></div>
+    <div class="vbars" data-slot="bars"></div>
     <button class="btn" data-action="advance" data-slot="nextbtn">Next question</button>
   </section>
 </template>
@@ -171,11 +171,11 @@
       </label>
       <label class="field">
         <span class="eyebrow">Your name</span>
-        <input id="f-name" class="input" autocomplete="off" maxlength="60" placeholder="Jimmy 🎸">
+        <input id="f-name" class="input" autocomplete="off" maxlength="24" placeholder="Jimmy 🎸">
       </label>
     </div>
     <button class="btn" data-action="join">Join the game</button>
-    <p class="note err" data-slot="joinerr"></p>
+    <p class="note err" data-slot="joinerr" role="alert" aria-live="assertive"></p>
     <button class="linkish" data-go="landing">Back</button>
   </section>
 </template>
@@ -204,9 +204,10 @@
 
 <template id="t-player-locked">
   <section class="pane center tall">
-    <p class="eyebrow">Locked in</p>
+    <p class="eyebrow" data-slot="eyebrow">Locked in</p>
     <h2 class="picked" data-slot="picked"></h2>
-    <p class="lede">Nothing to do but sweat.</p>
+    <p class="lede" data-slot="lede">Nothing to do but sweat.</p>
+    <div class="ring" data-slot="ring" role="timer" aria-label="Seconds left"><span data-slot="clock"></span></div>
     <p class="note" data-slot="waiting"></p>
   </section>
 </template>

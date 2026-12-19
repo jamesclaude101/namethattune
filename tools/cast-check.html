@@ -18,7 +18,7 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
   const out  = document.getElementById('out');
   const results = [];
 
-  for (const screen of ['host-reveal','host-final']) {
+  for (const screen of ['host-lobby','host-reveal','host-final']) {
     for (const [w,h,label] of SIZES) {
       const wrap=document.createElement('div'); wrap.className='row';
       const cap=document.createElement('div'); cap.className='cap'; cap.textContent='…';
@@ -37,7 +37,24 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
       const d=f.contentDocument, win=f.contentWindow;
       const S=k=>d.querySelector('[data-slot="'+k+'"]');
 
-      if (screen==='host-reveal') {
+      if (screen==='host-lobby') {
+        S('joinurl').textContent='namethattune.checkthislist.com';
+        S('code').textContent='H44J';
+        // A real <svg>, because the CSS sizes the QR with `.qrwrap svg` and a
+        // <div> stand-in silently ignored it, reporting an overflow the actual
+        // app does not have.
+        const q=d.createElementNS('http://www.w3.org/2000/svg','svg');
+        q.setAttribute('viewBox','0 0 29 29');
+        q.style.background='#fff'; q.style.borderRadius='12px';
+        S('qr').appendChild(q);
+        const roster=S('roster');
+        roster.className='roster'+(NAMES.length>8?' dense':'');
+        NAMES.forEach(n=>{
+          const w2=d.createElement('span'); w2.className='who'; w2.textContent=n;
+          roster.appendChild(w2);
+        });
+        S('lobbynote').textContent=NAMES.length+' of 20 in. Start whenever.';
+      } else if (screen==='host-reveal') {
         S('qnum').textContent='7/10';
         S('prompt').textContent='Simple Minds spend an entire song asking you not to do one thing. What?';
         ['Forget about me','Call my name','Walk away now','Let me down'].forEach((c,i)=>{
@@ -49,10 +66,10 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
         const tally=[9,5,3,2], peak=9;
         for(let i=0;i<4;i++){
           const row=d.createElement('div');
-          row.className='bar t'+(i+1)+(i===0?' right':'');
+          row.className='vbar t'+(i+1)+(i===0?' right':'');
           const fill=d.createElement('div'); fill.className='fill';
           fill.style.width=(tally[i]/peak*100)+'%'; row.appendChild(fill);
-          const lab=d.createElement('div'); lab.className='barlab';
+          const lab=d.createElement('div'); lab.className='vlab';
           const b=d.createElement('b'); b.textContent=tally[i]; lab.appendChild(b);
           const who=d.createElement('span'); who.className='who';
           who.textContent=NAMES.slice(0,tally[i]).join(', '); lab.appendChild(who);
@@ -77,9 +94,21 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
       const pane=d.querySelector('.pane');
       const over=pane.scrollHeight-win.innerHeight;
       const verdict=over>0?('OVERFLOWS by '+Math.round(over)+'px'):('fits, '+Math.abs(Math.round(over))+'px spare');
-      const extra = screen==='host-reveal'
+      let extra = screen==='host-reveal'
         ? ' | answer '+win.getComputedStyle(d.querySelector('.ans')).fontSize
-        : ' | Lucy '+win.getComputedStyle(d.querySelector('.champ img')).height;
+        : screen==='host-final'
+        ? ' | Lucy '+win.getComputedStyle(d.querySelector('.champ img')).height
+        : '';
+      if (screen==='host-lobby') {
+        // a cast screen cannot be scrolled, so the button must be on it
+        const btn=d.querySelector('[data-action="start"]');
+        const r=btn.getBoundingClientRect();
+        const reachable=r.bottom<=win.innerHeight;
+        extra=' | start button '+(reachable?'ON screen':'OFF SCREEN')+
+              ' (bottom '+Math.round(r.bottom)+' of '+win.innerHeight+')'+
+              ' | code '+win.getComputedStyle(d.querySelector('.roomcode')).fontSize;
+        if(!reachable) cap.style.color='#ff6b6b';
+      }
       cap.textContent=screen+'  '+label+' '+w+'x'+h+'  →  '+verdict+extra;
       results.push(cap.textContent);
     }
