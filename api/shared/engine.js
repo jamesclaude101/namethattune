@@ -38,8 +38,11 @@ function trimName(input) {
 /** Strip what cannot be seen, so a name is either visible or rejected. */
 function cleanName(input) {
   const stripped = String(input == null ? "" : input)
-    // C0/C1 controls, zero-width spaces and joiners-on-their-own, and the
-    // bidi overrides. Two players called "\u200b" are two blank name tags.
+    // A newline or tab was meant as a gap, so it becomes one...
+    .replace(/[\t\n\r\v\f]/g, " ")
+    // ...while the rest were never meant to be seen at all: C0/C1 controls,
+    // zero-width spaces and joiners on their own, and the bidi overrides.
+    // Two players called "\u200b" are two blank name tags.
     .replace(/[\u0000-\u001F\u007F-\u009F\u200B-\u200D\u2060\uFEFF\u202A-\u202E]/g, "")
     .replace(/\s+/g, " ");
   return trimName(stripped);
