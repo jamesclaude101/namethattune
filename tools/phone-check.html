@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Phone fit</title>
+<style>
+ body{margin:0;background:#0b0714;font:12px ui-sans-serif,system-ui;color:#b9a7d8;padding:10px}
+ /* Media queries inside an iframe read the IFRAME's width, so this is a real
+    phone layout even when the pane will not emulate a local page. */
+ iframe{width:375px;height:812px;border:1px solid #2a2140;border-radius:10px;background:#150C22}
+ .cap{margin:6px 0;color:#ffd166;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+</style></head><body>
+<div class="cap" id="cap">loading…</div>
+<iframe id="f"></iframe>
+<script>
+(async () => {
+  const p = new URLSearchParams(location.search);
+  const css  = await (await fetch('../web/styles.css?b='+Date.now(),{cache:'no-store'})).text();
+  const html = await (await fetch('../web/index.html?b='+Date.now(),{cache:'no-store'})).text();
+  const doc  = new DOMParser().parseFromString(html,'text/html');
+  const tpl  = doc.getElementById('t-player-question').innerHTML;
+  const f = document.getElementById('f');
+  f.srcdoc = '<!doctype html><meta charset="utf-8"><style>html,body{margin:0;height:100%}'+css+
+    '</style><div class="view" style="height:100vh;display:flex">'+tpl+'</div>';
+  await new Promise(r => f.onload = r);
+  const d = f.contentDocument, w = f.contentWindow;
+  const S = k => d.querySelector('[data-slot="'+k+'"]');
+  S('score').textContent='1,630'; S('qnum').textContent='3/10'; S('clock').textContent='14';
+  S('prompt').textContent = p.get('q') || 'Short question?';
+  JSON.parse(p.get('c') || '[]').forEach((c,i)=>{
+    const b=d.createElement('button'); b.className='ans t'+(i+1);
+    b.innerHTML='<span class="pip"></span><span>'+c+'</span>'; S('choices').appendChild(b);
+  });
+  await new Promise(r=>setTimeout(r,200));
+  const pane=d.querySelector('.pane');
+  const over=pane.scrollHeight - w.innerHeight;
+  const pm=w.getComputedStyle(d.querySelector('.promptmini'));
+  window.__r = 'iframe '+w.innerWidth+'x'+w.innerHeight+
+    ' | prompt '+pm.fontSize+' '+pm.color+
+    ' | answer columns: '+w.getComputedStyle(d.querySelector('.grid')).gridTemplateColumns+
+    ' | '+(over>0?('OVERFLOWS by '+Math.round(over)):'fits, '+Math.abs(Math.round(over))+'px spare');
+  document.getElementById('cap').textContent = window.__r;
+})();
+</script></body></html>

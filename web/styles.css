@@ -308,7 +308,24 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
   padding-block: 8px;
 }
 .prompt.small { font-size: clamp(19px, 2.6vw, 28px); }
-.promptmini { color: var(--muted); font-size: 15px; margin: 0; text-align: center; }
+/* The phone used to treat the question as a footnote to the television, at a
+   flat 15px in muted grey. Across a room, or for anyone who needs glasses to
+   read a phone, that was the hardest thing in the game to see. It is now the
+   second most important thing on the screen after the four answers. */
+.promptmini {
+  color: var(--fg);
+  font-size: clamp(18px, 5vw, 25px);
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 2px 0 10px;
+  text-align: center;
+  text-wrap: balance;
+}
+/* A long question must not push the fourth answer under the fold, so it gets
+   a ceiling and scrolls inside itself in the rare case it is enormous. */
+@media (max-height: 700px) {
+  .promptmini { font-size: clamp(16px, 4.3vw, 20px); margin-bottom: 6px; }
+}
 
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .ans {

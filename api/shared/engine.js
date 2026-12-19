@@ -10,7 +10,28 @@ const BANK = require("./bank.json");
 const ERAS = ["80s", "90s", "00s", "10s", "20s"];
 const CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; // no I, O, 0, 1
 const MAX_PLAYERS = 20;
-const MAX_NAME = 14;
+const MAX_NAME = 24;
+
+/**
+ * Trim a name to MAX_NAME *characters as a person sees them*.
+ *
+ * String.slice counts UTF-16 code units, so it cuts an emoji in half and
+ * leaves a lone surrogate in the room document — "A\u{1F3B5}B\u{1F3B6}C\u{1F3A4}D\u{1F941}E\u{1F3B8}"
+ * came back as "A\u{1F3B5}B\u{1F3B6}C\u{1F3A4}D\u{1F941}E\\ud83c" on the live site. Intl.Segmenter
+ * keeps families, flags and skin-tone modifiers whole; Array.from is the
+ * fallback and at least never splits a surrogate pair.
+ */
+function trimName(input) {
+  const raw = String(input == null ? "" : input).trim();
+  let units;
+  if (typeof Intl !== "undefined" && typeof Intl.Segmenter === "function") {
+    units = Array.from(new Intl.Segmenter(undefined, { granularity: "grapheme" }).segment(raw),
+                       (s) => s.segment);
+  } else {
+    units = Array.from(raw);
+  }
+  return units.slice(0, MAX_NAME).join("").trim();
+}
 const ROOM_TTL_SECONDS = 6 * 60 * 60;
 const GRACE_MS = 1200; // tolerance for network lag on a late answer
 
@@ -140,7 +161,7 @@ function newRoom(settingsInput) {
 }
 
 function addPlayer(room, nameInput) {
-  const name = String(nameInput || "").trim().slice(0, MAX_NAME);
+  const name = trimName(nameInput);
   if (!name) return { error: "A name is required.", status: 400 };
 
   // Latecomers drop straight into the round in progress. At a party someone
@@ -400,6 +421,7 @@ function publicView(room, viewerId) {
 
 module.exports = {
   ERAS,
+  trimName,
   MAX_PLAYERS,
   DEFAULTS,
   bankVersion: BANK.version,
