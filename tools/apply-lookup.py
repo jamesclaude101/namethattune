@@ -14,6 +14,7 @@ Run after scratchpad/lookup/fetch.py. Two separate judgements here:
 import json, io, re, sys, unicodedata, collections
 
 BANK   = r"C:\Users\james\OneDrive\Personal_Claude\namethattune\api\shared\bank.json"
+PINS   = r"C:\Users\james\OneDrive\Personal_Claude\namethattune\tools\genre-pins.json"
 LOOKUP = r"C:\Users\james\AppData\Local\Temp\claude\s\802478897767\scratchpad\lookup\out.json"
 
 BUCKET = {
@@ -149,6 +150,13 @@ def artist_matches(want, got):
 def main():
     bank = json.loads(io.open(BANK, encoding="utf-8").read())
     look = json.loads(io.open(LOOKUP, encoding="utf-8").read())
+    # Genre pinned per SONG, which beats the per-artist table. Artists cross
+    # genres: Beyonce is hip-hop for "Formation" and country for "Texas Hold
+    # 'Em", and Taylor Swift is pop everywhere except "Our Song".
+    try:
+        pins = json.loads(io.open(PINS, encoding="utf-8").read())
+    except IOError:
+        pins = {}
 
     stats = collections.Counter()
     raw_genres = collections.Counter()
@@ -159,7 +167,10 @@ def main():
         rec = look.get("%s\u0000%s" % (q["song"], q["artist"]))
         art = (q["artist"] or "").strip().lower()
         g = None
-        if art in ARTIST_OVERRIDE:
+        pin = pins.get("%s\u0000%s" % (q["song"].lower(), art))
+        if pin:
+            g = pin; stats["genre pinned to the song"] += 1
+        elif art in ARTIST_OVERRIDE:
             g = ARTIST_OVERRIDE[art]; stats["genre set by hand"] += 1
         elif rec and rec.get("ok"):
             raw = (rec.get("genre") or "").strip().lower()

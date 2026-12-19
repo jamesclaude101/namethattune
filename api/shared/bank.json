@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "note": "Source of truth for questions. 'answer' is the correct choice; 'wrong' holds the three distractors. Choice order is shuffled per room on the server, so order here never matters. Questions paraphrase lyrics rather than quoting them.",
   "questions": [
     {
@@ -322,7 +322,7 @@
       "year": 1985,
       "era": "80s",
       "difficulty": "hard",
-      "genre": "pop",
+      "genre": "dance",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/1c/87/711c87f9-742d-bddd-21e4-3d13bf09b70a/mzaf_6876279182784839185.plus.aac.p.m4a"
     },
     {
@@ -1428,7 +1428,7 @@
       "era": "90s",
       "difficulty": "hard",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/9a/e5/889ae551-4477-1e2e-8915-df571a15da6d/mzaf_15353701062485907050.plus.aac.p.m4a"
     },
     {
       "id": "california-love",
@@ -1496,7 +1496,7 @@
       "era": "90s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/ee/8d/6fee8df4-128b-4d7d-ba21-62f2b629cd10/mzaf_14674789633028378189.plus.aac.p.m4a"
     },
     {
       "id": "gin-juice",
@@ -1513,7 +1513,7 @@
       "era": "90s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/0a/9e/340a9e1d-9098-d2b6-13f6-7fe61175f9ec/mzaf_14925469110985813367.plus.aac.p.m4a"
     },
     {
       "id": "waterfalls",
@@ -1597,7 +1597,7 @@
       "year": 1998,
       "era": "90s",
       "difficulty": "medium",
-      "genre": "pop",
+      "genre": "dance",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/52/d8/9c52d83d-242e-abc4-68fc-273eeb8f0358/mzaf_10714034642820090237.plus.aac.p.m4a"
     },
     {
@@ -1649,7 +1649,7 @@
       "era": "90s",
       "difficulty": "medium",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/00/f4/5e00f40c-5f4b-7043-a499-c842019c39b9/mzaf_14454759577232643774.plus.aac.p.m4a"
     },
     {
       "id": "baby-got-back",
@@ -1682,7 +1682,7 @@
       "year": 1993,
       "era": "90s",
       "difficulty": "medium",
-      "genre": "pop",
+      "genre": "dance",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/ea/52/89ea5203-802f-2158-614c-8c7d5cedd3df/mzaf_13828661315018209252.plus.aac.p.m4a"
     },
     {
@@ -1717,7 +1717,7 @@
       "era": "90s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/21/35/46213520-da4a-1806-0c59-5ca6ad008b4e/mzaf_5277404092043261430.plus.aac.p.m4a"
     },
     {
       "id": "killing-in-name",
@@ -1751,7 +1751,7 @@
       "era": "90s",
       "difficulty": "hard",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/b0/2a/f3b02a56-a5bf-e940-4370-2e0a609f1cb4/mzaf_16264556580562087321.plus.aac.p.m4a"
     },
     {
       "id": "one-headlight",
@@ -1785,7 +1785,7 @@
       "era": "90s",
       "difficulty": "medium",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/17/35/60173512-3d5c-1d6f-549e-d8ddafa93e07/mzaf_5281658494050788067.plus.aac.p.m4a"
     },
     {
       "id": "you-oughta-know",
@@ -1904,7 +1904,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/5a/61/135a6154-8ca2-0523-1fa2-f4ac0ea9e1e7/mzaf_13242749689945681184.plus.aac.p.m4a"
     },
     {
       "id": "brightside",
@@ -1989,7 +1989,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/45/22/7b452241-882c-409b-3a9b-23306b14286a/mzaf_8588243939716013218.plus.aac.p.m4a"
     },
     {
       "id": "in-da-club",
@@ -2006,7 +2006,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/6a/04/6e6a0436-3bd4-1f71-02df-6bcffe76e636/mzaf_3291234595362168142.plus.aac.p.m4a"
     },
     {
       "id": "rehab",
@@ -2023,7 +2023,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/7f/37/c07f37f1-a8e1-b093-f643-9e3bae02589b/mzaf_10374144630525520706.plus.aac.p.m4a"
     },
     {
       "id": "chasing-cars",
@@ -2176,7 +2176,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/76/53/397653c4-c269-bc9b-5844-177ed04037ee/mzaf_5639582845135387910.plus.aac.p.m4a"
     },
     {
       "id": "bye-bye-bye",
@@ -2193,7 +2193,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/a8/c2/6aa8c264-c7f8-5db7-4b52-808abf96156d/mzaf_15046152716316545247.plus.aac.p.m4a"
     },
     {
       "id": "gonna-be-me",
@@ -2244,7 +2244,7 @@
       "era": "00s",
       "difficulty": "hard",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/7e/d8/0f7ed80d-aa8a-df49-bced-e2518e04b945/mzaf_6276180942094858317.plus.aac.p.m4a"
     },
     {
       "id": "lady-marmalade",
@@ -2295,7 +2295,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/5f/f4/e85ff4ea-5d1d-7a6e-02c8-273aef1ca5c6/mzaf_12404103951306051212.plus.aac.p.m4a"
     },
     {
       "id": "in-the-end",
@@ -2363,7 +2363,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/3c/d6/ea3cd64e-fa54-c3c0-b2e3-e96a7b16cbc1/mzaf_2589197593248149925.plus.aac.p.m4a"
     },
     {
       "id": "misery-business",
@@ -2482,7 +2482,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/52/3c/94523c88-f5f9-16f4-dbd7-f284ca168048/mzaf_7184891920196479048.plus.aac.p.m4a"
     },
     {
       "id": "gold-digger",
@@ -2601,7 +2601,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/d4/4a/71d44a31-c33e-be74-26ce-96f730750218/mzaf_17956059442882763088.plus.aac.p.m4a"
     },
     {
       "id": "right-round",
@@ -2668,7 +2668,7 @@
       "year": 2006,
       "era": "00s",
       "difficulty": "medium",
-      "genre": "pop",
+      "genre": "country",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/f9/89/0df98967-9b3b-0c52-66ba-d4934e546868/mzaf_1648549687321884445.plus.aac.p.m4a"
     },
     {
@@ -2686,7 +2686,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/30/8e/a3308eed-d8b7-e0b3-f09d-5e1b0f4d660a/mzaf_8517946447501075134.plus.aac.p.m4a"
     },
     {
       "id": "the-scientist",
@@ -2703,7 +2703,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/a6/27/aea62715-e6ae-9562-ba81-1f969a2ee2fa/mzaf_9054259057357054559.plus.aac.p.m4a"
     },
     {
       "id": "irreplaceable",
@@ -2754,7 +2754,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/12/d7/4c12d750-14f9-6ebd-a4da-a79bc8b83e41/mzaf_17986687241844066254.plus.aac.p.m4a"
     },
     {
       "id": "youre-beautiful",
@@ -2771,7 +2771,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/50/7f/59507f2b-591d-f93e-3372-1b77b20b4ad9/mzaf_11337861972947919226.plus.aac.p.m4a"
     },
     {
       "id": "empire-state",
@@ -2890,7 +2890,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/63/85/4a6385ef-b80a-5e40-0bf2-245fa5b3dc52/mzaf_1146936378720252898.plus.aac.p.m4a"
     },
     {
       "id": "royals",
@@ -2907,7 +2907,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/50/2e/4c502ee4-d63e-3f7c-11cc-61b2e0c92656/mzaf_4849324024240261165.plus.aac.p.m4a"
     },
     {
       "id": "thrift-shop",
@@ -2941,7 +2941,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/99/1f/91991fe5-aa77-87e4-edbc-6d68c95e5f18/mzaf_10685317694850942114.plus.aac.p.m4a"
     },
     {
       "id": "shake-it-off",
@@ -2958,7 +2958,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/d5/6d/11d56d4a-ce23-e793-8681-70dc4d35d931/mzaf_5886436202259848624.plus.aac.p.m4a"
     },
     {
       "id": "old-town-road",
@@ -2975,7 +2975,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/9c/42/329c4214-8cce-5382-aa92-fe87e013f3d5/mzaf_14962210134357559640.plus.aac.p.m4a"
     },
     {
       "id": "bad-guy",
@@ -3009,7 +3009,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "dance",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/02/1b/4e021bcf-1f05-413f-d6ea-683822843284/mzaf_11449101934209494893.plus.aac.p.m4a"
     },
     {
       "id": "pumped-up",
@@ -3060,7 +3060,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/53/c6/0053c6f7-6342-7a3d-37c5-60b896948bdb/mzaf_10727579274479911915.plus.aac.p.m4a"
     },
     {
       "id": "hello",
@@ -3111,7 +3111,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/0b/1e/330b1e56-9db5-a341-546e-f00dc2ec36e5/mzaf_4304570900509942884.plus.aac.p.m4a"
     },
     {
       "id": "rolling-deep",
@@ -3145,7 +3145,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/95/fe/fb95fea4-aab2-151d-7e2d-a3b2740de243/mzaf_5007348610386911589.plus.aac.p.m4a"
     },
     {
       "id": "firework",
@@ -3230,7 +3230,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/4a/30/b04a30d4-edb9-a31c-2a0d-255c9c0a1b23/mzaf_6763945702626450264.plus.aac.p.m4a"
     },
     {
       "id": "diamonds",
@@ -3247,7 +3247,7 @@
       "era": "10s",
       "difficulty": "hard",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/97/fb/2697fb36-8ef2-9d18-0a2e-6545947b4445/mzaf_9032202105098805603.plus.aac.p.m4a"
     },
     {
       "id": "chandelier",
@@ -3298,7 +3298,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "dance",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/1e/60/681e601f-e1f2-4ebb-37de-adf00bdf57b6/mzaf_8266263075137964740.plus.aac.p.m4a"
     },
     {
       "id": "get-lucky",
@@ -3315,7 +3315,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "dance",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/a5/85/57a585aa-f1bc-7619-881b-f8a04a5541d5/mzaf_6906185026678279401.plus.aac.p.m4a"
     },
     {
       "id": "blurred-lines",
@@ -3332,7 +3332,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/7a/74/8d7a7475-5ab4-68c3-7a70-ba111d8358df/mzaf_18355636855815173576.plus.aac.p.m4a"
     },
     {
       "id": "all-of-me",
@@ -3366,7 +3366,7 @@
       "era": "10s",
       "difficulty": "hard",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/90/ef/d890ef3d-95b8-2224-5ff2-4ed56a359449/mzaf_8285804271834164275.plus.aac.p.m4a"
     },
     {
       "id": "thinking-out-loud",
@@ -3434,7 +3434,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/71/d6/1171d6ad-3c96-e027-2af6-58028426588c/mzaf_15137631797407745471.plus.aac.p.m4a"
     },
     {
       "id": "see-you-again",
@@ -3485,7 +3485,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/db/7f/b0db7fbe-f8ff-1f67-fe72-ca8185ffbca2/mzaf_15298650366584767800.plus.aac.p.m4a"
     },
     {
       "id": "pompeii",
@@ -3519,7 +3519,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/de/ea/1edeea50-c0f4-9d95-f0b8-b23a1af561db/mzaf_6343110017276582270.plus.aac.p.m4a"
     },
     {
       "id": "we-are-young",
@@ -3536,7 +3536,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/a9/ed/63a9ede2-1823-d75f-7ae3-061b91790395/mzaf_17932545875589323048.plus.aac.p.m4a"
     },
     {
       "id": "i-will-wait",
@@ -3553,7 +3553,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/d1/1b/aad11b60-1f82-2dc3-c855-38c50813c558/mzaf_14403054764790128640.plus.aac.p.m4a"
     },
     {
       "id": "wagon-wheel",
@@ -3587,7 +3587,7 @@
       "era": "10s",
       "difficulty": "hard",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/2e/37/1f2e37be-bdd0-d770-6ea4-091011a6aade/mzaf_2360827885900940865.plus.aac.p.m4a"
     },
     {
       "id": "hotline-bling",
@@ -3655,7 +3655,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/50/61/9550615a-6145-b65c-a696-d735f4b83390/mzaf_3562298962357544356.plus.aac.p.m4a"
     },
     {
       "id": "sunflower",
@@ -3740,7 +3740,7 @@
       "era": "10s",
       "difficulty": "hard",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/26/64/3b26645a-2c49-f0c7-fa6d-be6ad83b0ae9/mzaf_4194244291813253017.plus.aac.p.m4a"
     },
     {
       "id": "bad-blood",
@@ -3757,7 +3757,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/0c/b6/290cb6f1-ddc6-a36c-e120-753c175152d8/mzaf_9436312145049158466.plus.aac.p.m4a"
     },
     {
       "id": "havana",
@@ -3774,7 +3774,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/42/fe/7d42fe40-78b9-c546-861e-bda5788bba4e/mzaf_7434858341023410545.plus.aac.p.m4a"
     },
     {
       "id": "truth-hurts",
@@ -3791,7 +3791,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/ed/61/9aed61e9-8df6-2a2f-6bf8-2e762560c401/mzaf_7966780389104717740.plus.aac.p.m4a"
     },
     {
       "id": "all-about-bass",
@@ -3842,7 +3842,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/74/e8/a974e8f2-0693-9371-bb6c-87047a486254/mzaf_1898989387861959316.plus.aac.p.m4a"
     },
     {
       "id": "cant-stop-feeling",
@@ -3893,7 +3893,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/62/61/366261be-0996-d73d-de6f-03417867c800/mzaf_8201528327761821135.plus.aac.p.m4a"
     },
     {
       "id": "anti-hero",
@@ -3927,7 +3927,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/9e/f7/689ef7fe-14fe-a846-c87f-7d3b2d6344b1/mzaf_4167137058064023087.plus.aac.p.m4a"
     },
     {
       "id": "espresso",
@@ -4012,7 +4012,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/e0/e8/2de0e874-cd0b-e9a9-e876-76be13a86662/mzaf_12385336780649591409.plus.aac.p.m4a"
     },
     {
       "id": "texas-hold-em",
@@ -4114,7 +4114,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/9b/ca/b39bca57-2627-1aec-77af-cbf551205394/mzaf_4430383240210492712.plus.aac.p.m4a"
     },
     {
       "id": "the-box",
@@ -4182,7 +4182,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/db/9e/c3db9eb5-fed3-eae6-4bcd-baa949cb623d/mzaf_17138382012543023880.plus.aac.p.m4a"
     },
     {
       "id": "paint-town-red",
@@ -4420,7 +4420,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/20/b8/9520b8b2-c0c9-5fb0-d5c4-da3452c28d80/mzaf_5804957449346517558.plus.aac.p.m4a"
     },
     {
       "id": "cruel-summer",
@@ -4539,7 +4539,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/ed/8d/a0ed8d32-ed28-75b7-8de7-6555e84f5617/mzaf_8530395673130453138.plus.aac.p.m4a"
     },
     {
       "id": "beautiful-things",
@@ -4692,7 +4692,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/62/e6/9a62e688-9080-feed-2411-cc793c4545cf/mzaf_4449175929344535361.plus.aac.p.m4a"
     },
     {
       "id": "save-your-tears",
@@ -4743,7 +4743,7 @@
       "era": "80s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/af/a9/feafa950-3d4d-6eb4-5c5c-a4170d27a605/mzaf_14050415466863438352.plus.aac.p.m4a"
     },
     {
       "id": "we-built-this-city",
@@ -4760,7 +4760,7 @@
       "era": "80s",
       "difficulty": "easy",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/68/61/52686112-174d-f297-950f-2b28604ff749/mzaf_5707194825155857116.plus.aac.p.m4a"
     },
     {
       "id": "power-of-love-huey",
@@ -4845,7 +4845,7 @@
       "era": "80s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/a7/47/16a74768-fb69-222f-df93-71712a8a92bb/mzaf_16043816600232794671.plus.aac.p.m4a"
     },
     {
       "id": "heaven-place-on-earth",
@@ -4879,7 +4879,7 @@
       "era": "80s",
       "difficulty": "easy",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/68/bf/af68bfe9-c447-3d03-25dd-3edd5129c350/mzaf_3425295693121731744.plus.aac.p.m4a"
     },
     {
       "id": "free-fallin",
@@ -4913,7 +4913,7 @@
       "era": "80s",
       "difficulty": "easy",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/d5/ff/60d5ffad-4999-c9f0-bf25-e62fd1ebdcf7/mzaf_2851246103395113414.plus.aac.p.m4a"
     },
     {
       "id": "straight-up",
@@ -4947,7 +4947,7 @@
       "era": "80s",
       "difficulty": "easy",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/dc/a2/d8dca290-f445-0f78-f9d9-12104cf4ec3e/mzaf_6118928587616054721.plus.aac.p.m4a"
     },
     {
       "id": "you-spin-me-round",
@@ -4963,7 +4963,7 @@
       "year": 1985,
       "era": "80s",
       "difficulty": "easy",
-      "genre": "pop",
+      "genre": "dance",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/59/1c/da591cc1-afde-d1e4-8e7a-16d04c2432a9/mzaf_5298505038126192782.plus.aac.p.m4a"
     },
     {
@@ -5015,7 +5015,7 @@
       "era": "80s",
       "difficulty": "medium",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/d5/18/cdd5186e-991b-035a-b035-cc475f588cb3/mzaf_2733393664738686533.plus.aac.p.m4a"
     },
     {
       "id": "word-up-cameo",
@@ -5100,7 +5100,7 @@
       "era": "80s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/61/de/9661de0a-112b-13a4-3d35-ea1a8663f8b0/mzaf_8101090279871300529.plus.aac.p.m4a"
     },
     {
       "id": "blame-it-on-the-rain",
@@ -5219,7 +5219,7 @@
       "era": "90s",
       "difficulty": "easy",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/22/8d/98228d8c-b66b-ef27-c97f-f44c4abb632e/mzaf_1096879951067266311.plus.aac.p.m4a"
     },
     {
       "id": "buddy-holly-weezer",
@@ -5525,7 +5525,7 @@
       "era": "90s",
       "difficulty": "hard",
       "genre": "dance",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/f0/48/fef048ad-df35-bbce-dc88-05e424cadba7/mzaf_15874742277122495094.plus.aac.p.m4a"
     },
     {
       "id": "cream-wu-tang",
@@ -5542,7 +5542,7 @@
       "era": "90s",
       "difficulty": "hard",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/55/e4/ab55e45e-57e7-14a5-fc8a-328db6902615/mzaf_13093576392304646646.plus.aac.p.m4a"
     },
     {
       "id": "ms-jackson",
@@ -5695,7 +5695,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/7d/21/637d21cb-2e4b-a845-bd85-fb327e04464a/mzaf_14367811252980822947.plus.aac.p.m4a"
     },
     {
       "id": "this-love-maroon-5",
@@ -5780,7 +5780,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/a2/cf/1fa2cfca-5eb6-c361-02fd-665280d57212/mzaf_14355860194011638271.plus.aac.p.m4a"
     },
     {
       "id": "last-nite-strokes",
@@ -5916,7 +5916,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/fb/c9/09fbc90d-0900-3164-bd6b-dcb3aff01238/mzaf_1722221375269571338.plus.aac.p.m4a"
     },
     {
       "id": "follow-you-into-the-dark",
@@ -5984,7 +5984,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/55/b1/7955b10c-6cb6-462a-861c-8e5cbcacfb76/mzaf_3395570742482345989.plus.aac.p.m4a"
     },
     {
       "id": "radioactive",
@@ -6000,7 +6000,7 @@
       "year": 2012,
       "era": "10s",
       "difficulty": "easy",
-      "genre": "alt",
+      "genre": "rock",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/70/88/777088e9-60a1-c459-bfa5-6e66f2fd2695/mzaf_7685408661765681881.plus.aac.p.m4a"
     },
     {
@@ -6035,7 +6035,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "dance",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/da/85/32da8549-f8b9-b04e-a36c-8d8db24080ad/mzaf_15138147331863800823.plus.aac.p.m4a"
     },
     {
       "id": "what-makes-you-beautiful",
@@ -6052,7 +6052,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/b3/56/f1b356b5-8591-4dce-af6e-ee482d73f799/mzaf_12873669089313914993.plus.aac.p.m4a"
     },
     {
       "id": "roar-katy-perry",
@@ -6069,7 +6069,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/a8/76/21a87607-1fe3-2bd2-753c-0b4b73c22b90/mzaf_9666996724668759977.plus.aac.p.m4a"
     },
     {
       "id": "love-me-like-you-do",
@@ -6102,7 +6102,7 @@
       "year": 2014,
       "era": "10s",
       "difficulty": "easy",
-      "genre": "alt",
+      "genre": "rock",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/37/b0/fa37b02c-cccc-7ccb-3161-39a5f4c2d4e8/mzaf_1832266719592545746.plus.aac.p.m4a"
     },
     {
@@ -6120,7 +6120,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/c4/2f/18c42f87-27ee-b6ae-c7a8-f38843495329/mzaf_18090131545377638234.plus.aac.p.m4a"
     },
     {
       "id": "timber-pitbull",
@@ -6154,7 +6154,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/4a/be/c64abe74-adb4-cff5-005d-0fab3d72a806/mzaf_10276154697254415719.plus.aac.p.m4a"
     },
     {
       "id": "cheap-thrills",
@@ -6323,7 +6323,7 @@
       "year": 2018,
       "era": "10s",
       "difficulty": "medium",
-      "genre": "alt",
+      "genre": "rock",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/25/54/092554d1-58a6-13c4-55b5-304fff054ecb/mzaf_4446773544604155780.plus.aac.p.m4a"
     },
     {
@@ -6358,7 +6358,7 @@
       "era": "10s",
       "difficulty": "hard",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/be/8d/ffbe8d52-9942-858b-75e7-ef68b27da9c1/mzaf_16399358930097655830.plus.aac.p.m4a"
     },
     {
       "id": "we-dont-talk-about-bruno",
@@ -6476,7 +6476,7 @@
       "year": 2022,
       "era": "20s",
       "difficulty": "easy",
-      "genre": "alt",
+      "genre": "rock",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/8a/05/ec8a05a5-7fa2-5299-10dc-5b7396007a84/mzaf_9314254840119296778.plus.aac.p.m4a"
     },
     {
@@ -6545,7 +6545,7 @@
       "era": "20s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/57/a6/2657a620-c596-e0e4-efa2-e814f3572d1c/mzaf_5475540510703120797.plus.aac.p.m4a"
     },
     {
       "id": "lunch-billie",
@@ -6562,7 +6562,7 @@
       "era": "20s",
       "difficulty": "easy",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/3e/43/9d3e43aa-682a-7979-8547-d339956c409b/mzaf_710286407585135494.plus.aac.p.m4a"
     },
     {
       "id": "pink-pony-club",
@@ -6630,7 +6630,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "country",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/b3/f1/32b3f1e5-33f9-2783-7011-89faa0e4c707/mzaf_15798803351390194915.plus.aac.p.m4a"
     },
     {
       "id": "my-love-mine-all-mine",
@@ -6681,7 +6681,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/47/1f/eb471f8e-1cb7-7b2b-7933-778499bebbc9/mzaf_9607257104137505664.plus.aac.p.m4a"
     },
     {
       "id": "need-a-favor",
@@ -6766,7 +6766,7 @@
       "era": "20s",
       "difficulty": "hard",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/20/31/fb203190-148f-f2be-6ad6-47c5a165f7b9/mzaf_5391716550911069545.plus.aac.p.m4a"
     },
     {
       "id": "time-of-my-life",
@@ -6851,7 +6851,7 @@
       "era": "80s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/d3/c5/7ed3c54b-d23d-8701-3eb6-009fc2417b88/mzaf_10598855229868415348.plus.aac.p.m4a"
     },
     {
       "id": "bust-a-move-bass",
@@ -6868,7 +6868,7 @@
       "era": "80s",
       "difficulty": "hard",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/b2/2c/03b22c9e-4d6b-a63f-151b-1e2879588d69/mzaf_10692287922303504008.plus.aac.p.m4a"
     },
     {
       "id": "conga-estefan",
@@ -7242,7 +7242,7 @@
       "era": "90s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/63/7c/e9637c84-3cbe-ad95-a5be-b6962ed54e08/mzaf_11300153256112368673.plus.aac.p.m4a"
     },
     {
       "id": "truly-madly",
@@ -7293,7 +7293,7 @@
       "era": "90s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/c7/4f/45c74f71-2585-e28d-3e02-9791cacbcad6/mzaf_15430701100313895621.plus.aac.p.m4a"
     },
     {
       "id": "return-mack",
@@ -7310,7 +7310,7 @@
       "era": "90s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/6d/52/386d5254-6dd5-72bd-967b-92a81a1c7656/mzaf_12730891264385772646.plus.aac.p.m4a"
     },
     {
       "id": "mambo-no-5",
@@ -7344,7 +7344,7 @@
       "era": "90s",
       "difficulty": "easy",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/47/05/fa4705d6-c6cd-e8af-c2de-3658ebcfc93f/mzaf_11023782226348954802.plus.aac.p.m4a"
     },
     {
       "id": "linger-cranberries",
@@ -7412,7 +7412,7 @@
       "era": "90s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/67/0f/66670f24-bbd4-a7f9-5432-c512077277d7/mzaf_14719210284572702250.plus.aac.p.m4a"
     },
     {
       "id": "blue-da-ba-dee",
@@ -7429,7 +7429,7 @@
       "era": "90s",
       "difficulty": "easy",
       "genre": "dance",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/2a/4f/5c2a4f09-ac01-be90-d6b2-a0b94bd82b7e/mzaf_3916619128344794117.plus.aac.p.m4a"
     },
     {
       "id": "good-riddance",
@@ -7446,7 +7446,7 @@
       "era": "90s",
       "difficulty": "medium",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/d3/d7/e1d3d728-3008-8d7e-8ac7-441350afbca6/mzaf_8578504800147112239.plus.aac.p.m4a"
     },
     {
       "id": "real-slim-shady",
@@ -7548,7 +7548,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/2f/13/f92f132d-8336-b7af-cbd6-aa62a78d0fbc/mzaf_13014445371283907307.plus.aac.p.m4a"
     },
     {
       "id": "promiscuous",
@@ -7565,7 +7565,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/a9/0c/eca90caa-eafb-ecd2-e81f-474ef65b827b/mzaf_17866378336261677147.plus.aac.p.m4a"
     },
     {
       "id": "bleeding-love",
@@ -7582,7 +7582,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/5f/0b/ed5f0b87-a3d8-8e24-8019-f5c4cf3eafcb/mzaf_10706859781439569235.plus.aac.p.m4a"
     },
     {
       "id": "milkshake",
@@ -7616,7 +7616,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/37/33/513733ff-35ad-3c3b-ec9b-58bca043cdcf/mzaf_16105026195794716754.plus.aac.p.m4a"
     },
     {
       "id": "fix-you",
@@ -7633,7 +7633,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/42/e3/e542e340-a45c-695e-e0b8-6155e222ebc0/mzaf_14955746616030397665.plus.aac.p.m4a"
     },
     {
       "id": "last-resort",
@@ -7718,7 +7718,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/44/c6/1744c649-892a-ebd8-3f1e-a1c4df436438/mzaf_8860253790142310044.plus.aac.p.m4a"
     },
     {
       "id": "hanging-moment",
@@ -7735,7 +7735,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/77/26/717726bb-83d9-7bcf-225f-e90eff938512/mzaf_16194409436323072836.plus.aac.p.m4a"
     },
     {
       "id": "valerie-ronson",
@@ -7769,7 +7769,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/d9/a0/82d9a028-82ab-0381-a458-00892b19745b/mzaf_16253303216124788608.plus.aac.p.m4a"
     },
     {
       "id": "chasing-pavements",
@@ -7820,7 +7820,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/ba/bc/c7babc66-f598-aaa6-bcf6-307281795817/mzaf_16337361235117168274.plus.aac.p.m4a"
     },
     {
       "id": "believer",
@@ -7836,7 +7836,7 @@
       "year": 2017,
       "era": "10s",
       "difficulty": "easy",
-      "genre": "alt",
+      "genre": "rock",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/3f/36/c03f367a-b66b-fd0a-a54c-30f8250c4410/mzaf_12768434238801682952.plus.aac.p.m4a"
     },
     {
@@ -7854,7 +7854,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "dance",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/eb/d2/7eebd2ee-b257-5e6f-5ae2-3620cdb0eb3b/mzaf_902200490624464022.plus.aac.p.m4a"
     },
     {
       "id": "dance-monkey",
@@ -7905,7 +7905,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/96/16/8996169e-2309-a298-f6f0-e7c52fe8e176/mzaf_590631660224715451.plus.aac.p.m4a"
     },
     {
       "id": "one-dance",
@@ -7939,7 +7939,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/c4/cb/45c4cb28-670f-f1fe-9678-7fa1601bbb5a/mzaf_2006385778979520718.plus.aac.p.m4a"
     },
     {
       "id": "mirrors-jt",
@@ -7956,7 +7956,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/47/cc/0747ccec-20fe-0617-3639-4381c4910e44/mzaf_16058569210401542525.plus.aac.p.m4a"
     },
     {
       "id": "thousand-years",
@@ -8007,7 +8007,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/4e/be/6c4ebef9-901d-e32f-c770-cf26ee589179/mzaf_7585957285423980495.plus.aac.p.m4a"
     },
     {
       "id": "rude-magic",
@@ -8041,7 +8041,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "dance",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/7f/96/647f9601-aa94-3599-6c73-0143510b8b92/mzaf_13538528720942742126.plus.aac.p.m4a"
     },
     {
       "id": "formation",
@@ -8058,7 +8058,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/d8/d9/f1d8d9e5-b871-d74f-6af9-3f5cfdfd75d6/mzaf_7218972734053968226.plus.aac.p.m4a"
     },
     {
       "id": "levels-avicii",
@@ -8075,7 +8075,7 @@
       "era": "10s",
       "difficulty": "hard",
       "genre": "dance",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/dc/bd/66dcbd68-b557-bdfd-f2c2-a05491758783/mzaf_13654489760720011690.plus.aac.p.m4a"
     },
     {
       "id": "mask-off",
@@ -8109,7 +8109,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/26/bb/6026bb91-53d6-1202-406a-ad8cfe0ba3fb/mzaf_14191671865341172943.plus.aac.p.m4a"
     },
     {
       "id": "congratulations",
@@ -8211,7 +8211,7 @@
       "era": "20s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/9f/56/9d9f566f-abf6-5f10-bcdb-09e14dcace42/mzaf_10277018989080903908.plus.aac.p.m4a"
     },
     {
       "id": "bad-habits",
@@ -8279,7 +8279,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/bd/6f/8fbd6fd2-627d-eef7-0068-ab13f6aca958/mzaf_7711872023329437557.plus.aac.p.m4a"
     },
     {
       "id": "houdini-dua",
@@ -8313,7 +8313,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/6e/5a/f46e5aab-e970-1b1d-c0a3-473808a0e265/mzaf_9582060488473069126.plus.aac.p.m4a"
     },
     {
       "id": "stargazing-myles",
@@ -8347,7 +8347,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/fe/18/6dfe184e-7612-f171-0356-0b7a84112e9a/mzaf_9760607751711758843.plus.aac.p.m4a"
     },
     {
       "id": "feather-sabrina",
@@ -8381,7 +8381,7 @@
       "era": "20s",
       "difficulty": "hard",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/2c/00/342c00ee-def4-4272-1f03-70646072e94d/mzaf_2642631825892371353.plus.aac.p.m4a"
     },
     {
       "id": "karol-g",
@@ -8415,7 +8415,7 @@
       "era": "20s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/03/85/350385d9-e71f-4e23-49eb-9bbf812c6ffc/mzaf_18141129225761277085.plus.aac.p.m4a"
     },
     {
       "id": "cold-heart",
@@ -8517,7 +8517,7 @@
       "era": "80s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/af/a9/feafa950-3d4d-6eb4-5c5c-a4170d27a605/mzaf_14050415466863438352.plus.aac.p.m4a"
     },
     {
       "id": "ly-man-in-mirror",
@@ -8534,7 +8534,7 @@
       "era": "80s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/a7/47/16a74768-fb69-222f-df93-71712a8a92bb/mzaf_16043816600232794671.plus.aac.p.m4a"
     },
     {
       "id": "ly-addicted-love",
@@ -8755,7 +8755,7 @@
       "era": "80s",
       "difficulty": "medium",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/d5/ff/60d5ffad-4999-c9f0-bf25-e62fd1ebdcf7/mzaf_2851246103395113414.plus.aac.p.m4a"
     },
     {
       "id": "ly-final-countdown",
@@ -8789,7 +8789,7 @@
       "era": "80s",
       "difficulty": "easy",
       "genre": "rock",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/68/61/52686112-174d-f297-950f-2b28604ff749/mzaf_5707194825155857116.plus.aac.p.m4a"
     },
     {
       "id": "ly-true-colours",
@@ -9111,7 +9111,7 @@
       "year": 1998,
       "era": "90s",
       "difficulty": "easy",
-      "genre": "pop",
+      "genre": "dance",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/52/d8/9c52d83d-242e-abc4-68fc-273eeb8f0358/mzaf_10714034642820090237.plus.aac.p.m4a"
     },
     {
@@ -9197,7 +9197,7 @@
       "era": "90s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/55/e4/ab55e45e-57e7-14a5-fc8a-328db6902615/mzaf_13093576392304646646.plus.aac.p.m4a"
     },
     {
       "id": "ly-wash-away-rain",
@@ -9282,7 +9282,7 @@
       "era": "90s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/ef/e5/2aefe5c7-e83b-07b1-227e-117347aa3006/mzaf_11333878250757508664.plus.aac.p.m4a"
     },
     {
       "id": "ly-polaroid-shake",
@@ -9316,7 +9316,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/5a/61/135a6154-8ca2-0523-1fa2-f4ac0ea9e1e7/mzaf_13242749689945681184.plus.aac.p.m4a"
     },
     {
       "id": "ly-go-shorty",
@@ -9333,7 +9333,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/6a/04/6e6a0436-3bd4-1f71-02df-6bcffe76e636/mzaf_3291234595362168142.plus.aac.p.m4a"
     },
     {
       "id": "ly-hot-in-herre",
@@ -9401,7 +9401,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/30/8e/a3308eed-d8b7-e0b3-f09d-5e1b0f4d660a/mzaf_8517946447501075134.plus.aac.p.m4a"
     },
     {
       "id": "ly-doesnt-even-matter",
@@ -9520,7 +9520,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/c7/61/acc7619f-c1e3-e0a5-df9b-0329a35af062/mzaf_13106936727189536738.plus.aac.p.m4a"
     },
     {
       "id": "ly-a-town-down",
@@ -9537,7 +9537,7 @@
       "era": "00s",
       "difficulty": "medium",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/52/3c/94523c88-f5f9-16f4-dbd7-f284ca168048/mzaf_7184891920196479048.plus.aac.p.m4a"
     },
     {
       "id": "ly-rehab-no",
@@ -9554,7 +9554,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/7f/37/c07f37f1-a8e1-b093-f643-9e3bae02589b/mzaf_10374144630525520706.plus.aac.p.m4a"
     },
     {
       "id": "ly-seven-nation",
@@ -9639,7 +9639,7 @@
       "era": "00s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/2a/f0/a52af053-e779-2841-6ff7-7ae654c7c4c8/mzaf_1807210043799112463.plus.aac.p.m4a"
     },
     {
       "id": "ly-see-me-rollin",
@@ -9809,7 +9809,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/d5/6d/11d56d4a-ce23-e793-8681-70dc4d35d931/mzaf_5886436202259848624.plus.aac.p.m4a"
     },
     {
       "id": "ly-long-list",
@@ -9826,7 +9826,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/55/b1/7955b10c-6cb6-462a-861c-8e5cbcacfb76/mzaf_3395570742482345989.plus.aac.p.m4a"
     },
     {
       "id": "ly-never-be-royals",
@@ -9843,7 +9843,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/50/2e/4c502ee4-d63e-3f7c-11cc-61b2e0c92656/mzaf_4849324024240261165.plus.aac.p.m4a"
     },
     {
       "id": "ly-came-in-like",
@@ -9876,7 +9876,7 @@
       "year": 2014,
       "era": "10s",
       "difficulty": "medium",
-      "genre": "alt",
+      "genre": "rock",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/37/b0/fa37b02c-cccc-7ccb-3161-39a5f4c2d4e8/mzaf_1832266719592545746.plus.aac.p.m4a"
     },
     {
@@ -9893,7 +9893,7 @@
       "year": 2012,
       "era": "10s",
       "difficulty": "medium",
-      "genre": "alt",
+      "genre": "rock",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/70/88/777088e9-60a1-c459-bfa5-6e66f2fd2695/mzaf_7685408661765681881.plus.aac.p.m4a"
     },
     {
@@ -9911,7 +9911,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/a9/ed/63a9ede2-1823-d75f-7ae3-061b91790395/mzaf_17932545875589323048.plus.aac.p.m4a"
     },
     {
       "id": "ly-twenty-dollars",
@@ -9979,7 +9979,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/4a/30/b04a30d4-edb9-a31c-2a0d-255c9c0a1b23/mzaf_6763945702626450264.plus.aac.p.m4a"
     },
     {
       "id": "ly-everyday-shufflin",
@@ -9996,7 +9996,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "dance",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/da/85/32da8549-f8b9-b04e-a36c-8d8db24080ad/mzaf_15138147331863800823.plus.aac.p.m4a"
     },
     {
       "id": "ly-catch-grenade",
@@ -10030,7 +10030,7 @@
       "era": "10s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/74/e8/a974e8f2-0693-9371-bb6c-87047a486254/mzaf_1898989387861959316.plus.aac.p.m4a"
     },
     {
       "id": "ly-bad-guy-duh",
@@ -10064,7 +10064,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/9c/42/329c4214-8cce-5382-aa92-fe87e013f3d5/mzaf_14962210134357559640.plus.aac.p.m4a"
     },
     {
       "id": "ly-let-her-go",
@@ -10098,7 +10098,7 @@
       "era": "10s",
       "difficulty": "easy",
       "genre": "dance",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/1e/60/681e601f-e1f2-4ebb-37de-adf00bdf57b6/mzaf_8266263075137964740.plus.aac.p.m4a"
     },
     {
       "id": "ly-crowded-room",
@@ -10166,7 +10166,7 @@
       "era": "20s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/62/61/366261be-0996-d73d-de6f-03417867c800/mzaf_8201528327761821135.plus.aac.p.m4a"
     },
     {
       "id": "ly-middle-of-june",
@@ -10217,7 +10217,7 @@
       "era": "20s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/9e/f7/689ef7fe-14fe-a846-c87f-7d3b2d6344b1/mzaf_4167137058064023087.plus.aac.p.m4a"
     },
     {
       "id": "ly-im-the-problem",
@@ -10353,7 +10353,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/41/42/70414259-14f5-245e-bd79-93c80401d556/mzaf_8687698460653166345.plus.aac.p.m4a"
     },
     {
       "id": "ly-need-you-to-stay",
@@ -10370,7 +10370,7 @@
       "era": "20s",
       "difficulty": "easy",
       "genre": "pop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/4a/84/d74a84d5-9afa-761e-b632-baab55c2a23b/mzaf_11865500880477235553.plus.aac.p.m4a"
     },
     {
       "id": "ly-love-vermont",
@@ -10387,7 +10387,7 @@
       "era": "20s",
       "difficulty": "medium",
       "genre": "alt",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/ed/8d/a0ed8d32-ed28-75b7-8de7-6555e84f5617/mzaf_8530395673130453138.plus.aac.p.m4a"
     },
     {
       "id": "ly-bed-at-three",
@@ -10438,7 +10438,7 @@
       "era": "20s",
       "difficulty": "easy",
       "genre": "hiphop",
-      "preview": null
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/e0/e8/2de0e874-cd0b-e9a9-e876-76be13a86662/mzaf_12385336780649591409.plus.aac.p.m4a"
     },
     {
       "id": "ly-paint-town-red",
@@ -10507,6 +10507,1587 @@
       "difficulty": "medium",
       "genre": "country",
       "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/70/04/1f7004b7-414e-a89c-0148-abdd38981be8/mzaf_10246855408392712577.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-forever-amen",
+      "prompt": "Randy Travis promises to love her forever, and then adds which two words?",
+      "answer": "And ever, amen",
+      "wrong": [
+        "Till the end",
+        "Cross my heart",
+        "So help me"
+      ],
+      "song": "Forever and Ever, Amen",
+      "artist": "Randy Travis",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/13/c0/9313c0f7-7afe-8d0f-cbac-0b59686e9e2e/mzaf_7925152810007644231.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-exes-texas",
+      "prompt": "George Strait says all his ex-wives live in which state, which is why he hangs his hat in Tennessee?",
+      "answer": "Texas",
+      "wrong": [
+        "Oklahoma",
+        "Alabama",
+        "Louisiana"
+      ],
+      "song": "All My Ex's Live in Texas",
+      "artist": "George Strait",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/8f/a1/978fa101-275f-d329-cd54-5f323fff7845/mzaf_13167811715933313576.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-fishin-dark",
+      "prompt": "The Nitty Gritty Dirt Band spend a 1987 hit doing what under the moonlight?",
+      "answer": "Fishin' in the dark",
+      "wrong": [
+        "Dancin' in the road",
+        "Drivin' to Memphis",
+        "Singin' on the porch"
+      ],
+      "song": "Fishin' in the Dark",
+      "artist": "Nitty Gritty Dirt Band",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/39/72/45397267-1eab-20fe-9e73-45bca2e76e2d/mzaf_3211636658606298065.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-grandpa",
+      "prompt": "The Judds ask Grandpa to tell them about what?",
+      "answer": "The good old days",
+      "wrong": [
+        "The war years",
+        "His first love",
+        "The long way home"
+      ],
+      "song": "Grandpa (Tell Me 'Bout the Good Old Days)",
+      "artist": "The Judds",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/83/ac/2083ac74-7b24-0b12-8a4a-9eb1644687e0/mzaf_7000244693026100143.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-honky-tonk-man",
+      "prompt": "Dwight Yoakam revived a Johnny Horton song in 1986 about what kind of man?",
+      "answer": "A honky tonk man",
+      "wrong": [
+        "A travelin' man",
+        "A railroad man",
+        "A workin' man"
+      ],
+      "song": "Honky Tonk Man",
+      "artist": "Dwight Yoakam",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "hard",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/89/3b/54893b0c-b528-111e-2ffb-8313177b6447/mzaf_18054016512286756477.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-much-too-young",
+      "prompt": "Garth Brooks's first hit complains he is much too young to feel what?",
+      "answer": "This damn old",
+      "wrong": [
+        "This alone",
+        "So tired",
+        "So far gone"
+      ],
+      "song": "Much Too Young (To Feel This Damn Old)",
+      "artist": "Garth Brooks",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/0f/63/300f6381-8c9d-2dc5-7c86-77e4d1f732ad/mzaf_6946098939004767767.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-diggin-bones",
+      "prompt": "Randy Travis describes resurrecting memories of a dead romance as digging up what?",
+      "answer": "Bones",
+      "wrong": [
+        "Roots",
+        "Ashes",
+        "Stones"
+      ],
+      "song": "Diggin' Up Bones",
+      "artist": "Randy Travis",
+      "year": 1986,
+      "era": "80s",
+      "difficulty": "hard",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/e5/4e/97e54e7d-f78f-cdfe-c7a7-a2354a9c81fe/mzaf_988576795444082278.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-eighteen-wheels",
+      "prompt": "Kathy Mattea's 1988 hit pairs eighteen wheels with how many roses?",
+      "answer": "A dozen",
+      "wrong": [
+        "Two dozen",
+        "A hundred",
+        "Half a dozen"
+      ],
+      "song": "Eighteen Wheels and a Dozen Roses",
+      "artist": "Kathy Mattea",
+      "year": 1988,
+      "era": "80s",
+      "difficulty": "hard",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/2b/63/9d2b638b-f9fa-c8dd-477b-8ac61c638082/mzaf_5223176515035102253.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-friends-low",
+      "prompt": "Garth Brooks crashes his ex's black-tie affair and announces he has friends where?",
+      "answer": "In low places",
+      "wrong": [
+        "Back in Texas",
+        "Out on the road",
+        "In high places"
+      ],
+      "song": "Friends in Low Places",
+      "artist": "Garth Brooks",
+      "year": 1990,
+      "era": "90s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/71/b4/4571b4f0-8d22-584b-b24d-ebb05ecb1d49/mzaf_4785879350369271784.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-the-dance",
+      "prompt": "Garth Brooks says he could have missed the pain, but then he would have had to miss what?",
+      "answer": "The dance",
+      "wrong": [
+        "The song",
+        "The years",
+        "Her smile"
+      ],
+      "song": "The Dance",
+      "artist": "Garth Brooks",
+      "year": 1990,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/02/0f/5c020ffc-de7b-205e-d2c9-325b3fed282b/mzaf_15778307120850842680.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-achy-breaky",
+      "prompt": "Billy Ray Cyrus warns you not to tell which part of him?",
+      "answer": "His achy breaky heart",
+      "wrong": [
+        "His stubborn head",
+        "His worried mind",
+        "His lonesome soul"
+      ],
+      "song": "Achy Breaky Heart",
+      "artist": "Billy Ray Cyrus",
+      "year": 1992,
+      "era": "90s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/d5/c7/f1d5c781-e690-8c35-6fdb-872280ee3f0c/mzaf_16528753076406968531.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-chattahoochee",
+      "prompt": "Alan Jackson gets muddy and learns a lot about livin' on the banks of which river?",
+      "answer": "The Chattahoochee",
+      "wrong": [
+        "The Mississippi",
+        "The Shenandoah",
+        "The Rio Grande"
+      ],
+      "song": "Chattahoochee",
+      "artist": "Alan Jackson",
+      "year": 1993,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/56/e2/aa56e271-728c-5419-b007-372a79129972/mzaf_7188337628301926495.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-boot-scootin",
+      "prompt": "Brooks & Dunn named the line dance that swept the nineties after which pair of words?",
+      "answer": "Boot scootin'",
+      "wrong": [
+        "Two steppin'",
+        "Heel kickin'",
+        "Dust raisin'"
+      ],
+      "song": "Boot Scootin' Boogie",
+      "artist": "Brooks & Dunn",
+      "year": 1992,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/3c/ca/cd3cca34-ec7b-5621-990a-01a44796e77b/mzaf_6772277813911372274.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-feel-like-woman",
+      "prompt": "Shania Twain declares the best thing about being a woman is the prerogative to do what?",
+      "answer": "Have a little fun",
+      "wrong": [
+        "Change her mind",
+        "Break a heart",
+        "Leave first"
+      ],
+      "song": "Man! I Feel Like a Woman!",
+      "artist": "Shania Twain",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/5a/c9/995ac911-a854-5116-97c4-c497380c0de3/mzaf_17795781825956372203.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-any-man-of-mine",
+      "prompt": "Shania Twain insists any man of hers had better say her hair looks how, even when it does not?",
+      "answer": "Right",
+      "wrong": [
+        "Perfect",
+        "Pretty",
+        "Fine"
+      ],
+      "song": "Any Man of Mine",
+      "artist": "Shania Twain",
+      "year": 1995,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/6b/a4/aa6ba496-0c30-4d44-6945-f6cfe9304101/mzaf_865892326645598619.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-wide-open",
+      "prompt": "The Dixie Chicks send a young woman out looking for room to make what?",
+      "answer": "A big mistake",
+      "wrong": [
+        "A better life",
+        "A new start",
+        "A little noise"
+      ],
+      "song": "Wide Open Spaces",
+      "artist": "Dixie Chicks",
+      "year": 1998,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": null
+    },
+    {
+      "id": "cd-c-strawberry-wine",
+      "prompt": "Deana Carter remembers a first love tasting like what?",
+      "answer": "Strawberry wine",
+      "wrong": [
+        "Summer rain",
+        "Peach moonshine",
+        "Cherry soda"
+      ],
+      "song": "Strawberry Wine",
+      "artist": "Deana Carter",
+      "year": 1996,
+      "era": "90s",
+      "difficulty": "hard",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/52/11/265211cb-c3ac-cb16-28f8-7f4ac4913373/mzaf_3514195559230684709.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-independence-day",
+      "prompt": "Martina McBride set a song about a woman escaping an abusive marriage on which holiday?",
+      "answer": "Independence Day",
+      "wrong": [
+        "Thanksgiving",
+        "Christmas Eve",
+        "New Year's Day"
+      ],
+      "song": "Independence Day",
+      "artist": "Martina McBride",
+      "year": 1994,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/84/b7/5984b779-7754-f738-a917-887928f869b5/mzaf_7429541530702280988.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-dont-take-girl",
+      "prompt": "In Tim McGraw's 1994 story song, what does the boy keep begging to happen instead?",
+      "answer": "Take me instead",
+      "wrong": [
+        "Give me a year",
+        "Wait till morning",
+        "Ask me again"
+      ],
+      "song": "Don't Take the Girl",
+      "artist": "Tim McGraw",
+      "year": 1994,
+      "era": "90s",
+      "difficulty": "hard",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/1b/49/571b496a-8fdb-0ba8-7314-b92dcffd0ae4/mzaf_17576382581555798810.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-before-he-cheats",
+      "prompt": "Carrie Underwood takes a Louisville Slugger to which part of a cheating man's life?",
+      "answer": "Both headlights",
+      "wrong": [
+        "His front door",
+        "His guitar",
+        "His phone"
+      ],
+      "song": "Before He Cheats",
+      "artist": "Carrie Underwood",
+      "year": 2006,
+      "era": "00s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/f9/89/0df98967-9b3b-0c52-66ba-d4934e546868/mzaf_1648549687321884445.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-jesus-wheel",
+      "prompt": "Carrie Underwood's 2005 hit has her let go of the steering wheel and hand it to whom?",
+      "answer": "Jesus",
+      "wrong": [
+        "Her mother",
+        "An angel",
+        "Her father"
+      ],
+      "song": "Jesus, Take the Wheel",
+      "artist": "Carrie Underwood",
+      "year": 2005,
+      "era": "00s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/d4/31/98d431fd-d911-9815-0858-46ea344dfa4d/mzaf_22416998168130494.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-live-like-dying",
+      "prompt": "Tim McGraw's narrator goes skydiving and rides a bull after receiving what news?",
+      "answer": "He is dying",
+      "wrong": [
+        "He has been left",
+        "He has lost his job",
+        "He is to be a father"
+      ],
+      "song": "Live Like You Were Dying",
+      "artist": "Tim McGraw",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/7a/7c/3b7a7c91-8434-5947-73da-6994568405a5/mzaf_11917475819748655360.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-chicken-fried",
+      "prompt": "Zac Brown Band lists a cold beer on a Friday night and a pair of jeans that fit just right, alongside which food?",
+      "answer": "Chicken fried",
+      "wrong": [
+        "Barbecue ribs",
+        "Apple pie",
+        "Biscuits and gravy"
+      ],
+      "song": "Chicken Fried",
+      "artist": "Zac Brown Band",
+      "year": 2008,
+      "era": "00s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/63/ed/7e63ed23-fb18-323c-2234-561a8f6077b7/mzaf_9919085947004125822.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-our-song",
+      "prompt": "Taylor Swift's first country hit says their song is the slamming screen door and what on the phone?",
+      "answer": "Sneakin' out late",
+      "wrong": [
+        "Singin' off key",
+        "Talkin' too long",
+        "Laughin' too loud"
+      ],
+      "song": "Our Song",
+      "artist": "Taylor Swift",
+      "year": 2007,
+      "era": "00s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/22/e5/4922e538-7172-1f13-7b98-673915553bdd/mzaf_16010520491370125418.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-redneck-woman",
+      "prompt": "Gretchen Wilson's 2004 anthem announces she is which kind of woman?",
+      "answer": "A redneck woman",
+      "wrong": [
+        "A working woman",
+        "A country woman",
+        "A Southern woman"
+      ],
+      "song": "Redneck Woman",
+      "artist": "Gretchen Wilson",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ae/94/f8/ae94f8ed-07a5-538f-d575-073b76a86f73/mzaf_15989007193866009987.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-save-a-horse",
+      "prompt": "Big & Rich suggest saving a horse by doing what instead?",
+      "answer": "Ride a cowboy",
+      "wrong": [
+        "Take the truck",
+        "Walk to town",
+        "Buy a saddle"
+      ],
+      "song": "Save a Horse (Ride a Cowboy)",
+      "artist": "Big & Rich",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/23/fa/f123fac5-159e-7385-cc83-a290f03712db/mzaf_8460533909115410803.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-five-oclock",
+      "prompt": "Alan Jackson and Jimmy Buffett excuse an early drink because it is five o'clock where?",
+      "answer": "Somewhere",
+      "wrong": [
+        "In Key West",
+        "Back home",
+        "On the coast"
+      ],
+      "song": "It's Five O'Clock Somewhere",
+      "artist": "Alan Jackson and Jimmy Buffett",
+      "year": 2003,
+      "era": "00s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/84/d2/8384d281-230a-afbe-a276-4a4c83c332a3/mzaf_94146661062666533.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-whiskey-lullaby",
+      "prompt": "Brad Paisley and Alison Krauss sing of a man who put a bottle to his head and did what?",
+      "answer": "Pulled the trigger",
+      "wrong": [
+        "Drank it dry",
+        "Walked away",
+        "Called her name"
+      ],
+      "song": "Whiskey Lullaby",
+      "artist": "Brad Paisley and Alison Krauss",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "hard",
+      "genre": "country",
+      "preview": null
+    },
+    {
+      "id": "cd-c-need-you-now",
+      "prompt": "Lady Antebellum confess to picking up the phone at which hour?",
+      "answer": "A quarter after one",
+      "wrong": [
+        "Half past two",
+        "Nearly midnight",
+        "Just before dawn"
+      ],
+      "song": "Need You Now",
+      "artist": "Lady Antebellum",
+      "year": 2010,
+      "era": "10s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/bf/e6/5ebfe6d2-5cce-c801-11cf-5e885a6a2adf/mzaf_7332504426986884692.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-cruise",
+      "prompt": "Florida Georgia Line's 2012 breakout, credited with launching bro-country, is called what?",
+      "answer": "Cruise",
+      "wrong": [
+        "Roll",
+        "Ride",
+        "Drive"
+      ],
+      "song": "Cruise",
+      "artist": "Florida Georgia Line",
+      "year": 2012,
+      "era": "10s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/83/7e/66837e74-2823-8c1f-58f0-7aefea7839dd/mzaf_11564261909669543435.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-tennessee-whiskey",
+      "prompt": "Chris Stapleton compares her love to Tennessee whiskey and to which sweet drink?",
+      "answer": "Strawberry wine",
+      "wrong": [
+        "Peach brandy",
+        "Honey mead",
+        "Blackberry rum"
+      ],
+      "song": "Tennessee Whiskey",
+      "artist": "Chris Stapleton",
+      "year": 2015,
+      "era": "10s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/b3/e0/76b3e0d2-54e7-cf85-5acd-7e80842965b8/mzaf_15197962862081974235.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-die-happy-man",
+      "prompt": "Thomas Rhett says if he never gets to do anything else, he could still die how?",
+      "answer": "A happy man",
+      "wrong": [
+        "A rich man",
+        "An old man",
+        "A free man"
+      ],
+      "song": "Die a Happy Man",
+      "artist": "Thomas Rhett",
+      "year": 2015,
+      "era": "10s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/80/ba/6f80ba33-2371-b138-f8be-947dcd81c3fc/mzaf_11382613734685635407.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-body-back-road",
+      "prompt": "Sam Hunt compares her figure to which kind of road?",
+      "answer": "A back road",
+      "wrong": [
+        "A long highway",
+        "A dirt track",
+        "A country lane"
+      ],
+      "song": "Body Like a Back Road",
+      "artist": "Sam Hunt",
+      "year": 2017,
+      "era": "10s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/1a/bf/f91abf27-bc0e-5d69-4c7d-a51e8113a367/mzaf_16756355287065047222.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-blown-away",
+      "prompt": "In Carrie Underwood's 2012 story song, what carries the house and the father away?",
+      "answer": "A tornado",
+      "wrong": [
+        "A flood",
+        "A fire",
+        "A hurricane"
+      ],
+      "song": "Blown Away",
+      "artist": "Carrie Underwood",
+      "year": 2012,
+      "era": "10s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6c/dc/b46cdc90-6734-7bce-ab41-708936723360/mzaf_12833758517700096445.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-girl-crush",
+      "prompt": "Little Big Town caused a stir in 2014 with a song whose narrator envies, rather than desires, whom?",
+      "answer": "The other woman",
+      "wrong": [
+        "Her own sister",
+        "An old flame",
+        "A film star"
+      ],
+      "song": "Girl Crush",
+      "artist": "Little Big Town",
+      "year": 2014,
+      "era": "10s",
+      "difficulty": "hard",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/73/90/a573904a-f6c9-620c-9b54-133f29dbf755/mzaf_12651884132135982845.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-humble-kind",
+      "prompt": "Tim McGraw's 2016 advice song asks you to always stay which two things?",
+      "answer": "Humble and kind",
+      "wrong": [
+        "Strong and true",
+        "Young and brave",
+        "Proud and free"
+      ],
+      "song": "Humble and Kind",
+      "artist": "Tim McGraw",
+      "year": 2016,
+      "era": "10s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/5b/e6/9e5be672-b561-c70d-4e4b-10565d16d75f/mzaf_3860458567688574386.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-springsteen",
+      "prompt": "Eric Church ties a teenage summer romance to the songs of which New Jersey rocker?",
+      "answer": "Bruce Springsteen",
+      "wrong": [
+        "Jon Bon Jovi",
+        "Tom Petty",
+        "Bob Seger"
+      ],
+      "song": "Springsteen",
+      "artist": "Eric Church",
+      "year": 2012,
+      "era": "10s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/8f/27/608f2726-6ff7-672b-520b-46e089153381/mzaf_4724250643593689447.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-meant-to-be",
+      "prompt": "Bebe Rexha and Florida Georgia Line shrug that if it is meant to be, then it will be what?",
+      "answer": "It'll be",
+      "wrong": [
+        "It'll last",
+        "It'll come",
+        "It'll show"
+      ],
+      "song": "Meant to Be",
+      "artist": "Bebe Rexha and Florida Georgia Line",
+      "year": 2017,
+      "era": "10s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/7f/d8/677fd81d-a404-edbf-489a-e8fe9b3eaa39/mzaf_7323709526197790496.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-texas-hold-em",
+      "prompt": "Beyoncé went to number one on the country chart in 2024 with a song named after which card game?",
+      "answer": "Texas Hold 'Em",
+      "wrong": [
+        "Five Card Draw",
+        "Blackjack",
+        "Seven Card Stud"
+      ],
+      "song": "Texas Hold 'Em",
+      "artist": "Beyoncé",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "easy",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/fe/81/e7fe812a-e95d-8971-9885-0c317671ce63/mzaf_13578365911245876234.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-you-proof",
+      "prompt": "Morgan Wallen wants everything in his house to be proof against what?",
+      "answer": "Her",
+      "wrong": [
+        "Whiskey",
+        "Winter",
+        "Regret"
+      ],
+      "song": "You Proof",
+      "artist": "Morgan Wallen",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/7d/32/fb7d325a-d807-54fd-2722-f9f689ff01f2/mzaf_16988886038036192673.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-c-heart-like-truck",
+      "prompt": "Lainey Wilson compares her heart to which vehicle?",
+      "answer": "A truck",
+      "wrong": [
+        "A train",
+        "A Cadillac",
+        "A tractor"
+      ],
+      "song": "Heart Like a Truck",
+      "artist": "Lainey Wilson",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "medium",
+      "genre": "country",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/ba/d9/b7bad9f5-426b-c235-eaad-a8bb660ff710/mzaf_17332654521567687547.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-spin-me-round",
+      "prompt": "Dead or Alive compare being spun around to which object?",
+      "answer": "A record",
+      "wrong": [
+        "A carousel",
+        "A wheel",
+        "A coin"
+      ],
+      "song": "You Spin Me Round (Like a Record)",
+      "artist": "Dead or Alive",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/59/1c/da591cc1-afde-d1e4-8e7a-16d04c2432a9/mzaf_5298505038126192782.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-into-the-groove",
+      "prompt": "Madonna invites you to get into what?",
+      "answer": "The groove",
+      "wrong": [
+        "The night",
+        "The rhythm",
+        "The music"
+      ],
+      "song": "Into the Groove",
+      "artist": "Madonna",
+      "year": 1985,
+      "era": "80s",
+      "difficulty": "easy",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/1c/87/711c87f9-742d-bddd-21e4-3d13bf09b70a/mzaf_6876279182784839185.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-pump-up-volume",
+      "prompt": "M|A|R|R|S had a 1987 sampling landmark that told you to pump up what?",
+      "answer": "The volume",
+      "wrong": [
+        "The bass",
+        "The beat",
+        "The speakers"
+      ],
+      "song": "Pump Up the Volume",
+      "artist": "M|A|R|R|S",
+      "year": 1987,
+      "era": "80s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/d1/5b/ead15b6f-c3f4-53c4-df48-517acafc4f80/mzaf_17236926673309298468.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-only-way-up",
+      "prompt": "Yazz had a 1988 number one promising that, having been down and broke, there is now just one direction left to go. Which?",
+      "answer": "Up",
+      "wrong": [
+        "Out",
+        "Home",
+        "Forward"
+      ],
+      "song": "The Only Way Is Up",
+      "artist": "Yazz and the Plastic Population",
+      "year": 1988,
+      "era": "80s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": null
+    },
+    {
+      "id": "cd-d-good-life",
+      "prompt": "Inner City's 1988 Detroit house classic says you deserve which kind of life?",
+      "answer": "The good life",
+      "wrong": [
+        "A better life",
+        "The high life",
+        "A free life"
+      ],
+      "song": "Good Life",
+      "artist": "Inner City",
+      "year": 1988,
+      "era": "80s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/33/9d/5c339d69-3b16-d9c5-6fde-4b044bee24af/mzaf_17356095143924191333.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-ride-on-time",
+      "prompt": "Black Box topped the UK chart in 1989 with a house record whose title says she rides on what?",
+      "answer": "Time",
+      "wrong": [
+        "Air",
+        "Fire",
+        "Sound"
+      ],
+      "song": "Ride on Time",
+      "artist": "Black Box",
+      "year": 1989,
+      "era": "80s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/84/c8/1a84c897-536d-f41c-304a-1f9cc361a457/mzaf_5904390044340400846.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-theme-sexpress",
+      "prompt": "Which act had a 1988 hit assembled almost entirely from samples and named the track after itself?",
+      "answer": "S'Express",
+      "wrong": [
+        "Soul Train",
+        "Studio 54",
+        "The Hacienda"
+      ],
+      "song": "Theme from S'Express",
+      "artist": "S'Express",
+      "year": 1988,
+      "era": "80s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e0/b6/a0/e0b6a034-304d-86b5-2e32-a3828c2db606/mzaf_9441953083179752055.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-big-fun",
+      "prompt": "Inner City followed their Detroit breakthrough with a 1988 track promising which kind of fun?",
+      "answer": "Big fun",
+      "wrong": [
+        "Real fun",
+        "Pure fun",
+        "All night fun"
+      ],
+      "song": "Big Fun",
+      "artist": "Inner City",
+      "year": 1988,
+      "era": "80s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/42/cf/a842cf99-1cda-37c4-9e88-af44345f424b/mzaf_4940792745567137103.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-rhythm-dancer",
+      "prompt": "Snap! declare that rhythm is which kind of person?",
+      "answer": "A dancer",
+      "wrong": [
+        "A healer",
+        "A fighter",
+        "A stranger"
+      ],
+      "song": "Rhythm Is a Dancer",
+      "artist": "Snap!",
+      "year": 1992,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/e2/71/73e271ad-fcb7-9916-e908-2fb603ac5fd6/mzaf_10512374362151303524.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-what-is-love",
+      "prompt": "Haddaway's 1993 hit follows its title question by begging her not to do what?",
+      "answer": "Hurt me",
+      "wrong": [
+        "Leave me",
+        "Lie to me",
+        "Forget me"
+      ],
+      "song": "What Is Love",
+      "artist": "Haddaway",
+      "year": 1993,
+      "era": "90s",
+      "difficulty": "easy",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/ea/52/89ea5203-802f-2158-614c-8c7d5cedd3df/mzaf_13828661315018209252.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-show-me-love",
+      "prompt": "Robin S built a 1993 house standard around a demand for which thing?",
+      "answer": "Love",
+      "wrong": [
+        "Respect",
+        "The truth",
+        "A reason"
+      ],
+      "song": "Show Me Love",
+      "artist": "Robin S",
+      "year": 1993,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/80/2d/df802df9-5ef8-ceff-9525-d2635bdcd01c/mzaf_12123587685204224481.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-everybody-dance",
+      "prompt": "C+C Music Factory's 1990 smash orders everybody to do what now?",
+      "answer": "Dance now",
+      "wrong": [
+        "Sing along",
+        "Clap now",
+        "Move now"
+      ],
+      "song": "Gonna Make You Sweat (Everybody Dance Now)",
+      "artist": "C+C Music Factory",
+      "year": 1990,
+      "era": "90s",
+      "difficulty": "easy",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/b8/05/31b805cf-3c05-de8c-802b-ec1c1701619c/mzaf_5805796958057259333.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-sandstorm",
+      "prompt": "Darude's 1999 trance track, which became an internet shorthand for unidentified music, is named after what?",
+      "answer": "A sandstorm",
+      "wrong": [
+        "A thunderstorm",
+        "A snowstorm",
+        "A firestorm"
+      ],
+      "song": "Sandstorm",
+      "artist": "Darude",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/18/93/41189355-9033-e6e4-d7ce-97a7515e7aa9/mzaf_17924145138458674060.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-better-off-alone",
+      "prompt": "Alice Deejay's 1999 hit keeps asking whether you think you are better off how?",
+      "answer": "Alone",
+      "wrong": [
+        "Without me",
+        "At home",
+        "On your own side"
+      ],
+      "song": "Better Off Alone",
+      "artist": "Alice Deejay",
+      "year": 1999,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": null
+    },
+    {
+      "id": "cd-d-around-the-world",
+      "prompt": "Daft Punk's 1997 single repeats only one phrase for its entire length. What is it?",
+      "answer": "Around the world",
+      "wrong": [
+        "One more time",
+        "Harder, better",
+        "Do it again"
+      ],
+      "song": "Around the World",
+      "artist": "Daft Punk",
+      "year": 1997,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/a5/d7/4ca5d77c-d5d9-efeb-9838-600f5b60bde8/mzaf_7271503176898847087.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-music-better",
+      "prompt": "Stardust's 1998 French house classic claims the record improves in whose company?",
+      "answer": "You",
+      "wrong": [
+        "Me",
+        "Us",
+        "Love"
+      ],
+      "song": "Music Sounds Better with You",
+      "artist": "Stardust",
+      "year": 1998,
+      "era": "90s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": null
+    },
+    {
+      "id": "cd-d-born-slippy",
+      "prompt": "Underworld's anthem from the Trainspotting soundtrack repeatedly shouts which single word?",
+      "answer": "Lager",
+      "wrong": [
+        "Taxi",
+        "Shouting",
+        "Edinburgh"
+      ],
+      "song": "Born Slippy .NUXX",
+      "artist": "Underworld",
+      "year": 1996,
+      "era": "90s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/7b/2d/557b2df8-3592-e1d3-5e49-12fa0c80cf82/mzaf_17812663078551126252.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-praise-you",
+      "prompt": "Fatboy Slim's 1998 hit, famous for a video of a guerrilla dance troupe outside a cinema, opens by praising whom?",
+      "answer": "You",
+      "wrong": [
+        "The night",
+        "The band",
+        "The crowd"
+      ],
+      "song": "Praise You",
+      "artist": "Fatboy Slim",
+      "year": 1998,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/6b/52/1d6b527f-7798-136b-2707-9396d7938302/mzaf_17304317127269817495.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-insomnia",
+      "prompt": "Faithless built a 1995 club anthem around a narrator who cannot do what?",
+      "answer": "Sleep",
+      "wrong": [
+        "Stop dancing",
+        "Go home",
+        "Stay still"
+      ],
+      "song": "Insomnia",
+      "artist": "Faithless",
+      "year": 1995,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/90/08/f2900882-dcb3-4ca7-e061-e269171a2129/mzaf_6816172395392303265.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-believe-cher",
+      "prompt": "Cher's 1998 comeback is credited with popularising which studio effect on vocals?",
+      "answer": "Auto-Tune",
+      "wrong": [
+        "Reverb",
+        "A vocoder",
+        "A talk box"
+      ],
+      "song": "Believe",
+      "artist": "Cher",
+      "year": 1998,
+      "era": "90s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/52/d8/9c52d83d-242e-abc4-68fc-273eeb8f0358/mzaf_10714034642820090237.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-one-more-time",
+      "prompt": "Daft Punk's 2000 hit celebrates the music and asks to do what?",
+      "answer": "Celebrate one more time",
+      "wrong": [
+        "Dance all night",
+        "Start again",
+        "Turn it up"
+      ],
+      "song": "One More Time",
+      "artist": "Daft Punk",
+      "year": 2000,
+      "era": "00s",
+      "difficulty": "easy",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/93/d8/5d93d83f-ad1e-da4d-1d79-9937bdff24ec/mzaf_14396932211949300852.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-harder-better",
+      "prompt": "Daft Punk list four comparatives in a 2001 title: harder, better, faster and what?",
+      "answer": "Stronger",
+      "wrong": [
+        "Louder",
+        "Longer",
+        "Smarter"
+      ],
+      "song": "Harder, Better, Faster, Stronger",
+      "artist": "Daft Punk",
+      "year": 2001,
+      "era": "00s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/a4/4e/8da44e8f-9705-6182-686c-332714c54671/mzaf_17406318046701183138.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-lady-modjo",
+      "prompt": "Modjo's 2000 French house hit asks the lady to hear him when?",
+      "answer": "Tonight",
+      "wrong": [
+        "Tomorrow",
+        "One more time",
+        "Right now"
+      ],
+      "song": "Lady (Hear Me Tonight)",
+      "artist": "Modjo",
+      "year": 2000,
+      "era": "00s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/a0/2a/39a02a04-7e77-c309-9128-02e61098a7b7/mzaf_7220909039799435982.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-satisfaction",
+      "prompt": "Benny Benassi's 2002 electro hit, known for a video of women with power tools, is called what?",
+      "answer": "Satisfaction",
+      "wrong": [
+        "Temptation",
+        "Obsession",
+        "Attraction"
+      ],
+      "song": "Satisfaction",
+      "artist": "Benny Benassi",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/62/37/a9623748-8068-5016-6ee8-7e18ec23e9f6/mzaf_4883073172019809194.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-call-on-me",
+      "prompt": "Eric Prydz had a 2004 hit built on a Steve Winwood sample, with a video set where?",
+      "answer": "An aerobics class",
+      "wrong": [
+        "A nightclub",
+        "A swimming pool",
+        "A boxing gym"
+      ],
+      "song": "Call on Me",
+      "artist": "Eric Prydz",
+      "year": 2004,
+      "era": "00s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/ff/fe/8efffea0-f491-c027-b0a2-63cc1700b736/mzaf_14978721916157508111.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-dance-justice",
+      "prompt": "Justice spelled out which five-letter word, one letter at a time, as the title of their 2007 single?",
+      "answer": "D.A.N.C.E.",
+      "wrong": [
+        "P.A.R.T.Y.",
+        "M.U.S.I.C.",
+        "N.I.G.H.T."
+      ],
+      "song": "D.A.N.C.E.",
+      "artist": "Justice",
+      "year": 2007,
+      "era": "00s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/ef/99/51ef9900-b098-db6d-ed02-fcb0bdc6db45/mzaf_4937896525397938127.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-galvanize",
+      "prompt": "The Chemical Brothers' 2005 single carries a rap verse from which member of A Tribe Called Quest?",
+      "answer": "Q-Tip",
+      "wrong": [
+        "Mos Def",
+        "Common",
+        "Talib Kweli"
+      ],
+      "song": "Galvanize",
+      "artist": "The Chemical Brothers",
+      "year": 2005,
+      "era": "00s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/8e/f7/828ef76b-02c6-8ed9-c0c3-a3e3f497b000/mzaf_4803455928764722256.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-pjanoo",
+      "prompt": "Eric Prydz returned in 2008 with a track named after which instrument?",
+      "answer": "A piano",
+      "wrong": [
+        "A violin",
+        "An organ",
+        "A trumpet"
+      ],
+      "song": "Pjanoo",
+      "artist": "Eric Prydz",
+      "year": 2008,
+      "era": "00s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/48/ab/7148ab45-04e8-63db-f618-558ee72359a0/mzaf_5851028186343921130.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-days-go-by",
+      "prompt": "Dirty Vegas won a Grammy after their 2002 track appeared in an advert for which product?",
+      "answer": "A car",
+      "wrong": [
+        "A soft drink",
+        "A phone",
+        "A trainer"
+      ],
+      "song": "Days Go By",
+      "artist": "Dirty Vegas",
+      "year": 2002,
+      "era": "00s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/3b/c9/223bc909-3e23-c794-a667-2a72ef2930e3/mzaf_2568665393662980878.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-when-love-takes",
+      "prompt": "David Guetta's 2009 breakthrough features which Destiny's Child singer?",
+      "answer": "Kelly Rowland",
+      "wrong": [
+        "Beyoncé",
+        "Michelle Williams",
+        "Solange"
+      ],
+      "song": "When Love Takes Over",
+      "artist": "David Guetta ft. Kelly Rowland",
+      "year": 2009,
+      "era": "00s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/43/85/eb4385ac-4298-ead3-ae0d-72bce464eecb/mzaf_8686096449071760557.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-groovejet",
+      "prompt": "Spiller's 2000 number one asks whether this ain't what?",
+      "answer": "Love",
+      "wrong": [
+        "Enough",
+        "Right",
+        "Over"
+      ],
+      "song": "Groovejet (If This Ain't Love)",
+      "artist": "Spiller",
+      "year": 2000,
+      "era": "00s",
+      "difficulty": "hard",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/ae/8c/34ae8c0e-4d9a-1358-6d96-ed05cebb31be/mzaf_12074366238056358860.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-padam",
+      "prompt": "Kylie Minogue's 2023 comeback is built around which two repeated nonsense syllables?",
+      "answer": "Padam padam",
+      "wrong": [
+        "Boom boom",
+        "Tada tada",
+        "Dada dada"
+      ],
+      "song": "Padam Padam",
+      "artist": "Kylie Minogue",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/72/90/f97290f8-8065-58db-207d-b5b07f8d4f93/mzaf_5914100244184604846.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-miracle",
+      "prompt": "Calvin Harris's 2023 trance revival features which British singer?",
+      "answer": "Ellie Goulding",
+      "wrong": [
+        "Dua Lipa",
+        "Rita Ora",
+        "Jess Glynne"
+      ],
+      "song": "Miracle",
+      "artist": "Calvin Harris and Ellie Goulding",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/c4/2e/e2c42e1b-7e46-e2df-3195-d1be17879497/mzaf_15331585831243282568.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-d-head-heart",
+      "prompt": "Joel Corry's 2020 hit says you have his head and which other part?",
+      "answer": "His heart",
+      "wrong": [
+        "His soul",
+        "His mind",
+        "His name"
+      ],
+      "song": "Head & Heart",
+      "artist": "Joel Corry ft. MNEK",
+      "year": 2020,
+      "era": "20s",
+      "difficulty": "medium",
+      "genre": "dance",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/4e/60/8a4e60a8-2a64-0587-72ba-06281bf7fc67/mzaf_6294735307513644630.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-lonely-boy",
+      "prompt": "The Black Keys' 2011 hit became famous for a video of one man doing what outside a motel room?",
+      "answer": "Dancing alone",
+      "wrong": [
+        "Washing a car",
+        "Playing air guitar",
+        "Eating a sandwich"
+      ],
+      "song": "Lonely Boy",
+      "artist": "The Black Keys",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "medium",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/bd/cb/6dbdcbf4-0b85-dedf-3ab3-fd259d894b76/mzaf_9213939042763446468.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-sail",
+      "prompt": "AWOLNATION's 2011 breakout repeats which single nautical word as its hook?",
+      "answer": "Sail",
+      "wrong": [
+        "Drift",
+        "Storm",
+        "Anchor"
+      ],
+      "song": "Sail",
+      "artist": "AWOLNATION",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "medium",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/1f/e6/5f1fe623-efca-398e-8bd7-9fb0edea89f1/mzaf_9210645182707764959.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-radioactive",
+      "prompt": "Imagine Dragons welcome you to the new age in a 2012 song describing them as what?",
+      "answer": "Radioactive",
+      "wrong": [
+        "Electric",
+        "Invincible",
+        "Unbreakable"
+      ],
+      "song": "Radioactive",
+      "artist": "Imagine Dragons",
+      "year": 2012,
+      "era": "10s",
+      "difficulty": "easy",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/70/88/777088e9-60a1-c459-bfa5-6e66f2fd2695/mzaf_7685408661765681881.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-believer",
+      "prompt": "Imagine Dragons' 2017 hit says pain made them into which kind of person?",
+      "answer": "A believer",
+      "wrong": [
+        "A fighter",
+        "A survivor",
+        "A stranger"
+      ],
+      "song": "Believer",
+      "artist": "Imagine Dragons",
+      "year": 2017,
+      "era": "10s",
+      "difficulty": "easy",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/3f/36/c03f367a-b66b-fd0a-a54c-30f8250c4410/mzaf_12768434238801682952.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-centuries",
+      "prompt": "Fall Out Boy's 2014 stadium anthem promises you will remember them for how long?",
+      "answer": "Centuries",
+      "wrong": [
+        "A lifetime",
+        "Forever",
+        "A thousand years"
+      ],
+      "song": "Centuries",
+      "artist": "Fall Out Boy",
+      "year": 2014,
+      "era": "10s",
+      "difficulty": "medium",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/30/59/e830595c-728e-062e-4fa2-6f949d179ae1/mzaf_15674859187827806913.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-my-songs-know",
+      "prompt": "Fall Out Boy's 2013 comeback single is subtitled with which two words about a burning city?",
+      "answer": "Light 'em up",
+      "wrong": [
+        "Burn it down",
+        "Watch it go",
+        "Let it burn"
+      ],
+      "song": "My Songs Know What You Did in the Dark (Light Em Up)",
+      "artist": "Fall Out Boy",
+      "year": 2013,
+      "era": "10s",
+      "difficulty": "hard",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/24/b5/a924b5b7-62cb-58de-8a67-840e350ee36b/mzaf_16782497682409176243.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-high-hopes",
+      "prompt": "Panic! at the Disco's 2018 hit says his mother told him to have what?",
+      "answer": "High hopes",
+      "wrong": [
+        "Big dreams",
+        "Thick skin",
+        "A backup plan"
+      ],
+      "song": "High Hopes",
+      "artist": "Panic! at the Disco",
+      "year": 2018,
+      "era": "10s",
+      "difficulty": "easy",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/25/54/092554d1-58a6-13c4-55b5-304fff054ecb/mzaf_4446773544604155780.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-the-man",
+      "prompt": "The Killers' 2017 strut has Brandon Flowers repeatedly declaring he is what?",
+      "answer": "The man",
+      "wrong": [
+        "The one",
+        "On fire",
+        "Alright"
+      ],
+      "song": "The Man",
+      "artist": "The Killers",
+      "year": 2017,
+      "era": "10s",
+      "difficulty": "medium",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/1a/58/901a58db-0a67-fb24-6f3e-a3a3c905c92e/mzaf_15618230082665817059.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-madness",
+      "prompt": "Muse's 2012 single, built on a growling dubstep bassline, names which condition?",
+      "answer": "Madness",
+      "wrong": [
+        "Panic",
+        "Hysteria",
+        "Delirium"
+      ],
+      "song": "Madness",
+      "artist": "Muse",
+      "year": 2012,
+      "era": "10s",
+      "difficulty": "hard",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/5f/30/cd5f30ea-430d-a4a5-a5d9-a2f786875c27/mzaf_17688528271559292980.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-walk-foo",
+      "prompt": "Foo Fighters' 2011 single, which won a Grammy, shares its one-word title with which simple action?",
+      "answer": "Walk",
+      "wrong": [
+        "Run",
+        "Rise",
+        "Jump"
+      ],
+      "song": "Walk",
+      "artist": "Foo Fighters",
+      "year": 2011,
+      "era": "10s",
+      "difficulty": "hard",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/04/58/33045842-cdbd-7ebc-7fcd-a4935e669a55/mzaf_9958400367304057406.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-shut-up-dance",
+      "prompt": "Walk the Moon's 1980s-flavoured 2014 hit tells you to shut up and do what?",
+      "answer": "Dance",
+      "wrong": [
+        "Drive",
+        "Listen",
+        "Sing"
+      ],
+      "song": "Shut Up and Dance",
+      "artist": "Walk the Moon",
+      "year": 2014,
+      "era": "10s",
+      "difficulty": "easy",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/37/b0/fa37b02c-cccc-7ccb-3161-39a5f4c2d4e8/mzaf_1832266719592545746.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-enemy",
+      "prompt": "Imagine Dragons' 2021 single, written for the series Arcane, says everybody wants to be what?",
+      "answer": "My enemy",
+      "wrong": [
+        "My hero",
+        "My rival",
+        "My shadow"
+      ],
+      "song": "Enemy",
+      "artist": "Imagine Dragons",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "medium",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/8b/d9/f98bd9a6-96d2-b8fd-1848-0de12814aec6/mzaf_18165369050311284240.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-bones",
+      "prompt": "Imagine Dragons' 2022 hit says they have a taste for which part of the body?",
+      "answer": "Bones",
+      "wrong": [
+        "Blood",
+        "Hearts",
+        "Teeth"
+      ],
+      "song": "Bones",
+      "artist": "Imagine Dragons",
+      "year": 2022,
+      "era": "20s",
+      "difficulty": "medium",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/8a/05/ec8a05a5-7fa2-5299-10dc-5b7396007a84/mzaf_9314254840119296778.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-caution",
+      "prompt": "The Killers returned in 2020 with a single featuring a guitar solo by Lindsey Buckingham of which band?",
+      "answer": "Fleetwood Mac",
+      "wrong": [
+        "The Eagles",
+        "Dire Straits",
+        "Steely Dan"
+      ],
+      "song": "Caution",
+      "artist": "The Killers",
+      "year": 2020,
+      "era": "20s",
+      "difficulty": "hard",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/86/d9/c186d9e4-7a08-b488-0af0-fc17e837beb4/mzaf_14803311303534384397.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-waiting-war",
+      "prompt": "Foo Fighters' 2021 single describes a childhood spent waiting for what?",
+      "answer": "A war",
+      "wrong": [
+        "A letter",
+        "A train",
+        "The rain"
+      ],
+      "song": "Waiting on a War",
+      "artist": "Foo Fighters",
+      "year": 2021,
+      "era": "20s",
+      "difficulty": "hard",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/12/a8/4012a869-909d-a10e-1742-f28453c6a37c/mzaf_15907298208980085063.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-adults-talking",
+      "prompt": "The Strokes won their first Grammy for an album opening with a song about which group talking?",
+      "answer": "The adults",
+      "wrong": [
+        "The neighbours",
+        "The critics",
+        "The lawyers"
+      ],
+      "song": "The Adults Are Talking",
+      "artist": "The Strokes",
+      "year": 2020,
+      "era": "20s",
+      "difficulty": "hard",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/16/58/a71658f6-5a7b-4283-582a-43d8a4ee823c/mzaf_8156273841444436305.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-not-strong-enough",
+      "prompt": "Boygenius had a 2023 hit admitting they are not strong enough to be what?",
+      "answer": "Your man",
+      "wrong": [
+        "Your friend",
+        "Alone",
+        "The one"
+      ],
+      "song": "Not Strong Enough",
+      "artist": "boygenius",
+      "year": 2023,
+      "era": "20s",
+      "difficulty": "hard",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/38/02/bf380293-7474-e9d1-b9a4-b014b9fbee44/mzaf_13783029897302345478.plus.aac.p.m4a"
+    },
+    {
+      "id": "cd-r-dark-matter",
+      "prompt": "Pearl Jam's 2024 album and its title track are both named after which invisible cosmic substance?",
+      "answer": "Dark matter",
+      "wrong": [
+        "Antimatter",
+        "Stardust",
+        "Black holes"
+      ],
+      "song": "Dark Matter",
+      "artist": "Pearl Jam",
+      "year": 2024,
+      "era": "20s",
+      "difficulty": "medium",
+      "genre": "rock",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/55/b5/5c55b55c-56c5-b621-f2f5-594ea2b0d172/mzaf_14953328176266409420.plus.aac.p.m4a"
     }
   ]
 }
