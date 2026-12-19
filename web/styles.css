@@ -555,3 +555,7 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
   .view.host .winner { font-size: clamp(26px, 4.4vh, 38px); }
   .view.host .champ { gap: 16px; }
 }
+
+/* Credit for the preview clips, kept to the landing screen so it is stated
+   once rather than on every reveal. */
+.note.fine { font-size: 12px; opacity: 0.62; margin-top: -4px; }

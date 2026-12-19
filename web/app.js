@@ -24,7 +24,7 @@ var S = {
   playerId: null,
   room: null,          // most recent public view
   anchor: 0,           // Date.now() when `room` arrived
-  settings: { eras: ERAS.slice(), questionCount: 10, clockSeconds: 20 },
+  settings: { eras: ERAS.slice(), genres: [], questionCount: 10, clockSeconds: 20 },
   seenPlayers: [],
   pendingChoice: null, // locked in locally before the server confirms
   painted: null,       // signature of what the DOM currently shows
@@ -234,10 +234,64 @@ async function poll() {
   schedulePoll();
 }
 
+/* ---------- the song clip ----------
+ *
+ * Apple's 30-second preview, hot-linked, played on the host screen at the
+ * reveal. Apple chooses which thirty seconds, so this is "the song", not
+ * "the line the question asked about" — it usually lands near the chorus,
+ * but there is no way to aim it at a particular lyric.
+ *
+ * Host screen only. Twenty phones playing the same track a half-second
+ * apart is a noise, not a tune.
+ */
+var clip = { el: null, playedAt: -1, timer: null,
+             muted: (function () { try { return localStorage.getItem("ntt.muted") === "1"; }
+                                   catch (e) { return false; } })() };
+
+function stopClip() {
+  if (clip.timer) { clearInterval(clip.timer); clip.timer = null; }
+  if (clip.el) { try { clip.el.pause(); } catch (e) {} }
+}
+
+function playClip(url, index) {
+  if (!url || clip.muted || clip.playedAt === index) return;
+  clip.playedAt = index;              // once per question, not once per poll
+  stopClip();
+
+  if (!clip.el) { clip.el = new Audio(); clip.el.preload = "none"; }
+  var a = clip.el;
+  a.src = url;
+  a.volume = 0;
+  var p = a.play();
+  // The host reached this screen by clicking, so autoplay is unlocked; if a
+  // browser refuses anyway the game simply carries on in silence.
+  if (p && p.catch) p.catch(function () {});
+
+  // Fade in, hold, fade out. Cutting a track dead mid-bar sounds like a fault.
+  var t0 = Date.now();
+  clip.timer = setInterval(function () {
+    var ms = Date.now() - t0;
+    if (ms < 400) a.volume = (ms / 400) * 0.85;
+    else if (ms < 8500) a.volume = 0.85;
+    else if (ms < 10500) a.volume = 0.85 * (1 - (ms - 8500) / 2000);
+    else { a.volume = 0; stopClip(); }
+  }, 60);
+}
+
+function toggleMute() {
+  clip.muted = !clip.muted;
+  try { localStorage.setItem("ntt.muted", clip.muted ? "1" : "0"); } catch (e) {}
+  if (clip.muted) stopClip();
+  render();
+}
+
 function applyRoom(room) {
   var prev = S.room;
   S.room = room;
   S.anchor = Date.now();
+
+  // The clip belongs to the reveal and nowhere else.
+  if (room.phase !== "reveal") stopClip();
 
   // a new question clears any local lock-in
   if (!prev || prev.index !== room.index || prev.phase !== room.phase) {
@@ -362,14 +416,22 @@ function renderHostSetup() {
     var key = wrap.dataset.chips;
     wrap.querySelectorAll(".chip").forEach(function (chip) {
       if (key === "eras") chip.classList.toggle("on", S.settings.eras.indexOf(chip.dataset.era) > -1);
+      // No genres chosen means every genre, so every chip reads as on.
+      else if (key === "genres") chip.classList.toggle("on",
+        !S.settings.genres.length || S.settings.genres.indexOf(chip.dataset.genre) > -1);
       else chip.classList.toggle("on", String(S.settings[key]) === chip.dataset.value);
     });
   });
 
   var pool = slot(node, "pool");
   if (!S.settings.eras.length) pool.textContent = "Pick at least one era.";
-  else pool.textContent = S.settings.eras.length + " era" +
-    (S.settings.eras.length > 1 ? "s" : "") + " selected · up to " + roomCap() + " players";
+  else {
+    var ng = S.settings.genres.length;
+    pool.textContent = S.settings.eras.length + " era" +
+      (S.settings.eras.length > 1 ? "s" : "") +
+      (ng ? " · " + ng + " genre" + (ng > 1 ? "s" : "") : " · all genres") +
+      " · up to " + roomCap() + " players";
+  }
 
   return node;
 }
@@ -420,9 +482,19 @@ function renderHostLobby() {
 
   var btn = node.querySelector('[data-action="start"]');
   btn.disabled = S.room.players.length === 0;
-  text(node, "lobbynote", S.room.players.length
+  // A thin era-and-genre combination is worth knowing about here, while the
+  // host can still widen it, rather than after the round has been topped up
+  // with songs they did not ask for.
+  var short = S.room.pool != null && S.room.pool < S.room.total;
+  var note = S.room.players.length
     ? S.room.players.length + " of " + roomCap() + " in. Start whenever."
-    : "Nobody can score until somebody joins.");
+    : "Nobody can score until somebody joins.";
+  if (short) {
+    note += "  Only " + S.room.pool + " question" + (S.room.pool === 1 ? "" : "s") +
+      " match those eras and genres, so the rest of the round comes from the " +
+      "same eras in other genres.";
+  }
+  text(node, "lobbynote", note);
 
   return node;
 }
@@ -481,7 +553,9 @@ function renderHostReveal() {
   if (r.reveal) {
     text(node, "song", "“" + r.reveal.song + "”");
     text(node, "meta", r.reveal.artist + " · " + r.reveal.year);
+    playClip(r.reveal.preview, r.index);
   }
+  text(node, "mute", clip.muted ? "Sound off" : "Sound on");
 
   slot(node, "bars").appendChild(answerBars(r));
   text(node, "nextbtn", r.index + 1 >= r.total ? "Show the final scores" : "Next question");
@@ -971,6 +1045,7 @@ view.addEventListener("click", function (e) {
     else if (which === "advance") advanceRoom();
     else if (which === "end") endGame();
     else if (which === "replay") replayRoom();
+    else if (which === "mute") toggleMute();
     else if (which === "join") joinRoom();
     return;
   }
@@ -989,6 +1064,18 @@ view.addEventListener("click", function (e) {
       var at = S.settings.eras.indexOf(era);
       if (at > -1) S.settings.eras.splice(at, 1);
       else S.settings.eras.push(era);
+    } else if (key === "genres") {
+      var all = ["pop", "rock", "alt", "hiphop", "dance", "country"];
+      var g = chip.dataset.genre;
+      // An empty list means everything, so the first click starts from the
+      // full set and removes one. Otherwise turning one genre off would
+      // silently turn every other genre off with it.
+      var cur = S.settings.genres.length ? S.settings.genres.slice() : all.slice();
+      var gi = cur.indexOf(g);
+      if (gi > -1) cur.splice(gi, 1);
+      else cur.push(g);
+      if (!cur.length) cur = all.slice();          // never leave nothing in play
+      S.settings.genres = cur.length === all.length ? [] : cur;
     } else {
       S.settings[key] = parseInt(chip.dataset.value, 10);
     }

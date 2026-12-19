@@ -10,6 +10,7 @@ const bank = require(path.join(__dirname, "..", "api", "shared", "bank.json"));
 
 const ERAS = ["80s", "90s", "00s", "10s", "20s"];
 const DIFFS = ["easy", "medium", "hard"];
+const GENRES = ["pop", "rock", "alt", "hiphop", "dance", "country"];
 
 const problems = [];
 const seenIds = new Set();
@@ -43,6 +44,16 @@ bank.questions.forEach((q, i) => {
 
   if (!ERAS.includes(q.era)) problems.push(`${where}: era "${q.era}" is not one of ${ERAS.join(", ")}`);
   if (!DIFFS.includes(q.difficulty)) problems.push(`${where}: difficulty "${q.difficulty}" is not one of ${DIFFS.join(", ")}`);
+  if (!GENRES.includes(q.genre)) {
+    problems.push(`${where}: genre "${q.genre}" is not one of ${GENRES.join(", ")}`);
+  }
+  // A clip is optional — a question with no convincing iTunes match stores
+  // null and simply plays nothing — but a present one must be a real URL,
+  // because a broken src is a dead two seconds on the television.
+  if (q.preview != null && !/^https:\/\/\S+$/.test(String(q.preview))) {
+    problems.push(`${where}: preview is not an https URL`);
+  }
+
   if (!q.song) problems.push(`${where}: missing song`);
   if (!q.artist) problems.push(`${where}: missing artist`);
   if (!(q.year >= 1985 && q.year <= new Date().getFullYear())) {

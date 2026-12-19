@@ -8,6 +8,7 @@
 const BANK = require("./bank.json");
 
 const ERAS = ["80s", "90s", "00s", "10s", "20s"];
+const GENRES = ["pop", "rock", "alt", "hiphop", "dance", "country"];
 const CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; // no I, O, 0, 1
 const MAX_PLAYERS = 20;
 const MAX_NAME = 24;
@@ -67,10 +68,14 @@ function shuffle(arr) {
 function normaliseSettings(input) {
   const raw = input || {};
   const eras = Array.isArray(raw.eras) ? raw.eras.filter((e) => ERAS.includes(e)) : [];
+  // No genres chosen means every genre, which is also what the old rooms that
+  // predate this field will send.
+  const genres = Array.isArray(raw.genres) ? raw.genres.filter((g) => GENRES.includes(g)) : [];
   const count = parseInt(raw.questionCount, 10);
   const clock = parseInt(raw.clockSeconds, 10);
   return {
     eras: eras.length ? eras : DEFAULTS.eras,
+    genres: genres.length === GENRES.length ? [] : genres,
     questionCount: [5, 10, 15, 20].includes(count) ? count : DEFAULTS.questionCount,
     clockSeconds: [15, 20, 30].includes(clock) ? clock : DEFAULTS.clockSeconds
   };
@@ -81,7 +86,22 @@ function normaliseSettings(input) {
  * can never dominate. Returns fewer questions than asked if the pool is short.
  */
 function dealQuestions(settings) {
-  const inPlay = BANK.questions.filter((q) => settings.eras.includes(q.era));
+  const eraOk = BANK.questions.filter((q) => settings.eras.includes(q.era));
+  const picky = settings.genres && settings.genres.length;
+  let inPlay = picky ? eraOk.filter((q) => settings.genres.includes(q.genre)) : eraOk;
+
+  // Era and genre together can starve a round — "late '80s country" is a
+  // handful of questions, not ten. Widening beats failing: take everything
+  // that matches both, then top up from the chosen eras regardless of genre,
+  // rather than serving a four-question round or an error. publicView tells
+  // the host it happened so the screen can be honest about it.
+  let widened = false;
+  if (picky && inPlay.length < settings.questionCount) {
+    widened = inPlay.length > 0;
+    const have = new Set(inPlay.map((q) => q.id));
+    inPlay = inPlay.concat(shuffle(eraOk.filter((q) => !have.has(q.id))));
+  }
+
   const byEra = {};
   for (const q of shuffle(inPlay)) {
     if (!byEra[q.era]) byEra[q.era] = [];
@@ -119,7 +139,7 @@ function dealQuestions(settings) {
     if (!took) break; // pool exhausted
   }
 
-  return shuffle(picks).map((q) => {
+  const dealt = shuffle(picks).map((q) => {
     const choices = shuffle([q.answer].concat(q.wrong));
     return {
       id: q.id,
@@ -130,14 +150,24 @@ function dealQuestions(settings) {
       artist: q.artist,
       year: q.year,
       era: q.era,
+      genre: q.genre || null,
+      preview: q.preview || null,
       difficulty: q.difficulty
     };
   });
+
+  // Returned, not stashed on the function: Azure reuses the Node process, so
+  // two rooms starting in the same instant would otherwise read each other's
+  // flag.
+  return { questions: dealt, widened };
 }
 
-function poolSize(eras) {
+function poolSize(eras, genres) {
   const list = Array.isArray(eras) && eras.length ? eras : ERAS;
-  return BANK.questions.filter((q) => list.includes(q.era)).length;
+  const g = Array.isArray(genres) && genres.length ? genres : null;
+  return BANK.questions.filter(
+    (q) => list.includes(q.era) && (!g || g.includes(q.genre))
+  ).length;
 }
 
 function newRoom(settingsInput) {
@@ -149,6 +179,7 @@ function newRoom(settingsInput) {
     hostToken: token(),
     phase: "lobby", // lobby | question | reveal | final
     eras: settings.eras,
+    genres: settings.genres || [],
     questionCount: settings.questionCount,
     clockSeconds: settings.clockSeconds,
     index: -1,
@@ -202,12 +233,15 @@ function startRound(room) {
   if (room.phase !== "lobby") return { error: "That game has already started.", status: 409 };
   if (!room.players.length) return { error: "Nobody has joined yet.", status: 409 };
 
-  room.questions = dealQuestions({
+  const deal = dealQuestions({
     eras: room.eras,
+    genres: room.genres || [],
     questionCount: room.questionCount,
     clockSeconds: room.clockSeconds
   });
-  if (!room.questions.length) return { error: "No questions match those eras.", status: 409 };
+  room.questions = deal.questions;
+  if (!room.questions.length) return { error: "No questions match those settings.", status: 409 };
+  room.widened = deal.widened;
 
   room.index = 0;
   room.phase = "question";
@@ -397,6 +431,12 @@ function publicView(room, viewerId) {
     clockSeconds: room.clockSeconds,
     maxPlayers: MAX_PLAYERS, // the screen reads the cap from here, so it cannot drift
     eras: room.eras,
+    genres: room.genres || [],
+    widened: !!room.widened,
+    // How many questions actually match the room's eras and genres. The lobby
+    // shows it, so a host who picked "late '80s country" finds out before the
+    // round rather than halfway through it.
+    pool: poolSize(room.eras, room.genres),
     serverNow: new Date().toISOString(),
     questionStartedAt: room.questionStartedAt,
     msRemaining: room.phase === "question" ? Math.max(0, room.clockSeconds * 1000 - msElapsed(room)) : 0,
@@ -455,6 +495,10 @@ function publicView(room, viewerId) {
       song: q.song,
       artist: q.artist,
       year: q.year,
+      // A 30-second preview from Apple, hot-linked, played on the host screen
+      // only. Apple chooses the segment, so it cannot be aimed at the lyric
+      // the question is about.
+      preview: q.preview || null,
       tally,
       pickedBy,
       noAnswer,
@@ -487,6 +531,7 @@ function publicView(room, viewerId) {
 
 module.exports = {
   ERAS,
+  GENRES,
   trimName,
   MAX_PLAYERS,
   DEFAULTS,
