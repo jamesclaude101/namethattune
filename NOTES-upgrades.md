@@ -70,3 +70,62 @@ questions with zero repeats, and repeats began only at round 4.
 The iTunes Search API clamps hard on bursts and the clamp lasts. 0.3s
 between calls lost 141 of 521 songs to 403/429. 2.6s with a 90s backoff
 got 603 of 604. Do not speed it up.
+
+## Round three (2026-12-19): what the test agents found
+
+Three agents went over the deployed game. The API came out clean on the
+things that would have been serious - no 500s anywhere, no way for a
+player token to drive host actions or reach another room, and no leak of
+`correctIndex`, `song` or `preview` in a poll before the reveal.
+
+### The two bugs that would have spoilt a real game
+
+**A stale advance skipped a whole beat.** A poll settles an expired
+question by itself, so a host click landing just after that settle moved
+the room a SECOND time: the reveal was skipped, the right answer never
+appeared, and everybody scored zero on a question that flashed past. Two
+clicks at once did the same. `advance(room, at)` now takes what the host
+screen was showing and refuses a stale one; `settle` calls `advanceNow`
+instead, since it has no expectation to check. The client treats the 409
+as "catch up", not as an error, so nobody sees a message.
+
+**The lobby could not be started on a 720p television.** With a full
+room, "Start the round" sat 146px BELOW the bottom of the screen, and a
+cast screen cannot be scrolled. The room code and QR now scale with
+screen height.
+
+### The trap in the harness
+
+`cast-check.html` measured `.pane` against the viewport, but `.view`
+wraps the pane in vertical padding. Every row reported exactly "44px
+spare" - which was the padding, not spare room - while the real page
+scrolled by exactly that much. **If a fit harness reports the same
+number on every screen, that number is the bug.** It measures
+`documentElement.scrollHeight` now.
+
+### The genre picker exposed old data
+
+37 questions were in the wrong bucket. Asking for hip-hop handed you
+Prince, Whitney Houston, Seal, Amy Winehouse and TLC, because iTunes
+files a lot of soul and R&B under Hip-Hop/Rap. Nobody could see this
+until the picker shipped. The artist table in `tools/apply-lookup.py`
+now carries them.
+
+### Why the song-dedupe key is normalised
+
+The bank holds both "Texas Hold ’Em" and "Texas Hold 'Em" - curly versus
+straight apostrophe. On a literal key those are two different songs, so
+the pair could land in one round and give each other's answers away.
+Seven pairs were escaping that way, including
+`we-didnt-start-the-fire` / `ly-world-turning`. All 112 same-song groups
+are protected now. **This is also why ~30 near-duplicate questions are
+not a problem**: two questions on one song can never share a round.
+
+### Known and left
+
+The host lobby at 1366x768 scrolls by exactly one pixel. Removing three
+pixels of padding did not move it, so it is a rendering artifact at that
+size rather than content height, and 1366x768 is a laptop rather than a
+television. Every other host screen fills its screen exactly.
+
+Bank v9: 690 questions, 666 with a clip, no genre x era cell under five.
