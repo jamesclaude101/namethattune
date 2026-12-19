@@ -91,8 +91,10 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
         });
       }
       await new Promise(r=>setTimeout(r,250));
-      const pane=d.querySelector('.pane');
-      const over=pane.scrollHeight-win.innerHeight;
+      // The whole document, not just .pane: .view wraps the pane in vertical
+      // padding, so measuring the pane reported "44px spare" on screens that
+      // were in fact scrolling by exactly that padding.
+      const over=d.documentElement.scrollHeight-win.innerHeight;
       const verdict=over>0?('OVERFLOWS by '+Math.round(over)+'px'):('fits, '+Math.abs(Math.round(over))+'px spare');
       let extra = screen==='host-reveal'
         ? ' | answer '+win.getComputedStyle(d.querySelector('.ans')).fontSize

@@ -580,13 +580,18 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
  * cannot be scrolled. Pull the two giant elements in.
  */
 @media (max-height: 820px) {
+  .view.host { padding-top: 10px; padding-bottom: 10px; }
   .view.host .pane { gap: 12px; }
+  .view.host .roster .who { padding: 6px 12px; font-size: 16px; }
   .view.host .roomcode { font-size: clamp(80px, 15vh, 130px); }
   .view.host .qrwrap svg { width: clamp(200px, 32vh, 260px); }
   .view.host .joinurl { font-size: clamp(18px, 2.4vh, 26px); }
   .view.host .eyebrow { font-size: clamp(13px, 1.7vh, 18px); }
 }
 @media (max-height: 760px) {
+  /* the page's own padding is the last 23px between a full lobby and a
+     scrollbar, and a cast screen cannot be scrolled */
+  .view.host { padding-top: 8px; padding-bottom: 10px; }
   .view.host .pane { gap: 8px; }
   .view.host .roomcode { font-size: clamp(72px, 14vh, 110px); }
   .view.host .qrwrap svg { width: clamp(180px, 29vh, 220px); }
