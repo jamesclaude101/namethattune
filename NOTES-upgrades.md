@@ -40,3 +40,33 @@ Genre is NOISY — Bad Bunny came back as "Children's Music", "Ridin'" matched
 James: "we aren't going to be playing for a while so fully deploy when you are
 ready so we can play later". So this goes to `main` and to production once CI
 is green, rather than sitting on a preview URL. Verify the live site after.
+
+## Round two (2026-12-19, after the first deploy)
+Bank v8, 711 questions, 686 with a clip. Country 8 -> 50, dance 19 -> 58,
+plus 18 modern rock because the genre picker exposed that the bank had no
+rock at all after 2009 (it had all been filed as alt). Every genre x era
+cell now holds at least 5 questions, so no combination silently widens.
+
+**Genre is pinned per song** in `tools/genre-pins.json`, which beats the
+per-artist table in `tools/apply-lookup.py`. Artists cross genres: Beyonce
+is hiphop for "Formation" and country for "Texas Hold 'Em". If you add
+questions, pin their genre there or the artist table will drag them.
+
+### Anti-repeat, three parts
+1. `room.seen` - every question id the room has used, capped at SEEN_CAP
+   (400). `replay()` deliberately does NOT clear it; that is what makes a
+   second round a different ten questions.
+2. `ntt.recent` in the HOST's localStorage - ids with timestamps, 45 days,
+   capped 500. Sent as `exclude` on start. Ids are logged at the REVEAL,
+   never earlier, so nothing leaks while the clock runs.
+3. Seen questions sort to the BACK of their era queue rather than being
+   removed, so a repeat only appears once the bank is genuinely exhausted.
+   `publicView.fresh` reports what is left and the lobby warns first.
+
+Verified on production: 90s rock pool is 33; rounds 1-3 dealt 30 distinct
+questions with zero repeats, and repeats began only at round 4.
+
+### Apple throttling
+The iTunes Search API clamps hard on bursts and the clamp lasts. 0.3s
+between calls lost 141 of 521 songs to 403/429. 2.6s with a 90s backoff
+got 603 of 604. Do not speed it up.
