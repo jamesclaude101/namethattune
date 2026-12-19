@@ -267,6 +267,50 @@ function submitAnswer(room, player, choiceIndexInput) {
   return { result: scoreAnswer(room, player, choiceIndex, Date.now()) };
 }
 
+/**
+ * Play again with the people already in the room.
+ *
+ * The old "Run another round" button was a link back to host setup, which
+ * made a brand-new room with a new code — so everyone had to rejoin and
+ * retype their name, which at a party is where the energy goes to die.
+ *
+ * This drops the room back to the lobby with its players intact. That covers
+ * both things James asked for at once: nobody rejoins, AND because the lobby
+ * is open again, anyone who turned up late can still scan the same code and
+ * get in before the host presses start.
+ *
+ * Scores reset to zero — his call. Each round is its own contest.
+ */
+function replay(room) {
+  if (room.phase === "ended") {
+    return { error: "That game is already over. Start a new one.", status: 409 };
+  }
+  if (room.phase === "lobby") {
+    return { error: "You have not played a round yet.", status: 409 };
+  }
+
+  for (const p of room.players) {
+    p.score = 0;
+    p.streak = 0;
+    p.best = 0;
+    p.right = 0;
+    p.answers = [];
+    // Everyone is present from the first question now, so nobody carries a
+    // "joined late" handicap into a round they were actually here for.
+    p.joinedAtIndex = 0;
+  }
+
+  // startRound deals a fresh set; holding on to the old questions would only
+  // risk showing the same ones again.
+  room.questions = [];
+  room.index = -1;
+  room.questionStartedAt = null;
+  room.phase = "lobby";
+  room.roundNumber = (room.roundNumber || 1) + 1;
+
+  return { ok: true };
+}
+
 /** Move the room forward one beat. Host-driven, plus lazy time-outs. */
 function advance(room) {
   if (room.phase === "question") {
@@ -387,12 +431,34 @@ function publicView(room, viewerId) {
   }
 
   if (q && revealing) {
+    // Who picked what. Each player's choice was always recorded; it simply was
+    // never surfaced. It goes out at the reveal and not a moment earlier — on
+    // the question screen it would leak the shape of the room's thinking while
+    // the clock is still running, and the late answerers are exactly the ones
+    // who would use it.
+    const tally = [0, 0, 0, 0];
+    const pickedBy = [[], [], [], []];
+    let noAnswer = 0;
+    for (const p of room.players) {
+      const a = p.answers[room.index];
+      const c = a ? a.choiceIndex : null;
+      if (c === null || c === undefined) {
+        noAnswer++;
+      } else {
+        tally[c]++;
+        pickedBy[c].push(p.name);
+      }
+    }
     view.reveal = {
       correctIndex: q.correctIndex,
       correctText: q.choices[q.correctIndex],
       song: q.song,
       artist: q.artist,
-      year: q.year
+      year: q.year,
+      tally,
+      pickedBy,
+      noAnswer,
+      answered: tally[0] + tally[1] + tally[2] + tally[3]
     };
   }
 
@@ -435,6 +501,7 @@ module.exports = {
   submitAnswer,
   endRound,
   advance,
+  replay,
   settle,
   publicView,
   leaderboard,

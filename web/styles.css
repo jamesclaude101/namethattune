@@ -49,7 +49,12 @@ body {
   padding-right: max(16px, env(safe-area-inset-right, 0px));
   padding-block: calc(20px + env(safe-area-inset-top, 0px)) calc(24px + env(safe-area-inset-bottom, 0px));
 }
-.view.host { max-width: 1100px; }
+/* The host screen is cast to a television across the room, so it gets the
+   width it is given. This used to be a flat 1100px: on a 65" screen the game
+   sat in a letterbox down the middle with everything at laptop size, which is
+   most of what "make it better for the TV" was about. The cap still exists so
+   an ultrawide monitor does not stretch a four-tile grid to absurdity. */
+.view.host { max-width: min(1680px, 94vw); }
 
 .pane { display: flex; flex-direction: column; gap: 16px; flex: 1; }
 .pane.center { align-items: center; text-align: center; justify-content: center; }
@@ -261,7 +266,7 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
   font-weight: 700;
   font-size: 15px;
 }
-.view.host .roster .who { font-size: 20px; padding: 11px 22px; }
+.view.host .roster .who { font-size: clamp(18px, 2.1vh, 28px); padding: clamp(9px, 1.2vh, 14px) 22px; }
 .roster .who.fresh { border-color: var(--hot); }
 .roster.small .who { font-size: 13px; padding: 6px 12px; }
 .roster .empty { color: var(--muted); font-size: 14px; }
@@ -270,7 +275,7 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
 .hostbar, .playerbar { display: flex; align-items: center; gap: 16px; }
 .hostbar .slot, .playerbar .slot { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
 .hostbar .slot b, .playerbar .slot b { font-family: var(--mono); font-size: 20px; }
-.view.host .hostbar .slot b { font-size: 28px; }
+.view.host .hostbar .slot b { font-size: clamp(22px, 2.6vh, 34px); }
 .hostbar .slot.right, .playerbar .slot.right { text-align: right; }
 .spacer { flex: 1; }
 
@@ -334,7 +339,7 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
   font-weight: 700; font-size: 16px; color: #fff; min-width: 0;
   transition: transform 0.08s, opacity 0.15s, filter 0.15s;
 }
-.view.host .ans { font-size: clamp(18px, 2.2vw, 28px); min-height: 118px; }
+.view.host .ans { font-size: clamp(18px, 2.3vh, 34px); min-height: clamp(96px, 13vh, 150px); }
 .ans:nth-child(1) { background: var(--t1); }
 .ans:nth-child(2) { background: var(--t2); }
 .ans:nth-child(3) { background: var(--t3); }
@@ -393,7 +398,7 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
 .board .line .delta.zero { color: var(--muted); }
 .board .line.lead { border-color: var(--gold); }
 .board .line.me { border-color: var(--hot); }
-.view.host .board.big .line { padding: 16px 20px; font-size: 22px; }
+.view.host .board.big .line { padding: clamp(10px, 1.5vh, 18px) 20px; font-size: clamp(18px, 2.1vh, 29px); }
 
 /* a full room on a television */
 .board.two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
@@ -435,8 +440,8 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
   height: 148px; width: auto; display: block; border-radius: 14px;
   box-shadow: 0 0 0 3px var(--gold), 0 8px 28px rgba(0, 0, 0, 0.45);
 }
-.view.host .champ img { height: 220px; }
-.view.host .champ.packed img { height: 160px; }
+.view.host .champ img { height: clamp(200px, 27vh, 360px); }
+.view.host .champ.packed img { height: clamp(150px, 19vh, 250px); }
 
 /* Portrait has the room to stack, and a phone headline is short. */
 .view:not(.host) .champ { flex-direction: column; gap: 12px; }
@@ -477,3 +482,76 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
 }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ---------- who picked what ----------
+ * Four bars in the answer colours, under the answer tiles they belong to.
+ * This took over the slot where a six-name leaderboard used to sit between
+ * questions: across a room the standings are far less interesting than
+ * watching half the party pick the same wrong answer.
+ */
+.bars { display: flex; flex-direction: column; gap: 7px; width: 100%; }
+.bar {
+  position: relative; display: flex; align-items: center;
+  min-height: 34px; border-radius: 9px; overflow: hidden;
+  background: var(--surface); border: 1px solid var(--line);
+}
+.bar .fill {
+  position: absolute; inset: 0 auto 0 0;
+  background: currentColor; opacity: 0.85;
+  /* Grows from nothing when the reveal lands, so the room watches the vote
+     arrive rather than finding it already there. */
+  transform-origin: left center;
+  animation: growbar 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes growbar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .bar .fill { animation: none; } }
+
+.bar.t1 { color: var(--t1); } .bar.t2 { color: var(--t2); }
+.bar.t3 { color: var(--t3); } .bar.t4 { color: var(--t4); }
+.bar.empty .fill { opacity: 0; }
+
+.barlab {
+  position: relative; display: flex; align-items: baseline; gap: 10px;
+  padding: 6px 12px; width: 100%; min-width: 0;
+}
+.barlab b { font-size: 17px; color: #fff; flex: 0 0 auto; min-width: 1.1em; }
+.barlab .who {
+  color: #fff; font-weight: 600; font-size: 14px; min-width: 0;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+.bar.empty .barlab b,
+.bar.empty .barlab .who { color: var(--muted); font-weight: 500; text-shadow: none; }
+
+/* The right answer gets a tick rather than another colour: the four bars are
+   already colour-coded to the tiles and a fifth colour would fight them. */
+.bar.right::after {
+  content: "\2713"; position: relative; margin-left: auto; padding-right: 12px;
+  color: var(--good); font-weight: 900; font-size: 19px; flex: 0 0 auto;
+}
+.bar.right { border-color: var(--good); }
+
+.view.host .bar { min-height: clamp(40px, 5.2vh, 60px); }
+.view.host .barlab b { font-size: clamp(20px, 2.4vh, 30px); }
+.view.host .barlab .who { font-size: clamp(16px, 2vh, 25px); }
+.view.host .bar.right::after { font-size: clamp(22px, 2.6vh, 32px); }
+
+/*
+ * A full room on the final screen.
+ *
+ * Two columns means ten rows of names, and ten rows plus Lucy plus the
+ * headline plus the buttons is taller than a 768px laptop driving a cast
+ * tab — the 20-player final screen fell off the bottom by well over a
+ * hundred pixels. Past fourteen names a television has width to spare and
+ * no height to spare, so the board goes to three columns: seven rows.
+ *
+ * These come after the .board.two rule and the max-height blocks on purpose.
+ */
+.view.host .board.tight.two { grid-template-columns: repeat(3, 1fr); }
+.view.host .board.tight.big .line { gap: 8px; }
+.view.host .board.tight.big .line .delta { display: none; }
+
+@media (max-height: 840px) {
+  .view.host .winner { font-size: clamp(26px, 4.4vh, 38px); }
+  .view.host .champ { gap: 16px; }
+}

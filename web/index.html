@@ -121,7 +121,7 @@
       <span class="song" data-slot="song"></span>
       <span class="meta" data-slot="meta"></span>
     </div>
-    <div class="board" data-slot="board"></div>
+    <div class="bars" data-slot="bars"></div>
     <button class="btn" data-action="advance" data-slot="nextbtn">Next question</button>
   </section>
 </template>
@@ -138,7 +138,8 @@
     </div>
     <div class="board big" data-slot="board"></div>
     <div class="stack">
-      <button class="btn" data-go="host">Run another round</button>
+      <button class="btn" data-action="replay">Play again, same players</button>
+      <button class="linkish" data-go="host">Start a brand-new game</button>
       <button class="btn ghost" data-go="landing">Done</button>
     </div>
   </section>

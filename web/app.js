@@ -483,9 +483,79 @@ function renderHostReveal() {
     text(node, "meta", r.reveal.artist + " · " + r.reveal.year);
   }
 
-  fillBoard(node, r, { showDelta: true });
+  slot(node, "bars").appendChild(answerBars(r));
   text(node, "nextbtn", r.index + 1 >= r.total ? "Show the final scores" : "Next question");
   return node;
+}
+
+/**
+ * Who picked what, as four bars in the answer colours.
+ *
+ * This replaces the running leaderboard that used to sit here. The board was
+ * capped at six names anyway, and between questions the interesting thing is
+ * not the standings — it is seeing that four people fell for the same wrong
+ * answer. The full standings are one screen away at the end, and every player
+ * has their own score and place on their phone the whole time.
+ */
+function answerBars(r) {
+  var frag = document.createDocumentFragment();
+  var rev = r.reveal;
+  if (!rev || !rev.tally) return frag;
+
+  var choices = (r.question && r.question.choices) || [];
+  // Bars are drawn against the biggest group, not against the whole room, so
+  // a split vote still fills the screen and reads from across it.
+  var peak = Math.max(1, rev.tally[0], rev.tally[1], rev.tally[2], rev.tally[3]);
+
+  for (var i = 0; i < 4; i++) {
+    var n = rev.tally[i] || 0;
+    var row = document.createElement("div");
+    row.className = "bar t" + (i + 1) + (i === rev.correctIndex ? " right" : "") + (n ? "" : " empty");
+
+    var fill = document.createElement("div");
+    fill.className = "fill";
+    fill.style.width = (n / peak * 100) + "%";
+    row.appendChild(fill);
+
+    var lab = document.createElement("div");
+    lab.className = "barlab";
+
+    var count = document.createElement("b");
+    count.textContent = n;
+    lab.appendChild(count);
+
+    var who = document.createElement("span");
+    who.className = "who";
+    // The answer text is already on the tiles directly above, so the bar
+    // spends its width on the names instead of repeating it.
+    who.textContent = n ? (rev.pickedBy[i] || []).join(", ") : choices[i] || "";
+    lab.appendChild(who);
+
+    row.appendChild(lab);
+    frag.appendChild(row);
+  }
+
+  if (rev.noAnswer) {
+    var note = document.createElement("p");
+    note.className = "note";
+    note.textContent = rev.noAnswer === 1 ? "1 player ran out of time"
+      : rev.noAnswer + " players ran out of time";
+    frag.appendChild(note);
+  }
+  return frag;
+}
+
+/** Play again with the people already here. The room keeps its code. */
+async function replayRoom() {
+  var btn = view.querySelector('[data-action="replay"]');
+  if (btn) { btn.disabled = true; btn.textContent = "Setting up\u2026"; }
+  try {
+    var room = await call("POST", "/rooms/" + S.code + "/replay");
+    applyRoom(room);
+    schedulePoll();
+  } catch (err) {
+    if (btn) { btn.disabled = false; btn.textContent = "Play again, same players"; }
+  }
 }
 
 function renderHostFinal() {
@@ -900,6 +970,7 @@ view.addEventListener("click", function (e) {
     else if (which === "start") startRound();
     else if (which === "advance") advanceRoom();
     else if (which === "end") endGame();
+    else if (which === "replay") replayRoom();
     else if (which === "join") joinRoom();
     return;
   }
