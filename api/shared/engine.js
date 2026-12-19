@@ -34,6 +34,16 @@ function trimName(input) {
   }
   return units.slice(0, MAX_NAME).join("").trim();
 }
+
+/** Strip what cannot be seen, so a name is either visible or rejected. */
+function cleanName(input) {
+  const stripped = String(input == null ? "" : input)
+    // C0/C1 controls, zero-width spaces and joiners-on-their-own, and the
+    // bidi overrides. Two players called "\u200b" are two blank name tags.
+    .replace(/[\u0000-\u001F\u007F-\u009F\u200B-\u200D\u2060\uFEFF\u202A-\u202E]/g, "")
+    .replace(/\s+/g, " ");
+  return trimName(stripped);
+}
 const ROOM_TTL_SECONDS = 6 * 60 * 60;
 const GRACE_MS = 1200; // tolerance for network lag on a late answer
 
@@ -68,10 +78,14 @@ function shuffle(arr) {
 /** Normalise whatever the client sent into a safe room configuration. */
 function normaliseSettings(input) {
   const raw = input || {};
-  const eras = Array.isArray(raw.eras) ? raw.eras.filter((e) => ERAS.includes(e)) : [];
+  // Deduplicated: the "did they pick everything?" test below counts entries,
+  // so six copies of "country" used to be read as all six genres.
+  const uniq = (list, allowed) =>
+    Array.isArray(list) ? allowed.filter((x) => list.includes(x)) : [];
+  const eras = uniq(raw.eras, ERAS);
   // No genres chosen means every genre, which is also what the old rooms that
   // predate this field will send.
-  const genres = Array.isArray(raw.genres) ? raw.genres.filter((g) => GENRES.includes(g)) : [];
+  const genres = uniq(raw.genres, GENRES);
   const count = parseInt(raw.questionCount, 10);
   const clock = parseInt(raw.clockSeconds, 10);
   return {
@@ -129,7 +143,15 @@ function dealQuestions(settings) {
   // one round feels like a bug to players, so skip past a repeat unless the
   // pool is too thin to avoid it.
   const used = new Set();
-  const songKey = (q) => JSON.stringify([q.song, q.artist]).toLowerCase();
+  // Normalised, because the bank holds both "Texas Hold \u2019Em" and
+  // "Texas Hold 'Em". On a literal key those read as two different songs, so
+  // the pair could land in one round and give each other's answers away.
+  const songKey = (q) =>
+    (String(q.song) + "\u0000" + String(q.artist))
+      .toLowerCase()
+      .normalize("NFKD")
+      .replace(/[\u2018\u2019\u201C\u201D]/g, "'")
+      .replace(/[^a-z0-9]+/g, "");
   const takeFrom = (list) => {
     for (let i = 0; i < list.length; i++) {
       if (!used.has(songKey(list[i]))) return list.splice(i, 1)[0];
@@ -218,7 +240,7 @@ function newRoom(settingsInput) {
 }
 
 function addPlayer(room, nameInput) {
-  const name = trimName(nameInput);
+  const name = cleanName(nameInput);
   if (!name) return { error: "A name is required.", status: 400 };
 
   // Latecomers drop straight into the round in progress. At a party someone
@@ -256,6 +278,7 @@ function addPlayer(room, nameInput) {
 }
 
 function startRound(room, extraAvoid) {
+  if (room.phase === "ended") return { error: "That game is over. Start a new one.", status: 409 };
   if (room.phase !== "lobby") return { error: "That game has already started.", status: 409 };
   if (!room.players.length) return { error: "Nobody has joined yet.", status: 409 };
 
@@ -335,7 +358,19 @@ function submitAnswer(room, player, choiceIndexInput) {
   if (room.phase !== "question") return { error: "Not taking answers right now.", status: 409 };
   if (player.answers[room.index] !== undefined) return { error: "You already locked one in.", status: 409 };
 
-  const choiceIndex = parseInt(choiceIndexInput, 10);
+  // Someone who joined midway through this question has had it on screen the
+  // whole time they were typing their name. addPlayer already records that
+  // they start from the next one; this is what enforces it.
+  if ((player.joinedAtIndex || 0) > room.index) {
+    return { error: "You joined midway through this one — you are in from the next question.", status: 409 };
+  }
+
+  // parseInt is far too forgiving here: it turned 2.7, " 2 ", "2abc" and [1]
+  // into a valid pick. Only a real integer 0-3, or a plain digit string, counts.
+  const raw = typeof choiceIndexInput === "string" && /^[0-3]$/.test(choiceIndexInput.trim())
+    ? Number(choiceIndexInput.trim())
+    : choiceIndexInput;
+  const choiceIndex = typeof raw === "number" && Number.isInteger(raw) ? raw : NaN;
   if (!(choiceIndex >= 0 && choiceIndex <= 3)) return { error: "Pick one of the four answers.", status: 400 };
 
   return { result: scoreAnswer(room, player, choiceIndex, Date.now()) };
@@ -385,8 +420,26 @@ function replay(room) {
   return { ok: true };
 }
 
-/** Move the room forward one beat. Host-driven, plus lazy time-outs. */
-function advance(room) {
+/**
+ * Move the room forward one beat. Host-driven, plus lazy time-outs.
+ *
+ * `at` is what the host screen believed when the button was pressed. A poll
+ * settles an expired question on its own, so without this check a click that
+ * lands just after that settle would move reveal -> next question and skip
+ * the reveal entirely: the right answer never appears and the room is left
+ * wondering. Two clicks at once did the same thing. A mismatch is not an
+ * error worth shouting about — the screen simply already moved on.
+ */
+function advance(room, at) {
+  if (at && typeof at.phase === "string") {
+    const stale = at.phase !== room.phase ||
+      (typeof at.index === "number" && at.index !== room.index);
+    if (stale) return { error: "The screen has already moved on.", status: 409, stale: true };
+  }
+  return advanceNow(room);
+}
+
+function advanceNow(room) {
   if (room.phase === "question") {
     room.phase = "reveal";
     // anyone who never answered takes a zero and loses their streak
@@ -439,9 +492,11 @@ function endRound(room) {
 function settle(room) {
   if (room.phase !== "question") return false;
   if (everyoneAnswered(room) || clockExpired(room)) {
-    advance(room);
+    // advanceNow, not advance: the settle path has no host expectation to
+    // check against, and must never be refused as stale.
+    advanceNow(room);
     return true;
-    }
+  }
   return false;
 }
 
@@ -449,9 +504,17 @@ function leaderboard(room) {
   return room.players
     .slice()
     .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name))
-    .map((p, i) => ({
-      rank: i + 1, id: p.id, name: p.name, score: p.score,
+    .map((p, i, all) => ({
+      // Equal scores share a place. Showing two people on 2,400 as 2nd and
+      // 3rd starts an argument at the table, and the table is always right.
+      rank: i > 0 && all[i - 1].score === p.score ? undefined : i + 1,
+      id: p.id, name: p.name, score: p.score,
       right: p.right, best: p.best, joinedAtIndex: p.joinedAtIndex || 0
+    }))
+    .map((row, i, all) => ({
+      ...row,
+      rank: row.rank !== undefined ? row.rank
+        : all.slice(0, i).reverse().find((r) => r.rank !== undefined).rank
     }));
 }
 
@@ -526,7 +589,10 @@ function publicView(room, viewerId) {
     let noAnswer = 0;
     for (const p of room.players) {
       const a = p.answers[room.index];
-      const c = a ? a.choiceIndex : null;
+      // An answer that landed after the clock is not a vote. It scores zero,
+      // and it must not appear in the bars either, or the reveal shows four
+      // people picking an answer two of them never got in on time.
+      const c = a && !a.late ? a.choiceIndex : null;
       if (c === null || c === undefined) {
         noAnswer++;
       } else {

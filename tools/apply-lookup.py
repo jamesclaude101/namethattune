@@ -56,6 +56,19 @@ SUSPECT = {"children's music", "holiday", "christmas", "comedy", "spoken word",
 # (it had matched a Rockabye Baby lullaby cover) and Beck's "Loser" under Pop.
 # An entry here wins over whatever iTunes said.
 ARTIST_OVERRIDE = {
+    # Soul, R&B and pop that the lookup filed as hip-hop. Invisible until the
+    # genre picker shipped, at which point asking for hip-hop handed you
+    # Prince, Whitney Houston and Seal. iTunes files a lot of Black pop and
+    # R&B under "Hip-Hop/Rap"; these are the ones that reached the bank.
+    "prince": "pop", "whitney houston": "pop", "seal": "pop",
+    "amy winehouse": "pop", "alicia keys": "pop", "boyz ii men": "pop",
+    "destiny's child": "pop", "destiny\u2019s child": "pop",
+    "janet jackson": "pop", "john legend": "pop", "lizzo": "pop",
+    "tlc": "pop", "usher": "pop", "silk sonic": "pop",
+    "mark morrison": "pop", "cameo": "pop", "doja cat": "pop",
+    "steve lacy": "pop", "tommy richman": "pop", "right said fred": "pop",
+    "jay-z": "hiphop",        # 99 Problems had come through as alt
+    "shaboozey": "country",   # A Bar Song (Tipsy) had come through as dance
     # the ones iTunes got wrong
     "bad bunny": "hiphop", "daddy yankee": "hiphop", "beck": "alt",
     "luis fonsi": "pop", "ricky martin": "pop", "glee cast": "pop",
