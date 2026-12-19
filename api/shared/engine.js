@@ -11,6 +11,7 @@ const ERAS = ["80s", "90s", "00s", "10s", "20s"];
 const GENRES = ["pop", "rock", "alt", "hiphop", "dance", "country"];
 const CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; // no I, O, 0, 1
 const MAX_PLAYERS = 20;
+const SEEN_CAP = 400; // question ids a single room remembers
 const MAX_NAME = 24;
 
 /**
@@ -105,8 +106,17 @@ function dealQuestions(settings) {
     inPlay = inPlay.concat(shuffle(eraOk.filter((q) => !have.has(q.id))));
   }
 
+  // Questions seen recently go to the back of their era's queue rather than
+  // out of the running. The queue is drained from the front, so a fresh
+  // question is always taken first and a repeat only appears once the bank
+  // genuinely has nothing else left for that era.
+  const avoid = new Set(settings.avoid || []);
+  const ordered = shuffle(inPlay);
+  // Stable since ES2019, so the shuffle survives inside each group.
+  ordered.sort((a, b) => (avoid.has(a.id) ? 1 : 0) - (avoid.has(b.id) ? 1 : 0));
+
   const byEra = {};
-  for (const q of shuffle(inPlay)) {
+  for (const q of ordered) {
     if (!byEra[q.era]) byEra[q.era] = [];
     byEra[q.era].push(q);
   }
@@ -162,7 +172,11 @@ function dealQuestions(settings) {
   // Returned, not stashed on the function: Azure reuses the Node process, so
   // two rooms starting in the same instant would otherwise read each other's
   // flag.
-  return { questions: dealt, widened };
+  return {
+    questions: dealt,
+    widened,
+    repeated: picks.filter((q) => avoid.has(q.id)).length
+  };
 }
 
 function poolSize(eras, genres) {
@@ -170,6 +184,15 @@ function poolSize(eras, genres) {
   const g = Array.isArray(genres) && genres.length ? genres : null;
   return BANK.questions.filter(
     (q) => list.includes(q.era) && (!g || g.includes(q.genre))
+  ).length;
+}
+
+/** Questions matching this room's settings that it has not used yet. */
+function freshPool(room) {
+  const seen = new Set(room.seen || []);
+  const g = (room.genres && room.genres.length) ? room.genres : null;
+  return BANK.questions.filter(
+    (q) => room.eras.includes(q.era) && (!g || g.includes(q.genre)) && !seen.has(q.id)
   ).length;
 }
 
@@ -232,19 +255,33 @@ function addPlayer(room, nameInput) {
   return { player };
 }
 
-function startRound(room) {
+function startRound(room, extraAvoid) {
   if (room.phase !== "lobby") return { error: "That game has already started.", status: 409 };
   if (!room.players.length) return { error: "Nobody has joined yet.", status: 409 };
+
+  // Two memories feed this. `room.seen` is every question this room has
+  // already used, which is what stops the replay button serving the same ten
+  // questions again. `extraAvoid` is the host screen's own list from previous
+  // rooms, so last night's game is not repeated tonight either.
+  const avoid = (room.seen || []).concat(
+    Array.isArray(extraAvoid) ? extraAvoid.filter((x) => typeof x === "string") : []
+  );
 
   const deal = dealQuestions({
     eras: room.eras,
     genres: room.genres || [],
     questionCount: room.questionCount,
-    clockSeconds: room.clockSeconds
+    clockSeconds: room.clockSeconds,
+    avoid
   });
   room.questions = deal.questions;
   if (!room.questions.length) return { error: "No questions match those settings.", status: 409 };
   room.widened = deal.widened;
+  room.repeated = deal.repeated;
+
+  // Remember what was dealt. Capped so a long night cannot grow the room
+  // document without limit; the oldest drop off first.
+  room.seen = (room.seen || []).concat(deal.questions.map((q) => q.id)).slice(-SEEN_CAP);
 
   room.index = 0;
   room.phase = "question";
@@ -337,8 +374,8 @@ function replay(room) {
     p.joinedAtIndex = 0;
   }
 
-  // startRound deals a fresh set; holding on to the old questions would only
-  // risk showing the same ones again.
+  // room.seen is deliberately kept: it is what makes the next round a
+  // different ten questions rather than the same ten again.
   room.questions = [];
   room.index = -1;
   room.questionStartedAt = null;
@@ -436,10 +473,15 @@ function publicView(room, viewerId) {
     eras: room.eras,
     genres: room.genres || [],
     widened: !!room.widened,
+    repeated: room.repeated || 0,
     // How many questions actually match the room's eras and genres. The lobby
     // shows it, so a host who picked "late '80s country" finds out before the
     // round rather than halfway through it.
     pool: poolSize(room.eras, room.genres),
+    // What is left that this room has not already asked. The lobby shows it
+    // once it drops below a full round, so the host hears about repeats
+    // before they happen rather than noticing them mid-game.
+    fresh: freshPool(room),
     serverNow: new Date().toISOString(),
     questionStartedAt: room.questionStartedAt,
     msRemaining: room.phase === "question" ? Math.max(0, room.clockSeconds * 1000 - msElapsed(room)) : 0,
@@ -493,6 +535,7 @@ function publicView(room, viewerId) {
       }
     }
     view.reveal = {
+      id: q.id,          // safe now the question is done; the host logs it
       correctIndex: q.correctIndex,
       correctText: q.choices[q.correctIndex],
       song: q.song,

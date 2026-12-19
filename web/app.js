@@ -234,6 +234,40 @@ async function poll() {
   schedulePoll();
 }
 
+/* ---------- what this screen has already served ----------
+ *
+ * The room itself remembers the questions it has used, which is what makes
+ * the replay button deal a different ten. This is the longer memory: the host
+ * screen keeps its own list across rooms, so tonight's game is not a repeat of
+ * last night's. Ids only, with a timestamp, pruned by age and capped.
+ */
+var RECENT_KEY = "ntt.recent";
+var RECENT_DAYS = 45;
+var RECENT_CAP = 500;
+
+function recentList() {
+  try {
+    var raw = JSON.parse(localStorage.getItem(RECENT_KEY) || "[]");
+    if (!Array.isArray(raw)) return [];
+    var cutoff = Date.now() - RECENT_DAYS * 86400000;
+    return raw.filter(function (r) { return r && typeof r.id === "string" && r.at > cutoff; });
+  } catch (err) { return []; }
+}
+
+function recentIds() {
+  return recentList().map(function (r) { return r.id; });
+}
+
+function rememberQuestion(id) {
+  if (!id) return;
+  try {
+    var list = recentList();
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return;
+    list.push({ id: id, at: Date.now() });
+    localStorage.setItem(RECENT_KEY, JSON.stringify(list.slice(-RECENT_CAP)));
+  } catch (err) { /* private mode: the room's own memory still applies */ }
+}
+
 /* ---------- the song clip ----------
  *
  * Apple's 30-second preview, hot-linked, played on the host screen at the
@@ -292,6 +326,12 @@ function applyRoom(room) {
 
   // The clip belongs to the reveal and nowhere else.
   if (room.phase !== "reveal") stopClip();
+
+  // Log the question once it is over, on the host screen only — that is the
+  // screen that will be hosting the next game too.
+  if (S.mode === "host" && room.phase === "reveal" && room.reveal && room.reveal.id) {
+    rememberQuestion(room.reveal.id);
+  }
 
   // a new question clears any local lock-in
   if (!prev || prev.index !== room.index || prev.phase !== room.phase) {
@@ -486,6 +526,9 @@ function renderHostLobby() {
   // host can still widen it, rather than after the round has been topped up
   // with songs they did not ask for.
   var short = S.room.pool != null && S.room.pool < S.room.total;
+  // Separate from `short`: the bank may hold plenty for these settings while
+  // this room has already used most of them.
+  var stale = !short && S.room.fresh != null && S.room.fresh < S.room.total;
   var note = S.room.players.length
     ? S.room.players.length + " of " + roomCap() + " in. Start whenever."
     : "Nobody can score until somebody joins.";
@@ -496,6 +539,13 @@ function renderHostLobby() {
       : "  Only " + S.room.pool + " question" + (S.room.pool === 1 ? "" : "s") +
         " match those eras and genres, so the rest of the round comes from the " +
         "same eras in other genres.";
+  } else if (stale) {
+    note += S.room.fresh === 0
+      ? "  This room has been through every question for these settings, so " +
+        "the next round repeats. Widen the eras or genres for fresh ones."
+      : "  " + S.room.fresh + " question" + (S.room.fresh === 1 ? "" : "s") +
+        " left that this room has not asked yet, so a few will repeat. Widen " +
+        "the eras or genres for a fresh set.";
   }
   text(node, "lobbynote", note);
 
@@ -926,7 +976,8 @@ async function startRound() {
   var btn = view.querySelector('[data-action="start"]');
   if (btn) { btn.disabled = true; btn.textContent = "Dealing…"; }
   try {
-    var room = await call("POST", "/rooms/" + S.code + "/start", S.settings);
+    var settings = Object.assign({}, S.settings, { exclude: recentIds() });
+    var room = await call("POST", "/rooms/" + S.code + "/start", settings);
     applyRoom(room);
     schedulePoll();
   } catch (err) {
