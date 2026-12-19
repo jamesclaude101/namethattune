@@ -35,3 +35,8 @@ Genre is NOISY — Bad Bunny came back as "Children's Music", "Ridin'" matched
   in Python. It requires **year >= 1985** and rejects duplicate prompts.
 - Parse-check JS via `new Function(src)` in a browser tab.
 - One browser profile holds ONE seat (host and player share localStorage).
+
+## Deploy decision (2026-12-19)
+James: "we aren't going to be playing for a while so fully deploy when you are
+ready so we can play later". So this goes to `main` and to production once CI
+is green, rather than sitting on a preview URL. Verify the live site after.
