@@ -13,10 +13,12 @@ module.exports = handler(async function (context, req) {
     hostToken: room.hostToken,
     settings: {
       eras: room.eras,
+      genres: room.genres || [],
       questionCount: room.questionCount,
       clockSeconds: room.clockSeconds
     },
-    poolSize: engine.poolSize(room.eras),
+    // Genres narrow the pool too, so counting eras alone overstated it.
+    poolSize: engine.poolSize(room.eras, room.genres),
     room: engine.publicView(room)
   });
 });

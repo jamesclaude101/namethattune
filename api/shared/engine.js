@@ -97,7 +97,10 @@ function dealQuestions(settings) {
   // the host it happened so the screen can be honest about it.
   let widened = false;
   if (picky && inPlay.length < settings.questionCount) {
-    widened = inPlay.length > 0;
+    // True even when the chosen genres matched nothing at all. There is no
+    // country music before the 2010s in this bank, and a host who picks
+    // "late '80s country" and silently gets a pop round is owed the news.
+    widened = true;
     const have = new Set(inPlay.map((q) => q.id));
     inPlay = inPlay.concat(shuffle(eraOk.filter((q) => !have.has(q.id))));
   }

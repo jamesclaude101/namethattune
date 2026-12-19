@@ -490,9 +490,12 @@ function renderHostLobby() {
     ? S.room.players.length + " of " + roomCap() + " in. Start whenever."
     : "Nobody can score until somebody joins.";
   if (short) {
-    note += "  Only " + S.room.pool + " question" + (S.room.pool === 1 ? "" : "s") +
-      " match those eras and genres, so the rest of the round comes from the " +
-      "same eras in other genres.";
+    note += S.room.pool === 0
+      ? "  Nothing in the bank matches those eras and genres together, so the " +
+        "whole round will come from those eras in other genres."
+      : "  Only " + S.room.pool + " question" + (S.room.pool === 1 ? "" : "s") +
+        " match those eras and genres, so the rest of the round comes from the " +
+        "same eras in other genres.";
   }
   text(node, "lobbynote", note);
 
