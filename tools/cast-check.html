@@ -18,7 +18,7 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
   const out  = document.getElementById('out');
   const results = [];
 
-  for (const screen of ['host-lobby','host-question','host-reveal','host-final']) {
+  for (const screen of ['landing','host-setup','host-lobby','host-question','host-reveal','host-final']) {
     for (const [w,h,label] of SIZES) {
       const wrap=document.createElement('div'); wrap.className='row';
       const cap=document.createElement('div'); cap.className='cap'; cap.textContent='…';
@@ -31,13 +31,15 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
       wrap.appendChild(cap); wrap.appendChild(holder); out.appendChild(wrap);
 
       f.srcdoc='<!doctype html><meta charset="utf-8"><style>html,body{margin:0;height:100%}'+css+
-        '</style><div class="view host" style="height:100vh;display:flex;margin:0 auto">'+
+        '</style><div class="'+(screen==='landing'?'view':'view host')+'" style="height:100vh;display:flex;margin:0 auto">'+
         doc.getElementById('t-'+screen).innerHTML+'</div>';
       await new Promise(r=>f.onload=r);
       const d=f.contentDocument, win=f.contentWindow;
       const S=k=>d.querySelector('[data-slot="'+k+'"]');
 
-      if (screen==='host-lobby') {
+      if (screen==='host-setup') {
+        S('pool').textContent='690 questions match those settings.';
+      } else if (screen==='host-lobby') {
         S('joinurl').textContent='namethattune.checkthislist.com';
         S('code').textContent='H44J';
         // A real <svg>, because the CSS sizes the QR with `.qrwrap svg` and a
@@ -92,7 +94,9 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
           row.appendChild(lab); S('bars').appendChild(row);
         }
         S('nextbtn').textContent='Next question';
-      } else {
+      } else if (screen==='host-final') {
+        // named, not a bare else: the front page has none of these slots
+        // and fell in here the moment it was added to the list.
         S('eyebrow').textContent='Lucy says';
         S('winner').textContent='Kate is the winner';
         // mirror fillBoard: two past 4 names, tight past 14
@@ -116,7 +120,13 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
       const filled=Math.round(
         Math.max(...[...pane2.children].map(e=>e.getBoundingClientRect().bottom))
         / win.innerHeight * 100);
-      let extra = screen==='host-reveal'
+      let extra = screen==='landing'
+        ? ' | title '+win.getComputedStyle(d.querySelector('.hero h1')).fontSize+
+          ' | tag '+win.getComputedStyle(d.querySelector('.spraytag')).fontSize
+        : screen==='host-setup'
+        ? ' | chip '+win.getComputedStyle(d.querySelector('.chip')).fontSize+
+          ' | panel '+Math.round(d.querySelector('.panel').getBoundingClientRect().width)+'px'
+        : screen==='host-reveal'
         ? ' | answer '+win.getComputedStyle(d.querySelector('.ans')).fontSize
         : screen==='host-final'
         ? ' | Lucy '+win.getComputedStyle(d.querySelector('.champ img')).height

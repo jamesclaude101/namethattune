@@ -681,3 +681,71 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
   .view.host .endgame { font-size: clamp(16px, 1.9vh, 24px); }
   .view.host .btn { font-size: clamp(20px, 2.4vh, 32px); padding: clamp(16px, 2vh, 26px) 28px; }
 }
+
+/*
+ * ---------- the television, before the game starts ----------
+ *
+ * The lobby, question, reveal and final screens scale above; these are the
+ * two the room looks at before any of that - the front page while the host
+ * finds the remote, and the setup panel while they pick eras and genres.
+ * Left alone they stayed laptop-sized inside a 1080p frame.
+ *
+ * The setup screen is `.view.host` (the mode is set before the screen is),
+ * so it can go in the block above's company. The front page cannot: it is
+ * the same markup a player sees on their phone, with no host class to key
+ * off. So it is gated on width as well as height - a phone is never 1100px
+ * across, and a 1366x768 laptop is under the height bar - and the panel is
+ * given a ceiling, because a title column 1680px wide reads as a banner
+ * rather than a heading.
+ */
+@media (min-height: 860px) {
+  /* the setup panel */
+  /* centred, because the panel below it is no longer full width and a
+     left-aligned heading floating off in the margin looked like a mistake */
+  .view.host .pagetitle { font-size: clamp(30px, 3.4vh, 48px); text-align: center; }
+  .view.host .panel {
+    /* wide enough for "Hip-hop & R&B" to stay on the genre row, no wider:
+       at 1100px the chips ran out halfway and the rest read as a gap */
+    max-width: 960px;
+    margin: 0 auto;
+    padding: clamp(22px, 2.6vh, 38px);
+    border-radius: 20px;
+  }
+  .view.host .field { gap: clamp(12px, 1.4vh, 18px); }
+  .view.host .field + .field { margin-top: clamp(20px, 2.4vh, 32px); padding-top: clamp(20px, 2.4vh, 32px); }
+  .view.host .chips { gap: clamp(10px, 1.2vh, 16px); }
+  .view.host .chip {
+    font-size: clamp(17px, 1.9vh, 26px);
+    padding: clamp(10px, 1.2vh, 16px) clamp(18px, 2vh, 30px);
+  }
+  .view.host .note { font-size: clamp(15px, 1.7vh, 22px); }
+  .view.host .linkish { font-size: clamp(16px, 1.8vh, 22px); }
+  .view.host .stack { max-width: 640px; }
+  .view.host .btn.ghost { font-size: clamp(18px, 2.1vh, 27px); padding: clamp(13px, 1.6vh, 21px); }
+}
+
+@media (min-height: 860px) and (min-width: 1100px) {
+  /*
+   * The column has to grow with the title or the title has nowhere to go:
+   * "Name That Tune" at 132px needs about 1,010px, and in the 760px column
+   * every size above 68px simply wrapped to two lines - bigger text, no
+   * more presence.
+   *
+   * Scoped to the page that has the hero, so the join form and the player
+   * screens keep the narrow column they are designed around. `:has` is doing
+   * real work here: the front page shares its `.view` with those, and there
+   * is no class on it to aim at.
+   */
+  .view:has(.hero) { max-width: min(1280px, 92vw); }
+  .hero h1 { font-size: clamp(68px, 7vw, 132px); }
+  .titlewrap { --tagsize: clamp(72px, 7.3vw, 138px); }
+  .hero { gap: clamp(6px, 0.8vh, 12px); }
+  .lede { font-size: clamp(22px, 2.4vh, 33px); max-width: 34ch; }
+  .eyebrow { font-size: clamp(15px, 1.8vh, 21px); letter-spacing: 0.14em; }
+  .stack { max-width: 760px; gap: clamp(14px, 1.6vh, 24px); }
+  .btn { font-size: clamp(25px, 2.9vh, 40px); padding: clamp(18px, 2.3vh, 32px); border-radius: 18px; }
+  .btn.ghost { font-size: clamp(21px, 2.4vh, 33px); padding: clamp(15px, 1.9vh, 26px); }
+  .note { font-size: clamp(17px, 1.9vh, 25px); }
+  .note.fine { font-size: clamp(14px, 1.6vh, 21px); }
+  .pane.center { gap: clamp(22px, 2.9vh, 44px); }
+}
