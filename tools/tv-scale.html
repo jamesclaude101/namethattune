@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>TV scale options</title>
+<style>
+ body{margin:0;background:#0b0714;font:13px ui-sans-serif,system-ui;color:#b9a7d8;padding:16px}
+ h2{color:#ffd166;font-size:15px;margin:22px 0 6px}
+ .note{margin:0 0 8px;opacity:.75}
+ .shot{border:1px solid #2a2140;border-radius:10px;overflow:hidden;
+       width:960px;height:540px;position:relative}
+ iframe{border:0;width:1920px;height:1080px;transform:scale(.5);transform-origin:top left}
+ .m{margin:6px 0 0;font-family:ui-monospace,monospace;font-size:12px;color:#8fe3b0}
+</style></head><body>
+<div id="out"></div>
+<script>
+// Each treatment is only the host-screen sizing; everything else is the real
+// stylesheet, so what you see is the actual app with one override layered on.
+const TREATMENTS = {
+  "Current": ``,
+
+  "A — Just bigger": `
+    .view.host .prompt { font-size: clamp(40px, 3.9vw, 76px); }
+    .view.host .ans { font-size: clamp(24px, 3.4vh, 44px); min-height: clamp(110px, 15vh, 180px); }
+    .view.host .ans .sh { width: 38px; height: 38px; }
+    .view.host .eyebrow { font-size: clamp(14px, 1.7vh, 20px); }
+    .view.host .tag { font-size: clamp(13px, 1.5vh, 18px); }
+    .view.host .hostbar .slot b { font-size: clamp(26px, 3.2vh, 44px); }
+    .view.host .ring { width: 124px; height: 124px; }
+    .view.host .ring span { font-size: 46px; inset: 9px; }
+  `,
+
+  "B — Fill the screen": `
+    .view.host .prompt { font-size: clamp(42px, 4.2vw, 82px); }
+    .view.host .ans { font-size: clamp(26px, 4vh, 52px); min-height: clamp(130px, 20vh, 240px); }
+    .view.host .ans .sh { width: 46px; height: 46px; }
+    .view.host .eyebrow { font-size: clamp(15px, 1.9vh, 22px); }
+    .view.host .tag { font-size: clamp(14px, 1.6vh, 19px); }
+    .view.host .hostbar .slot b { font-size: clamp(28px, 3.6vh, 48px); }
+    .view.host .ring { width: 140px; height: 140px; }
+    .view.host .ring span { font-size: 52px; inset: 10px; }
+    .view.host .pane { gap: 22px; }
+  `,
+
+  "C — Question first": `
+    .view.host .prompt { font-size: clamp(48px, 5.2vw, 104px); line-height: 1.1; }
+    .view.host .ans { font-size: clamp(22px, 3vh, 38px); min-height: clamp(104px, 14vh, 165px); }
+    .view.host .ans .sh { width: 34px; height: 34px; }
+    .view.host .eyebrow { font-size: clamp(14px, 1.7vh, 20px); }
+    .view.host .tag { font-size: clamp(13px, 1.5vh, 18px); }
+    .view.host .hostbar .slot b { font-size: clamp(26px, 3.2vh, 44px); }
+    .view.host .ring { width: 124px; height: 124px; }
+    .view.host .ring span { font-size: 46px; inset: 9px; }
+  `
+};
+
+// The worst case in the bank: its longest prompt (131 characters) next to
+// its longest answer (42). If a treatment survives this it survives anything.
+const PROMPT = "Which song became a TikTok phenomenon in 2024 as an ode to Chicago, recorded by Stranger Things actor Joe Keery under the name Djo?";
+const CHOICES = ["I Still Haven't Found What I'm Looking For","End of Beginning","Bring the fire and set the night alight","Chicago Nights"];
+
+(async () => {
+  const css  = await (await fetch('../web/styles.css?b='+Date.now(),{cache:'no-store'})).text();
+  const html = await (await fetch('../web/index.html?b='+Date.now(),{cache:'no-store'})).text();
+  const doc  = new DOMParser().parseFromString(html,'text/html');
+  const out  = document.getElementById('out');
+
+  for (const [name, extra] of Object.entries(TREATMENTS)) {
+    const h2=document.createElement('h2'); h2.textContent=name+'  —  1920x1080, shown at half size';
+    out.appendChild(h2);
+    const box=document.createElement('div'); box.className='shot';
+    const f=document.createElement('iframe'); box.appendChild(f); out.appendChild(box);
+    const m=document.createElement('p'); m.className='m'; m.textContent='measuring…'; out.appendChild(m);
+
+    f.srcdoc='<!doctype html><meta charset="utf-8"><style>html,body{margin:0;height:100%}'+
+      css+'\n'+extra+'</style><div class="view host" style="height:100vh;display:flex;margin:0 auto">'+
+      doc.getElementById('t-host-question').innerHTML+'</div>';
+    await new Promise(r=>f.onload=r);
+    const d=f.contentDocument, w=f.contentWindow;
+    const S=k=>d.querySelector('[data-slot="'+k+'"]');
+    S('qnum').textContent='1/5';
+    S('prompt').textContent=PROMPT;
+    const tags=S('tags'); if(tags) tags.innerHTML='<span class="tag">\u201880s</span><span class="tag">easy</span>';
+    CHOICES.forEach((c,i)=>{
+      const b=d.createElement('button'); b.className='ans t'+(i+1);
+      b.innerHTML='<span class="sh"></span><span>'+c+'</span>'; S('choices').appendChild(b);
+    });
+    if(S('locked')) S('locked').textContent='7/8';
+    if(S('clock')) S('clock').textContent='25';
+    await new Promise(r=>setTimeout(r,200));
+
+    const pane=d.querySelector('.pane');
+    const bottom=Math.max(...[...pane.children].map(e=>e.getBoundingClientRect().bottom));
+    const used=Math.round(bottom/w.innerHeight*100);
+    const over=d.documentElement.scrollHeight-w.innerHeight;
+    m.textContent='question '+w.getComputedStyle(d.querySelector('.prompt')).fontSize+
+      '  ·  answer '+w.getComputedStyle(d.querySelector('.ans')).fontSize+
+      '  ·  fills '+used+'% of the screen height'+
+      (over>0?'  ·  OVERFLOWS by '+over+'px':'  ·  fits');
+    if(over>0) m.style.color='#ff6b6b';
+  }
+  window.__done=true;
+})();
+</script></body></html>

@@ -605,3 +605,79 @@ button:focus-visible, .input:focus-visible { outline: 2px solid var(--gold); out
    its names to "...Wolfgang Ama..." hid exactly what the host wanted to see. */
 .vlab .who { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; }
 .vbar { min-height: 34px; height: auto; }
+
+
+/*
+ * ---------- the television ----------
+ *
+ * The host screen was sized for a laptop and then simply capped, so a 1080p
+ * television got the same layout with large black margins: the question was
+ * stuck at its 46px ceiling and the content stopped 54% of the way down the
+ * screen. A cast screen is the one display in the room nobody sits close to,
+ * so it should be the one using its space.
+ *
+ * Everything here is `vh`-led with a floor and a ceiling, so a 720p cast and
+ * a 1440p panel both stay in proportion. The numbers are set so the bank's
+ * worst case - its longest question (131 characters) beside its longest
+ * answer (42) - still leaves room to spare, because the screen nobody can
+ * scroll is the screen that must never overflow.
+ */
+@media (min-height: 860px) {
+  .view.host .prompt { font-size: clamp(52px, 4.1vw, 78px); line-height: 1.14; }
+  .view.host .ans {
+    font-size: clamp(26px, 3.6vh, 46px);
+    min-height: clamp(120px, 17vh, 210px);
+  }
+  .view.host .ans .sh { width: 42px; height: 42px; }
+
+  /*
+   * The reveal is the crowded screen: question, four answers, the source
+   * card, four vote bars and a button. Scaled like the question screen it
+   * ran 182px past the bottom of a 1080p television.
+   *
+   * It also has to restate `.prompt.small`, because the rule above matches
+   * it just as tightly and comes later in the file, which silently blew the
+   * reveal's question up to the full 78px.
+   *
+   * By then the answers have done their job - the room is reading the bars -
+   * so the answers are what gives the space back.
+   */
+  .view.host .prompt.small { font-size: clamp(30px, 2.6vw, 46px); line-height: 1.18; }
+  .view.host .ans.right,
+  .view.host .ans.dim {
+    font-size: clamp(21px, 2.5vh, 33px);
+    min-height: clamp(78px, 9.4vh, 118px);
+  }
+  .view.host .ans.right .sh,
+  .view.host .ans.dim .sh { width: 30px; height: 30px; }
+  .view.host .eyebrow { font-size: clamp(15px, 1.8vh, 21px); letter-spacing: 0.14em; }
+  .view.host .tag { font-size: clamp(13px, 1.5vh, 18px); }
+  .view.host .hostbar .slot b { font-size: clamp(28px, 3.4vh, 46px); }
+  .view.host .ring { width: clamp(110px, 12vh, 150px); height: clamp(110px, 12vh, 150px); }
+  .view.host .ring span { font-size: clamp(40px, 4.4vh, 56px); inset: 9px; }
+  .view.host .pane { gap: clamp(14px, 1.8vh, 26px); }
+
+  /* the reveal: the source card and the bars grow with everything else */
+  .view.host .source .song { font-size: clamp(24px, 2.8vh, 38px); }
+  .view.host .source .meta { font-size: clamp(16px, 1.9vh, 24px); }
+  .view.host .vbar { min-height: clamp(50px, 6.4vh, 78px); }
+  .view.host .vlab b { font-size: clamp(24px, 3vh, 40px); }
+  .view.host .vlab .who { font-size: clamp(19px, 2.4vh, 32px); }
+  .view.host .vbar.right::after { font-size: clamp(26px, 3.2vh, 42px); }
+
+  /* the lobby: the code and QR are what the room reads from the sofa */
+  .view.host .joinurl { font-size: clamp(26px, 3.2vh, 44px); }
+  .view.host .roomcode { font-size: clamp(140px, 19vh, 240px); }
+  .view.host .qrwrap svg { width: clamp(280px, 31vh, 400px); }
+  .view.host .roster .who { font-size: clamp(20px, 2.4vh, 32px); padding: clamp(10px, 1.4vh, 16px) 24px; }
+
+  /* the winner */
+  .view.host .winner { font-size: clamp(46px, 6vh, 86px); }
+  .view.host .champ img { height: clamp(240px, 32vh, 420px); }
+  .view.host .champ.packed img { height: clamp(180px, 24vh, 320px); }
+  .view.host .board.big .line { padding: clamp(12px, 1.8vh, 22px) 24px; font-size: clamp(22px, 2.6vh, 36px); }
+  .view.host .board.two.big .line { padding: clamp(10px, 1.5vh, 18px) 18px; font-size: clamp(20px, 2.3vh, 31px); }
+  .view.host .board.tight.big .line { padding: clamp(8px, 1.2vh, 14px) 14px; font-size: clamp(17px, 2vh, 26px); }
+  .view.host .endgame { font-size: clamp(16px, 1.9vh, 24px); }
+  .view.host .btn { font-size: clamp(20px, 2.4vh, 32px); padding: clamp(16px, 2vh, 26px) 28px; }
+}

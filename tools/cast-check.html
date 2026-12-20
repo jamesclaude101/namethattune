@@ -18,7 +18,7 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
   const out  = document.getElementById('out');
   const results = [];
 
-  for (const screen of ['host-lobby','host-reveal','host-final']) {
+  for (const screen of ['host-lobby','host-question','host-reveal','host-final']) {
     for (const [w,h,label] of SIZES) {
       const wrap=document.createElement('div'); wrap.className='row';
       const cap=document.createElement('div'); cap.className='cap'; cap.textContent='…';
@@ -54,11 +54,27 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
           roster.appendChild(w2);
         });
         S('lobbynote').textContent=NAMES.length+' of 20 in. Start whenever.';
+      } else if (screen==='host-question') {
+        S('qnum').textContent='1/5';
+        // the worst case in the bank: longest prompt beside longest answer
+        S('prompt').textContent='Which song became a TikTok phenomenon in 2024 as an ode to '+
+          'Chicago, recorded by Stranger Things actor Joe Keery under the name Djo?';
+        const tg=S('tags');
+        if(tg) tg.innerHTML='<span class="tag">\u201820s</span><span class="tag">medium</span>';
+        ["I Still Haven't Found What I'm Looking For","End of Beginning",
+         "Bring the fire and set the night alight","Chicago Nights"].forEach((c,i)=>{
+          const b=d.createElement('button'); b.className='ans t'+(i+1);
+          b.innerHTML='<span class="sh"></span><span>'+c+'</span>'; S('choices').appendChild(b);
+        });
+        if(S('locked')) S('locked').textContent='7/8';
+        if(S('clock')) S('clock').textContent='25';
       } else if (screen==='host-reveal') {
         S('qnum').textContent='7/10';
         S('prompt').textContent='Simple Minds spend an entire song asking you not to do one thing. What?';
         ['Forget about me','Call my name','Walk away now','Let me down'].forEach((c,i)=>{
-          const b=d.createElement('button'); b.className='ans t'+(i+1)+(i===0?' win':' dim');
+          // `right`, not `win`: that is the class app.js actually sets, and the
+          // mismatch meant reveal-specific CSS was never exercised here.
+          const b=d.createElement('button'); b.className='ans t'+(i+1)+(i===0?' right':' dim');
           b.innerHTML='<span class="sh"></span><span>'+c+'</span>'; S('choices').appendChild(b);
         });
         S('song').textContent='“Don’t You (Forget About Me)”';
@@ -96,6 +112,10 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
       // were in fact scrolling by exactly that padding.
       const over=d.documentElement.scrollHeight-win.innerHeight;
       const verdict=over>0?('OVERFLOWS by '+Math.round(over)+'px'):('fits, '+Math.abs(Math.round(over))+'px spare');
+      const pane2=d.querySelector('.pane');
+      const filled=Math.round(
+        Math.max(...[...pane2.children].map(e=>e.getBoundingClientRect().bottom))
+        / win.innerHeight * 100);
       let extra = screen==='host-reveal'
         ? ' | answer '+win.getComputedStyle(d.querySelector('.ans')).fontSize
         : screen==='host-final'
@@ -111,7 +131,8 @@ const NAMES = ['Lucy','Dad','Kate','Mia','Jess','Ryan','Alice','Tom','Ben','Zoe'
               ' | code '+win.getComputedStyle(d.querySelector('.roomcode')).fontSize;
         if(!reachable) cap.style.color='#ff6b6b';
       }
-      cap.textContent=screen+'  '+label+' '+w+'x'+h+'  →  '+verdict+extra;
+      cap.textContent=screen.padEnd(14)+label+' '+w+'x'+h+'  →  '+verdict+
+        '  | fills '+filled+'%'+extra;
       results.push(cap.textContent);
     }
   }
