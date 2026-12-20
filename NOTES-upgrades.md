@@ -129,3 +129,95 @@ size rather than content height, and 1366x768 is a laptop rather than a
 television. Every other host screen fills its screen exactly.
 
 Bank v9: 690 questions, 666 with a clip, no genre x era cell under five.
+
+---
+
+## Round four — the television, and why songs still repeated
+
+### The repeats were real, and the no-repeat work had missed them
+
+James reported songs coming round again after the anti-repeat work shipped.
+They were. Two separate causes, both invisible until the genre picker was
+used, which is why the original smoke test passed:
+
+**The avoid list counted questions; players hear songs.** 94 of the bank's
+595 songs carry two or three questions — 189 questions, 27% of the bank.
+Avoiding the exact question id let a song return the very next round through
+its other question. To the room that is a repeat. To the old code it was a
+brand new question, so nothing in the tests could see it.
+
+**The era rotation forced repeats by itself.** It took turns across all five
+eras at once, so the thinnest era set the pace. Rock is 55 songs in the '80s
+and 7 in the '20s: a rock round drained the '20s almost immediately and then
+served '20s repeats while eighty untouched '80s tracks sat waiting.
+
+**Widening asked the wrong question.** It compared pool size to one round.
+'90s hip-hop is 19 questions — ample for round one, empty by round two, and
+the pool-size test waved it through to deal the same ten again.
+
+Fixes: a third freshness tier (song heard, this question not asked) sitting
+between fresh and already-asked; eras take turns only against others in the
+same tier, so every fresh song everywhere is spent first; and widening now
+measures what is still fresh rather than how big the pool is.
+
+Measured by driving the real `startRound` over a night of replays, 25 runs
+per case, host memory carried between rooms:
+
+| selection | before | after |
+|---|---|---|
+| all genres | 0.9% | **0%** |
+| rock only | 15.8%, first by round 3 | **0%** |
+| alt only | 16.0%, by round 2 | **0%** |
+| 80s rock | 14.8%, by round 2 | **0%** |
+| dance only | 11.6%, by round 3 | **0%** |
+| 90s hip-hop | 60.0%, by round 2 | **0%**, widens instead |
+
+No short rounds anywhere. **This did not need more songs** — the bank was
+fine and the dealer was wrong. More material would only help someone picking
+one era *and* one genre, where a cell can be seven questions deep.
+
+### Scaling for the TV
+
+The host screens were sized for a laptop and then capped, so a 1080p TV got
+the laptop layout in black margins: the question pinned at its 46px ceiling
+(4% of the screen) and content stopping 54% down. 720p actually used the
+space better, because the caps did not bite there.
+
+Everything host-side is now `vh`-led with a floor and a ceiling, above a
+860px height so laptops and 720p casts are untouched. At 1080p: question
+46→78px, answers 25→39px, screens filling 89–97% instead of 54%.
+
+The reveal needed its own scale — question, four answers, source card, four
+vote bars and a button, and scaled like the question screen it ran 182px
+past the bottom. It also had to restate `.prompt.small`, because the new
+`.view.host .prompt` rule matches it just as tightly and sits later in the
+file, silently blowing the reveal's question up to the full 78px.
+
+The front page could not use the host class at all — it is the same markup a
+player sees on their phone — so it is gated on width as well as height. Its
+column had to grow with it: at 132px "Name That Tune" wants about 1,010px,
+and inside the 760px column every size above 68px simply wrapped to two
+lines. `:has(.hero)` scopes the wider column to that one page.
+
+### Three harness bugs, and the lesson
+
+The fit harness was wrong three times, and each time it reported success:
+
+1. It measured `.pane` against the viewport, but `.view` wraps the pane in
+   44px of vertical padding. **Every row read "44px spare"** while the real
+   page scrolled by exactly that much.
+2. It marked the correct answer `win`; `app.js` sets `right`. No
+   reveal-specific CSS was ever exercised by it.
+3. The renderer chain ended in a bare `else`, so the front page fell into
+   the final screen's branch and took the whole run down.
+
+It had also never rendered the question screen at all — which is precisely
+why the empty half of the TV went unnoticed for a week.
+
+> If a fit harness reports the same number on every screen, that number is
+> the bug. And a harness that does not build what the app builds is testing
+> its own markup, not yours.
+
+It now measures the document, uses the app's real class names, covers all
+six host screens, and reports what fraction of the screen each one fills —
+the number that would have caught the whole thing immediately.
