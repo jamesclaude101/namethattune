@@ -108,15 +108,33 @@ function dealQuestions(settings) {
   const picky = settings.genres && settings.genres.length;
   let inPlay = picky ? eraOk.filter((q) => settings.genres.includes(q.genre)) : eraOk;
 
-  // Normalised, because the bank holds both "Texas Hold \u2019Em" and
-  // "Texas Hold 'Em". On a literal key those read as two different songs, so
-  // the pair could land in one round and give each other's answers away.
-  const songKey = (q) =>
-    (String(q.song) + "\u0000" + String(q.artist))
-      .toLowerCase()
-      .normalize("NFKD")
-      .replace(/[\u2018\u2019\u201C\u201D]/g, "'")
-      .replace(/[^a-z0-9]+/g, "");
+  /*
+   * One song, one key - however the bank happens to spell it.
+   *
+   * Two questions on the same song must never land in the same round, and
+   * the bank spells songs more than one way: "Umbrella" is filed both to
+   * "Rihanna" and to "Rihanna ft. Jay-Z", and "I Wanna Dance with Somebody"
+   * appears with and without its "(Who Loves Me)". On a literal key each
+   * pair reads as two different songs, so both halves could be dealt
+   * together and give away each other's answers. Eight such pairs were
+   * sitting in the bank, including "Texas Hold 'Em" twice over its
+   * apostrophe.
+   *
+   * So the title drops anything in brackets, and the artist keeps only who
+   * it is really by. Splitting on "&" would in principle merge Brooks &
+   * Dunn into Garth Brooks - but only for an identical song title, and no
+   * two artists here share one.
+   */
+  const songKey = (q) => {
+    const norm = (s) => String(s).toLowerCase().normalize("NFKD")
+      .replace(/[\u2018\u2019\u201C\u201D]/g, "'");
+    const title = norm(q.song).replace(/\s*[([][^)\]]*[)\]]/g, "");
+    const artist = norm(q.artist)
+      .split(/\s+(?:ft\.?|feat\.?|featuring|with|&|and|x|vs\.?|\+)\s+/)[0]
+      .split(",")[0];
+    return title.replace(/[^a-z0-9]+/g, "") + "\u0000" +
+           artist.replace(/[^a-z0-9]+/g, "");
+  };
 
   /*
    * How recently-played material is pushed back.
@@ -152,7 +170,14 @@ function dealQuestions(settings) {
    */
   let widened = false;
   if (picky) {
-    const fresh = inPlay.filter((q) => tierOf(q) === 0).length;
+    // Distinct SONGS, not questions. '90s alternative is 22 questions over
+    // 18 songs: after one round, twelve questions remain but only eight
+    // songs, so counting questions said "plenty left" and the next round
+    // repeated two of them. What the room notices is songs, so that is what
+    // decides whether the net has to widen.
+    const fresh = new Set(
+      inPlay.filter((q) => tierOf(q) === 0).map(songKey)
+    ).size;
     if (fresh < settings.questionCount) {
       widened = true;
       const have = new Set(inPlay.map((q) => q.id));

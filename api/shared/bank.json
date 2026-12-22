@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "note": "Source of truth for questions. 'answer' is the correct choice; 'wrong' holds the three distractors. Choice order is shuffled per room on the server, so order here never matters. Questions paraphrase lyrics rather than quoting them.",
  "questions": [
   {
@@ -799,7 +799,7 @@
    "era": "80s",
    "difficulty": "hard",
    "genre": "rock",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/eb/3b/28/eb3b28a8-f029-b9cb-577a-ec428f76af66/mzaf_9592049064626454226.plus.aac.p.m4a"
   },
   {
    "id": "dont-dream",
@@ -1003,7 +1003,7 @@
    "era": "90s",
    "difficulty": "hard",
    "genre": "pop",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/85/d9/2b85d9ff-6d3a-528a-2fdc-66cd66111e87/mzaf_13620494321838247126.plus.aac.p.m4a"
   },
   {
    "id": "where-its-at",
@@ -1258,7 +1258,7 @@
    "era": "90s",
    "difficulty": "medium",
    "genre": "alt",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/ee/70/06ee70ca-c0f6-783c-1935-e0be0f3228d4/mzaf_1437283987200939868.plus.aac.p.m4a"
   },
   {
    "id": "man-on-moon",
@@ -1581,7 +1581,7 @@
    "era": "90s",
    "difficulty": "medium",
    "genre": "pop",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/b5/e9/04b5e9fa-35a0-73ea-e79f-2ceac7a19b88/mzaf_15538400809119445402.plus.aac.p.m4a"
   },
   {
    "id": "believe-cher",
@@ -2397,7 +2397,7 @@
    "era": "00s",
    "difficulty": "medium",
    "genre": "alt",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/94/f4/da94f49d-8d7c-5b6b-194c-737ff6e4e945/mzaf_6692330061210041993.plus.aac.p.m4a"
   },
   {
    "id": "feel-good-inc",
@@ -2924,7 +2924,7 @@
    "era": "10s",
    "difficulty": "easy",
    "genre": "hiphop",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/5c/aa/ce5caa72-ff73-221e-cc83-295c23bce434/mzaf_8353999015135739287.plus.aac.p.m4a"
   },
   {
    "id": "uptown-funk",
@@ -5882,7 +5882,7 @@
    "era": "00s",
    "difficulty": "medium",
    "genre": "hiphop",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/1b/8f/511b8fec-a046-935f-203c-ad1432069fac/mzaf_4532894864537422430.plus.aac.p.m4a"
   },
   {
    "id": "somewhere-only-we-know",
@@ -8874,7 +8874,7 @@
    "era": "90s",
    "difficulty": "medium",
    "genre": "alt",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/ee/70/06ee70ca-c0f6-783c-1935-e0be0f3228d4/mzaf_1437283987200939868.plus.aac.p.m4a"
   },
   {
    "id": "ly-sharpest-tool",
@@ -10710,7 +10710,7 @@
    "era": "00s",
    "difficulty": "hard",
    "genre": "country",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/15/37/ba1537a2-4908-178f-b770-f466fde1f88b/mzaf_11105846923129680616.plus.aac.p.m4a"
   },
   {
    "id": "cd-c-need-you-now",
@@ -10982,7 +10982,7 @@
    "era": "80s",
    "difficulty": "hard",
    "genre": "dance",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/74/27/31742700-f200-58a8-8a9f-7d5e1257ad5a/mzaf_4239611100186062618.plus.aac.p.m4a"
   },
   {
    "id": "cd-d-good-life",
@@ -11186,7 +11186,7 @@
    "era": "90s",
    "difficulty": "hard",
    "genre": "dance",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/48/37/0a/48370a8e-7800-a8e3-bb0c-870049366529/mzaf_11073762965865818798.plus.aac.p.m4a"
   },
   {
    "id": "cd-d-born-slippy",
@@ -11731,6 +11731,2556 @@
    "difficulty": "medium",
    "genre": "rock",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/55/b5/5c55b55c-56c5-b621-f2f5-594ea2b0d172/mzaf_14953328176266409420.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-one-i-love",
+   "prompt": "R.E.M.'s “The One I Love” calls the person a simple what, to occupy his time?",
+   "answer": "Prop",
+   "wrong": [
+    "Game",
+    "Habit",
+    "Song"
+   ],
+   "song": "The One I Love",
+   "artist": "R.E.M.",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/0a/a9/2a0aa936-d721-4626-19a0-0e2da30e02ae/mzaf_18216214735059834651.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-end-of-world",
+   "prompt": "R.E.M. follow “It’s the end of the world as we know it” with which three words?",
+   "answer": "And I feel fine",
+   "wrong": [
+    "And I don’t care",
+    "But I’m still here",
+    "So let it burn"
+   ],
+   "song": "It's the End of the World as We Know It (And I Feel Fine)",
+   "artist": "R.E.M.",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "easy",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/b9/a6/0fb9a643-5c57-d7a3-3fd4-eff6f5c9caf8/mzaf_10965821163490556048.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-stand-rem",
+   "prompt": "R.E.M.’s 1988 single tells you to stand in the place where you what?",
+   "answer": "Live",
+   "wrong": [
+    "Work",
+    "Stood",
+    "Belong"
+   ],
+   "song": "Stand",
+   "artist": "R.E.M.",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/2a/74/3c2a747d-ed06-a507-484a-d04c243ecff8/mzaf_12432539339626899288.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-never-let-down",
+   "prompt": "Depeche Mode’s 1987 single opens by taking a ride with whom?",
+   "answer": "His best friend",
+   "wrong": [
+    "A stranger",
+    "His brother",
+    "Nobody at all"
+   ],
+   "song": "Never Let Me Down Again",
+   "artist": "Depeche Mode",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "hard",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/f1/ee/c6f1ee48-318c-057f-5477-a3fd42d776e3/mzaf_301378208729202563.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-true-faith",
+   "prompt": "New Order’s “True Faith” describes a sudden sense of what?",
+   "answer": "Liberty",
+   "wrong": [
+    "Panic",
+    "Wonder",
+    "Falling"
+   ],
+   "song": "True Faith",
+   "artist": "New Order",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "hard",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/2b/c0/282bc0ea-edfb-c5d8-923e-7c6cf3a000e9/mzaf_8421672101105167268.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-light-never-out",
+   "prompt": "The Smiths sing that if a double-decker bus crashed into them, dying by your side would be what kind of way to die?",
+   "answer": "Heavenly",
+   "wrong": [
+    "Perfect",
+    "Quiet",
+    "Ordinary"
+   ],
+   "song": "There Is a Light That Never Goes Out",
+   "artist": "The Smiths",
+   "year": 1986,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/c9/1d/4ec91df8-8524-b6ac-812c-fb38054be09d/mzaf_3253228293752173874.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-where-is-my-mind",
+   "prompt": "Which Pixies song plays over the closing scene of Fight Club?",
+   "answer": "Where Is My Mind?",
+   "wrong": [
+    "Debaser",
+    "Here Comes Your Man",
+    "Gigantic"
+   ],
+   "song": "Where Is My Mind?",
+   "artist": "Pixies",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/03/d0/fe03d057-de23-fd05-cff8-f0ae5eb1cb99/mzaf_18018835550092786771.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-under-milky-way",
+   "prompt": "The Church’s 1988 single says something is going on under what?",
+   "answer": "The Milky Way",
+   "wrong": [
+    "The surface",
+    "The streetlights",
+    "A full moon"
+   ],
+   "song": "Under the Milky Way",
+   "artist": "The Church",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/c7/b0/e1c7b01a-c1fd-d912-1ac3-175aa02c857c/mzaf_16586066541297423838.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-lips-like-sugar",
+   "prompt": "Echo & the Bunnymen describe her lips as being like what?",
+   "answer": "Sugar",
+   "wrong": [
+    "Wine",
+    "Velvet",
+    "Fire"
+   ],
+   "song": "Lips Like Sugar",
+   "artist": "Echo & the Bunnymen",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "easy",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/5f/8d/c65f8d39-ae6c-0f11-f056-486b3037d70c/mzaf_7813400828421637515.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-and-she-was",
+   "prompt": "Talking Heads’ “And She Was” describes a woman doing what above the ground?",
+   "answer": "Floating",
+   "wrong": [
+    "Running",
+    "Dancing",
+    "Dreaming"
+   ],
+   "song": "And She Was",
+   "artist": "Talking Heads",
+   "year": 1985,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/89/23/fb892365-8494-d17d-5c04-19e947eb3914/mzaf_15251022748452184921.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-pictures-of-you",
+   "prompt": "The Cure say they have looked at these pictures so long that they almost believe them to be what?",
+   "answer": "Real",
+   "wrong": [
+    "Yours",
+    "Gone",
+    "Enough"
+   ],
+   "song": "Pictures of You",
+   "artist": "The Cure",
+   "year": 1989,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/6d/a4/0d6da426-3f16-7450-c82c-9c35821680b7/mzaf_17899773850184689923.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-she-sells-sanctuary",
+   "prompt": "In The Cult’s “She Sells Sanctuary,” what keeps him alive?",
+   "answer": "The sparkle in her eyes",
+   "wrong": [
+    "The sound of her voice",
+    "The road ahead",
+    "The fire inside"
+   ],
+   "song": "She Sells Sanctuary",
+   "artist": "The Cult",
+   "year": 1985,
+   "era": "80s",
+   "difficulty": "hard",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/4f/7e/4f4f7e2b-01d3-a200-b227-105337e0d8a5/mzaf_13902147376816846126.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-its-tricky",
+   "prompt": "Run-DMC say that rocking a rhyme that is right on time is what?",
+   "answer": "Tricky",
+   "wrong": [
+    "Easy",
+    "Everything",
+    "A gift"
+   ],
+   "song": "It's Tricky",
+   "artist": "Run-DMC",
+   "year": 1986,
+   "era": "80s",
+   "difficulty": "easy",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/2a/6f/622a6f15-6ec5-d1bc-a11f-4142946a5d36/mzaf_17636898864582360394.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-no-sleep-brooklyn",
+   "prompt": "The Beastie Boys get no sleep until they reach where?",
+   "answer": "Brooklyn",
+   "wrong": [
+    "Manhattan",
+    "Queens",
+    "The Bronx"
+   ],
+   "song": "No Sleep Till Brooklyn",
+   "artist": "Beastie Boys",
+   "year": 1986,
+   "era": "80s",
+   "difficulty": "easy",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/f0/22/38f022c8-a187-a078-1c96-7e4bc2abe579/mzaf_17812634625468836235.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-brass-monkey",
+   "prompt": "Which drink gives its name to a 1986 Beastie Boys track?",
+   "answer": "Brass Monkey",
+   "wrong": [
+    "Gin Rickey",
+    "White Russian",
+    "Rusty Nail"
+   ],
+   "song": "Brass Monkey",
+   "artist": "Beastie Boys",
+   "year": 1986,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/69/8d/91698d17-3660-4f33-d0aa-49561c80d4b5/mzaf_12579131418788807201.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-i-need-love",
+   "prompt": "LL Cool J’s 1987 ballad says that when he is alone in his room he sometimes does what?",
+   "answer": "Stares at the wall",
+   "wrong": [
+    "Calls her name",
+    "Writes her letters",
+    "Turns out the light"
+   ],
+   "song": "I Need Love",
+   "artist": "LL Cool J",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/3b/10/a73b10f7-248b-ac05-27b0-95a751bf0a3f/mzaf_14161369812853794091.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-going-back-cali",
+   "prompt": "LL Cool J’s 1988 track is undecided about going back where?",
+   "answer": "Cali",
+   "wrong": [
+    "Queens",
+    "Harlem",
+    "Philly"
+   ],
+   "song": "Going Back to Cali",
+   "artist": "LL Cool J",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "easy",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/d4/65/9ad465a2-7216-9b1b-b435-ade37a291722/mzaf_11978503088955711387.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-dont-believe-hype",
+   "prompt": "Public Enemy’s 1988 single warns you not to believe what?",
+   "answer": "The hype",
+   "wrong": [
+    "The news",
+    "The radio",
+    "A word of it"
+   ],
+   "song": "Don't Believe the Hype",
+   "artist": "Public Enemy",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "easy",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/27/d3/f027d365-f516-cc3b-fc5b-41fbf3dd3b55/mzaf_9983883799661634024.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-paid-in-full",
+   "prompt": "Eric B. & Rakim say they are thinking of a master plan because they have nothing but what?",
+   "answer": "Sweat inside their hand",
+   "wrong": [
+    "Time on their hands",
+    "A dollar to their name",
+    "Dreams in their head"
+   ],
+   "song": "Paid in Full",
+   "artist": "Eric B. & Rakim",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/cd/5f/e7cd5ffb-0090-5d69-8aca-90814a06f1b2/mzaf_13504407719687116269.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-it-takes-two",
+   "prompt": "Rob Base & DJ E-Z Rock say it takes two to do what?",
+   "answer": "Make a thing go right",
+   "wrong": [
+    "Start a party",
+    "Tell the truth",
+    "Break a heart"
+   ],
+   "song": "It Takes Two",
+   "artist": "Rob Base & DJ E-Z Rock",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/17/b1/4717b1e0-4be6-bd33-c17c-2baf5f7035bc/mzaf_6754627000354167418.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-childrens-story",
+   "prompt": "Slick Rick’s 1988 track is told as a bedtime story to whom?",
+   "answer": "His children",
+   "wrong": [
+    "His crew",
+    "A judge",
+    "The neighbourhood"
+   ],
+   "song": "Children's Story",
+   "artist": "Slick Rick",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "hard",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/fd/45/72fd456e-24ae-e754-1521-400a5e7b0160/mzaf_5696618963428387676.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-guitars-cadillacs",
+   "prompt": "Dwight Yoakam says guitars, Cadillacs and hillbilly music are the only things keeping him what?",
+   "answer": "Hanging on",
+   "wrong": [
+    "Coming home",
+    "Out of trouble",
+    "Awake at night"
+   ],
+   "song": "Guitars, Cadillacs",
+   "artist": "Dwight Yoakam",
+   "year": 1986,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/ff/82/caff8212-292d-dcbe-b9f0-cd0e1964b93f/mzaf_8129211673558338642.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-the-chair",
+   "prompt": "George Strait’s 1985 hit opens with a man telling a woman she has taken his what?",
+   "answer": "Chair",
+   "wrong": [
+    "Drink",
+    "Hat",
+    "Place in line"
+   ],
+   "song": "The Chair",
+   "artist": "George Strait",
+   "year": 1985,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/ec/a9/5deca99f-87f8-27d3-882c-fb5f8c789b63/mzaf_15652973425056456864.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-ocean-front",
+   "prompt": "George Strait offers to sell you ocean front property in which landlocked state?",
+   "answer": "Arizona",
+   "wrong": [
+    "Nevada",
+    "Kansas",
+    "Colorado"
+   ],
+   "song": "Ocean Front Property",
+   "artist": "George Strait",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/de/e2/12dee225-3336-0db7-082a-a989656bc1fa/mzaf_11077890938531815305.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-on-other-hand",
+   "prompt": "Randy Travis weighs his feelings against what he wears on his other hand — what is it?",
+   "answer": "A golden band",
+   "wrong": [
+    "A faded scar",
+    "His daddy’s ring",
+    "A lucky charm"
+   ],
+   "song": "On the Other Hand",
+   "artist": "Randy Travis",
+   "year": 1986,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/51/7b/11517baa-6945-8733-c1d0-d81dc6e0dbb0/mzaf_3009815571679724500.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-song-of-south",
+   "prompt": "In Alabama’s “Song of the South,” which president is going to save them all?",
+   "answer": "Roosevelt",
+   "wrong": [
+    "Truman",
+    "Hoover",
+    "Kennedy"
+   ],
+   "song": "Song of the South",
+   "artist": "Alabama",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/28/c5/4228c56a-bccd-f162-4042-9f51bd3c98a9/mzaf_17376338127462117921.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-highwayman",
+   "prompt": "The Highwaymen paired Johnny Cash, Waylon Jennings and Kris Kristofferson with which fourth singer?",
+   "answer": "Willie Nelson",
+   "wrong": [
+    "Merle Haggard",
+    "George Jones",
+    "Hank Williams Jr."
+   ],
+   "song": "Highwayman",
+   "artist": "The Highwaymen",
+   "year": 1985,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/b6/3d/8db63d86-88c8-53b7-0592-cc3b3a754035/mzaf_14113142746141839366.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-dont-close-eyes",
+   "prompt": "Keith Whitley’s 1988 ballad asks her to do what, so she cannot picture someone else?",
+   "answer": "Not close her eyes",
+   "wrong": [
+    "Turn out the light",
+    "Say his name",
+    "Leave the radio on"
+   ],
+   "song": "Don't Close Your Eyes",
+   "artist": "Keith Whitley",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/b7/3c/46b73c76-6ea6-5281-8edb-27ff5733a873/mzaf_3768366545568302987.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-copperhead-road",
+   "prompt": "Steve Earle’s “Copperhead Road” follows a veteran who switches from moonshine to growing what?",
+   "answer": "Marijuana",
+   "wrong": [
+    "Tobacco",
+    "Corn",
+    "Cotton"
+   ],
+   "song": "Copperhead Road",
+   "artist": "Steve Earle",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/9c/7d/139c7dce-7dd1-068c-cc2c-e9f86919d4c6/mzaf_9855624097445486382.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-if-tomorrow-never",
+   "prompt": "Garth Brooks’s 1989 breakthrough worries whether she would know he loved her if what happened?",
+   "answer": "Tomorrow never came",
+   "wrong": [
+    "He went away",
+    "She woke alone",
+    "The song ended"
+   ],
+   "song": "If Tomorrow Never Comes",
+   "artist": "Garth Brooks",
+   "year": 1989,
+   "era": "80s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/32/02/79320224-04d0-86a8-55d1-3f00904f6a71/mzaf_13297839466438760015.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-killin-time",
+   "prompt": "In Clint Black’s 1989 number one, what has he been doing that is now doing the same back to him?",
+   "answer": "Killing time",
+   "wrong": [
+    "Drinking alone",
+    "Running away",
+    "Lying to himself"
+   ],
+   "song": "Killin' Time",
+   "artist": "Clint Black",
+   "year": 1989,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/d8/0b/77d80b8f-cd72-f08f-a0c0-236abb813d53/mzaf_2216094835898044159.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-timber-falling",
+   "prompt": "Patty Loveless’s 1989 hit shouts which logging call as she falls in love?",
+   "answer": "Timber",
+   "wrong": [
+    "Mayday",
+    "Geronimo",
+    "Look out below"
+   ],
+   "song": "Timber, I'm Falling in Love",
+   "artist": "Patty Loveless",
+   "year": 1989,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/37/76/6a3776fe-8de5-bcb7-c667-69666e94c27e/mzaf_11363397022596747812.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-bluest-eyes",
+   "prompt": "Restless Heart say the bluest eyes in Texas are doing what tonight?",
+   "answer": "Haunting him",
+   "wrong": [
+    "Crying for him",
+    "Waiting on him",
+    "Looking for him"
+   ],
+   "song": "The Bluest Eyes in Texas",
+   "artist": "Restless Heart",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "hard",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/3e/4a/523e4afd-1be8-6904-d043-52bb9e50f057/mzaf_14859503338527261811.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-venus-banana",
+   "prompt": "Bananarama’s 1986 number one describes a goddess on a mountain top burning like what?",
+   "answer": "A silver flame",
+   "wrong": [
+    "A candle",
+    "The morning sun",
+    "A beacon"
+   ],
+   "song": "Venus",
+   "artist": "Bananarama",
+   "year": 1986,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/82/ce/9682ce45-2747-21a6-892a-92f1e1f5db42/mzaf_3772909446153261518.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-its-a-sin",
+   "prompt": "Pet Shop Boys’ 1987 number one says that everything he has ever done is what?",
+   "answer": "A sin",
+   "wrong": [
+    "A mistake",
+    "Forgiven",
+    "Too late"
+   ],
+   "song": "It's a Sin",
+   "artist": "Pet Shop Boys",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/fc/75/dffc7549-bfab-b6cc-b368-b351080bc344/mzaf_15620540872552802031.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-back-to-life",
+   "prompt": "Soul II Soul’s 1989 hit asks to be taken back to life and back to what?",
+   "answer": "Reality",
+   "wrong": [
+    "The start",
+    "Her arms",
+    "The floor"
+   ],
+   "song": "Back to Life (However Do You Want Me)",
+   "artist": "Soul II Soul",
+   "year": 1989,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/95/8d/e1958db1-7e08-98a0-e09a-25ffec2b9e49/mzaf_8146635706468744906.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-tell-it-my-heart",
+   "prompt": "Taylor Dayne’s 1987 debut asks you to tell it to what?",
+   "answer": "Her heart",
+   "wrong": [
+    "Her face",
+    "The DJ",
+    "Nobody"
+   ],
+   "song": "Tell It to My Heart",
+   "artist": "Taylor Dayne",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/ae/b6/3eaeb685-52fb-7c57-57e6-b3a0845359fa/mzaf_15122487624363476091.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-should-be-lucky",
+   "prompt": "Kylie Minogue’s 1988 debut says she should be so lucky — lucky in what?",
+   "answer": "Love",
+   "wrong": [
+    "Life",
+    "Cards",
+    "Her dreams"
+   ],
+   "song": "I Should Be So Lucky",
+   "artist": "Kylie Minogue",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/26/83/98268339-83ec-04ad-55b1-97e71c473bdf/mzaf_16329620559023718335.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-my-prerogative",
+   "prompt": "Bobby Brown’s 1988 number one uses which word for a right that is his alone?",
+   "answer": "Prerogative",
+   "wrong": [
+    "Privilege",
+    "Business",
+    "Birthright"
+   ],
+   "song": "My Prerogative",
+   "artist": "Bobby Brown",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/e2/42/ade242cc-f342-7ceb-f231-784d43c02138/mzaf_12294856813993308946.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-buffalo-stance",
+   "prompt": "Neneh Cherry’s 1988 hit says no money man can win her what?",
+   "answer": "Love",
+   "wrong": [
+    "Heart",
+    "Respect",
+    "Time"
+   ],
+   "song": "Buffalo Stance",
+   "artist": "Neneh Cherry",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/3b/24/f23b240a-197a-8b7f-f8ba-63ecbfa69e1f/mzaf_14297924540605672116.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-thunder-rolls",
+   "prompt": "In Garth Brooks’s 1991 hit, what accompanies the rolling thunder?",
+   "answer": "Lightning strikes",
+   "wrong": [
+    "Rain falling",
+    "A door slamming",
+    "Wind rising"
+   ],
+   "song": "The Thunder Rolls",
+   "artist": "Garth Brooks",
+   "year": 1991,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/f0/2e/d2f02e3e-a312-3423-0954-9b6c1c1499cb/mzaf_14376226256471137587.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-still-the-one",
+   "prompt": "Shania Twain’s 1998 ballad opens by noting what people had said about the pair of them?",
+   "answer": "They would never make it",
+   "wrong": [
+    "They were too young",
+    "They would be back",
+    "They deserved each other"
+   ],
+   "song": "You're Still the One",
+   "artist": "Shania Twain",
+   "year": 1998,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/0a/20/3c0a20c5-7fce-adf6-cb4e-95c76f3f13b9/mzaf_8666447038678467880.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-this-kiss",
+   "prompt": "Faith Hill describes the kiss as centrifugal motion and what else?",
+   "answer": "Perpetual bliss",
+   "wrong": [
+    "Eternal spring",
+    "An unstoppable force",
+    "Absolute chaos"
+   ],
+   "song": "This Kiss",
+   "artist": "Faith Hill",
+   "year": 1998,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/49/76/2d4976ae-efd6-6170-4fc0-82806d194d1f/mzaf_7070246836047283224.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-neon-moon",
+   "prompt": "Brooks & Dunn sit in a bar lit by what, once the sun goes down?",
+   "answer": "A neon moon",
+   "wrong": [
+    "A jukebox glow",
+    "One candle",
+    "The last call sign"
+   ],
+   "song": "Neon Moon",
+   "artist": "Brooks & Dunn",
+   "year": 1992,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/2d/d7/3d2dd7f0-846b-bbaf-aa97-cd29842a7a45/mzaf_3584536158276635994.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-go-rest-high",
+   "prompt": "Vince Gill’s 1995 elegy tells the departed to go rest high on what?",
+   "answer": "That mountain",
+   "wrong": [
+    "The hill",
+    "That cloud",
+    "The far shore"
+   ],
+   "song": "Go Rest High on That Mountain",
+   "artist": "Vince Gill",
+   "year": 1995,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/22/ee/8f22eee8-e8a9-2fc7-c1da-8192197f4978/mzaf_15156054908704729625.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-in-love-with-boy",
+   "prompt": "Trisha Yearwood’s 1991 debut number one says that whatever her daddy thinks, she is in love with whom?",
+   "answer": "The boy",
+   "wrong": [
+    "The wrong man",
+    "A stranger",
+    "Her best friend"
+   ],
+   "song": "She's in Love with the Boy",
+   "artist": "Trisha Yearwood",
+   "year": 1991,
+   "era": "90s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/2e/d3/f82ed3fd-b230-98e2-0de5-895bb2518c54/mzaf_18234964071666342019.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-rhythm-of-night",
+   "prompt": "Corona’s 1993 hit says the rhythm of the night will make everything what?",
+   "answer": "Alright",
+   "wrong": [
+    "Brighter",
+    "Louder",
+    "Easy"
+   ],
+   "song": "The Rhythm of the Night",
+   "artist": "Corona",
+   "year": 1993,
+   "era": "90s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/7c/c3/487cc318-df60-cded-a164-754fdf3a5a74/mzaf_11070675923655776093.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-children-miles",
+   "prompt": "Robert Miles’s 1995 piano-led “dream house” classic is named after whom?",
+   "answer": "Children",
+   "wrong": [
+    "Angels",
+    "Dreamers",
+    "Sisters"
+   ],
+   "song": "Children",
+   "artist": "Robert Miles",
+   "year": 1995,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/66/d4/a866d461-4f5a-228f-6920-0a513896228b/mzaf_7437444357903810938.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-broken-road",
+   "prompt": "Rascal Flatts say that every long lost dream led them where?",
+   "answer": "To you",
+   "wrong": [
+    "Back home",
+    "Nowhere at all",
+    "To this road"
+   ],
+   "song": "Bless the Broken Road",
+   "artist": "Rascal Flatts",
+   "year": 2004,
+   "era": "00s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/1b/8b/771b8b8e-0a00-f210-1270-8944f5bb841b/mzaf_11893806614961595569.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-life-is-highway",
+   "prompt": "Rascal Flatts’ 2006 cover, from the Cars soundtrack, compares life to what?",
+   "answer": "A highway",
+   "wrong": [
+    "A river",
+    "A long song",
+    "A rodeo"
+   ],
+   "song": "Life Is a Highway",
+   "artist": "Rascal Flatts",
+   "year": 2006,
+   "era": "00s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/4f/24/c14f24fb-b08a-6f30-ae9d-6e9ee6df367c/mzaf_8556579710511332330.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-as-good-once",
+   "prompt": "Toby Keith admits he is not as good as he once was, but he is as good once as he what?",
+   "answer": "Ever was",
+   "wrong": [
+    "Needs to be",
+    "Used to be",
+    "Ever will be"
+   ],
+   "song": "As Good as I Once Was",
+   "artist": "Toby Keith",
+   "year": 2005,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/13/9e/79139e13-bb7f-6889-03cc-25eef0e84fb9/mzaf_8115599013316812875.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-sun-goes-down",
+   "prompt": "Kenny Chesney’s 2004 duet with Uncle Kracker is about what happening?",
+   "answer": "The sun going down",
+   "wrong": [
+    "Summer ending",
+    "The tide coming in",
+    "A boat leaving"
+   ],
+   "song": "When the Sun Goes Down",
+   "artist": "Kenny Chesney",
+   "year": 2004,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/df/89/f1df898c-b2ef-0c0c-44c2-cd3e244406d1/mzaf_8940845326808381732.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-somebody-like-you",
+   "prompt": "Keith Urban’s 2002 hit says he wants to love somebody, love somebody like what?",
+   "answer": "You",
+   "wrong": [
+    "That",
+    "This",
+    "Before"
+   ],
+   "song": "Somebody Like You",
+   "artist": "Keith Urban",
+   "year": 2002,
+   "era": "00s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/c6/8d/a0c68d61-d20c-c67e-ac14-b886cbccec87/mzaf_17421765992682009765.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-i-run-to-you",
+   "prompt": "Lady Antebellum say that when the world keeps trying to drag them down, they do what?",
+   "answer": "Run to each other",
+   "wrong": [
+    "Hold their ground",
+    "Turn the radio up",
+    "Drive all night"
+   ],
+   "song": "I Run to You",
+   "artist": "Lady Antebellum",
+   "year": 2009,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/8f/b9/b08fb952-effa-d2b9-4cd3-cb31d0b3827f/mzaf_8633550456257476674.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-stay-sugarland",
+   "prompt": "Sugarland’s 2007 ballad is sung from the point of view of which person in an affair?",
+   "answer": "The other woman",
+   "wrong": [
+    "The wife",
+    "The husband",
+    "A friend of the family"
+   ],
+   "song": "Stay",
+   "artist": "Sugarland",
+   "year": 2007,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/95/6b/23956bba-0777-48c1-afe7-66bd51219700/mzaf_11173979348621494822.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-badonkadonk",
+   "prompt": "Trace Adkins’s 2005 hit coined which word for what she is shaking on the dance floor?",
+   "answer": "Badonkadonk",
+   "wrong": [
+    "Boom-boom",
+    "Honky-tonkadoo",
+    "Shimmy-shake"
+   ],
+   "song": "Honky Tonk Badonkadonk",
+   "artist": "Trace Adkins",
+   "year": 2005,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/57/09/6c5709ff-017c-8a55-e304-fd3fed946fb8/mzaf_2060602904638503015.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-wheres-your-head",
+   "prompt": "Basement Jaxx’s 2001 single, with its unsettling monkey video, asks where your what is?",
+   "answer": "Head",
+   "wrong": [
+    "Mind",
+    "Heart",
+    "Nerve"
+   ],
+   "song": "Where's Your Head At",
+   "artist": "Basement Jaxx",
+   "year": 2001,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/6c/b1/306cb127-1333-c887-165e-9287db5c75be/mzaf_10474147056355727699.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-porcelain",
+   "prompt": "Moby’s 2000 track, used in The Beach, is named after which fragile material?",
+   "answer": "Porcelain",
+   "wrong": [
+    "Glass",
+    "Ivory",
+    "Marble"
+   ],
+   "song": "Porcelain",
+   "artist": "Moby",
+   "year": 2000,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/7f/60/cb7f606e-7e11-cea4-cd07-6134bde231f5/mzaf_13105072326584009753.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-cant-get-you-out",
+   "prompt": "Kylie Minogue’s 2001 number one opens with which wordless hook?",
+   "answer": "La la la",
+   "wrong": [
+    "Na na na",
+    "Oh oh oh",
+    "Da da da"
+   ],
+   "song": "Can't Get You Out of My Head",
+   "artist": "Kylie Minogue",
+   "year": 2001,
+   "era": "00s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/4d/37/614d37a5-4ee8-48aa-c302-3550a2abf0e0/mzaf_2068714512784676202.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-everytime-we-touch",
+   "prompt": "Cascada’s 2006 hit says that every time they touch, she gets what?",
+   "answer": "This feeling",
+   "wrong": [
+    "Butterflies",
+    "Weak knees",
+    "Cold chills"
+   ],
+   "song": "Everytime We Touch",
+   "artist": "Cascada",
+   "year": 2006,
+   "era": "00s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/cf/e8/d3cfe84b-cb02-7afd-d1aa-c6ab03d81178/mzaf_16495394606170861661.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-ghosts-n-stuff",
+   "prompt": "Which masked Canadian producer released “Ghosts ’n’ Stuff” in 2009?",
+   "answer": "Deadmau5",
+   "wrong": [
+    "Marshmello",
+    "Daft Punk",
+    "Skrillex"
+   ],
+   "song": "Ghosts 'n' Stuff",
+   "artist": "Deadmau5",
+   "year": 2009,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/7c/2a/387c2a95-334e-3adc-b179-f66a8e5e290b/mzaf_18158437986177477266.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-love-generation",
+   "prompt": "Bob Sinclar’s whistled 2005 anthem announces which kind of generation?",
+   "answer": "Love",
+   "wrong": [
+    "Lost",
+    "New",
+    "Night"
+   ],
+   "song": "Love Generation",
+   "artist": "Bob Sinclar",
+   "year": 2005,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f7/73/42/f7734218-c3e7-5ff2-6260-307ff2e3a34b/mzaf_4450275591991205173.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-thunder",
+   "prompt": "Imagine Dragons’ 2017 single repeats which weather word as its hook?",
+   "answer": "Thunder",
+   "wrong": [
+    "Lightning",
+    "Hurricane",
+    "Rain"
+   ],
+   "song": "Thunder",
+   "artist": "Imagine Dragons",
+   "year": 2017,
+   "era": "10s",
+   "difficulty": "easy",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/7d/8b/787d8b89-7b57-d3bc-1f9d-6378fad1b4f5/mzaf_5131352572683029126.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-heathens",
+   "prompt": "Which Twenty One Pilots song was written for the Suicide Squad soundtrack?",
+   "answer": "Heathens",
+   "wrong": [
+    "Stressed Out",
+    "Ride",
+    "Jumpsuit"
+   ],
+   "song": "Heathens",
+   "artist": "Twenty One Pilots",
+   "year": 2016,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/cb/b1/85cbb14b-149c-8344-fbc9-432c623fda47/mzaf_5195826988206544126.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-do-i-wanna-know",
+   "prompt": "Arctic Monkeys ask whether this feeling does what?",
+   "answer": "Flows both ways",
+   "wrong": [
+    "Ever fades",
+    "Means anything",
+    "Goes away"
+   ],
+   "song": "Do I Wanna Know?",
+   "artist": "Arctic Monkeys",
+   "year": 2013,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/cb/ba/71cbbaa1-016b-0e73-dfc2-9f4ede9ddfc0/mzaf_16266777024198047150.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-feel-it-still",
+   "prompt": "Portugal. The Man say they have been feeling it since which year?",
+   "answer": "1966",
+   "wrong": [
+    "1972",
+    "1984",
+    "1999"
+   ],
+   "song": "Feel It Still",
+   "artist": "Portugal. The Man",
+   "year": 2017,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/7c/dd/637cdd7a-3000-0784-28c7-dcbfe99209c8/mzaf_2191237013429360837.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-summertime-sadness",
+   "prompt": "Lana Del Rey’s 2012 hit pairs summertime with which feeling?",
+   "answer": "Sadness",
+   "wrong": [
+    "Madness",
+    "Longing",
+    "Fever"
+   ],
+   "song": "Summertime Sadness",
+   "artist": "Lana Del Rey",
+   "year": 2012,
+   "era": "10s",
+   "difficulty": "easy",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/64/e3/d164e3bb-aeb5-effb-a09c-d3775441c5b8/mzaf_3133376794831917475.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-waiting-for-love",
+   "prompt": "In Avicii’s “Waiting for Love,” which day left him broken?",
+   "answer": "Monday",
+   "wrong": [
+    "Sunday",
+    "Friday",
+    "Thursday"
+   ],
+   "song": "Waiting for Love",
+   "artist": "Avicii",
+   "year": 2015,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/69/ab/c069ab0f-1f89-8636-8579-2e5df6e62a68/mzaf_16059040705385155103.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-this-is-what",
+   "prompt": "Which singer went uncredited at first on Calvin Harris’s “This Is What You Came For”?",
+   "answer": "Rihanna",
+   "wrong": [
+    "Dua Lipa",
+    "Ellie Goulding",
+    "Sia"
+   ],
+   "song": "This Is What You Came For",
+   "artist": "Calvin Harris",
+   "year": 2016,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/b2/a0/22b2a00e-9734-1c46-855c-09470c9edc14/mzaf_14283555684840743291.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-clarity",
+   "prompt": "Zedd asks why you are his clarity, if their love is what?",
+   "answer": "Insanity",
+   "wrong": [
+    "Tragedy",
+    "A mistake",
+    "Already over"
+   ],
+   "song": "Clarity",
+   "artist": "Zedd",
+   "year": 2012,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/19/9d/3d199db0-f98a-65c9-f5b6-b04e845d50b6/mzaf_16026405419014533897.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-rather-be",
+   "prompt": "Clean Bandit’s 2014 number one says there is no place they would rather be than what?",
+   "answer": "With you",
+   "wrong": [
+    "Right here",
+    "At home",
+    "On the road"
+   ],
+   "song": "Rather Be",
+   "artist": "Clean Bandit",
+   "year": 2014,
+   "era": "10s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/24/52/6f245275-39f8-9db6-d83d-c35c5b7a938f/mzaf_8852741377634550874.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-faded",
+   "prompt": "Alan Walker’s 2015 hit searches for you in a place that is what?",
+   "answer": "Faded",
+   "wrong": [
+    "Empty",
+    "Burning",
+    "Silent"
+   ],
+   "song": "Faded",
+   "artist": "Alan Walker",
+   "year": 2015,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/18/d9/ab18d9e9-01f0-27ea-3a51-6e08585a0072/mzaf_14299744081264843911.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-dont-you-worry",
+   "prompt": "Swedish House Mafia’s farewell single reassures a child that heaven has what?",
+   "answer": "A plan for you",
+   "wrong": [
+    "A place for you",
+    "Room to spare",
+    "Your name on it"
+   ],
+   "song": "Don't You Worry Child",
+   "artist": "Swedish House Mafia",
+   "year": 2012,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/c2/a6/7cc2a6ed-f367-c83c-77c4-3be2ca451581/mzaf_8738525352989151305.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-happier-marsh",
+   "prompt": "Which band’s singer features on Marshmello’s “Happier”?",
+   "answer": "Bastille",
+   "wrong": [
+    "Imagine Dragons",
+    "OneRepublic",
+    "Coldplay"
+   ],
+   "song": "Happier",
+   "artist": "Marshmello",
+   "year": 2018,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/3f/e6/fb3fe69b-1f83-dae3-ad86-34b73a50e86c/mzaf_12086156071273718688.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-it-aint-me",
+   "prompt": "Kygo’s 2017 hit with Selena Gomez asks who will walk you through the dark — and answers what?",
+   "answer": "It ain’t me",
+   "wrong": [
+    "It’s you",
+    "Nobody will",
+    "I will"
+   ],
+   "song": "It Ain't Me",
+   "artist": "Kygo",
+   "year": 2017,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/29/d5/7929d5c5-1428-1322-f672-4882fc3987b7/mzaf_17488775720127027678.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-i-got-u",
+   "prompt": "Duke Dumont’s 2014 number one promises that when you need him, he what?",
+   "answer": "Got you",
+   "wrong": [
+    "Comes running",
+    "Will not move",
+    "Is already there"
+   ],
+   "song": "I Got U",
+   "artist": "Duke Dumont",
+   "year": 2014,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/cd/13/06cd132a-89de-d244-b566-3973ffea418a/mzaf_16379841811753883330.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-house-built-me",
+   "prompt": "Miranda Lambert asks to walk through the house that did what to her?",
+   "answer": "Built her",
+   "wrong": [
+    "Broke her",
+    "Raised her",
+    "Kept her"
+   ],
+   "song": "The House That Built Me",
+   "artist": "Miranda Lambert",
+   "year": 2010,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/8f/c2/2c8fc24a-6557-6271-ebb7-b0b111754363/mzaf_9365955747718078187.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-country-girl",
+   "prompt": "Luke Bryan asks a country girl to shake it for the birds, the bees and which creature in the creek?",
+   "answer": "The catfish",
+   "wrong": [
+    "The crickets",
+    "The cattle",
+    "The bullfrogs"
+   ],
+   "song": "Country Girl (Shake It for Me)",
+   "artist": "Luke Bryan",
+   "year": 2011,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/9d/f4/c89df4ca-36a7-ae78-b685-d2ad79cb5f49/mzaf_9766439164727040261.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-colder-weather",
+   "prompt": "In “Colder Weather,” she tells him he is a rambling man who will never do what?",
+   "answer": "Change",
+   "wrong": [
+    "Settle",
+    "Come home",
+    "Call again"
+   ],
+   "song": "Colder Weather",
+   "artist": "Zac Brown Band",
+   "year": 2010,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/25/74/412574cf-02bb-07ea-5a0d-e3f91d7c0748/mzaf_1513205104434721837.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-merry-go-round",
+   "prompt": "Kacey Musgraves sings that Mama is hooked on Mary Kay and Brother is hooked on what?",
+   "answer": "Mary Jane",
+   "wrong": [
+    "Mary Lou",
+    "The bottle",
+    "The television"
+   ],
+   "song": "Merry Go 'Round",
+   "artist": "Kacey Musgraves",
+   "year": 2012,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/b6/41/76b641c2-ab6f-4101-a4d6-d0339697ece2/mzaf_1417917798214629309.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-beautiful-crazy",
+   "prompt": "Luke Combs describes her as beautiful and what?",
+   "answer": "Crazy",
+   "wrong": [
+    "Wild",
+    "His",
+    "Trouble"
+   ],
+   "song": "Beautiful Crazy",
+   "artist": "Luke Combs",
+   "year": 2018,
+   "era": "10s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/2f/c2/3e2fc28c-a313-ee8f-9b68-1c6e4c676553/mzaf_5452548915421700395.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-tequila-dan-shay",
+   "prompt": "Dan + Shay say that tasting which drink brings her straight back?",
+   "answer": "Tequila",
+   "wrong": [
+    "Whiskey",
+    "Red wine",
+    "Cheap beer"
+   ],
+   "song": "Tequila",
+   "artist": "Dan + Shay",
+   "year": 2018,
+   "era": "10s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/58/7b/cb587b17-61bd-7f5d-77bb-f8298ea91fa1/mzaf_16782130668582876476.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-my-church",
+   "prompt": "Maren Morris’s 2016 debut treats driving with the radio turned up as what?",
+   "answer": "Her church",
+   "wrong": [
+    "Her therapy",
+    "Her escape",
+    "A kind of prayer"
+   ],
+   "song": "My Church",
+   "artist": "Maren Morris",
+   "year": 2016,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/de/b0/2edeb0e6-e850-47ae-87d4-26a06758a2ac/mzaf_6486309453392092489.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-break-up-with-him",
+   "prompt": "Old Dominion’s 2015 hit tells her to break up with him and then do what?",
+   "answer": "Get with him instead",
+   "wrong": [
+    "Call him later",
+    "Move on alone",
+    "Forget them both"
+   ],
+   "song": "Break Up with Him",
+   "artist": "Old Dominion",
+   "year": 2015,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/8e/71/2e8e71cb-f45f-b841-3efe-5a934b9ff533/mzaf_4591014445336485407.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-in-case-didnt-know",
+   "prompt": "Brett Young’s 2016 ballad says that, in case you did not know, he is crazy about what?",
+   "answer": "You",
+   "wrong": [
+    "Us",
+    "This",
+    "Her smile"
+   ],
+   "song": "In Case You Didn't Know",
+   "artist": "Brett Young",
+   "year": 2016,
+   "era": "10s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/5b/d0/fd5bd0db-9eb2-442a-0b13-2d6e4a3c2c76/mzaf_15259945495489333980.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-wanna-be-slave",
+   "prompt": "Måneskin’s 2021 track offers to be your what?",
+   "answer": "Slave",
+   "wrong": [
+    "Secret",
+    "Problem",
+    "Shadow"
+   ],
+   "song": "I WANNA BE YOUR SLAVE",
+   "artist": "Måneskin",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": null
+  },
+  {
+   "id": "cd-r-shame-shame",
+   "prompt": "Foo Fighters’ 2020 single repeats which one-word rebuke twice in its title?",
+   "answer": "Shame",
+   "wrong": [
+    "Blame",
+    "Waiting",
+    "Nothing"
+   ],
+   "song": "Shame Shame",
+   "artist": "Foo Fighters",
+   "year": 2020,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/b4/3f/a4b43f88-238a-fa2a-745a-b0d2b26f8be8/mzaf_3054895610990996692.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-shot-in-dark",
+   "prompt": "AC/DC’s 2020 comeback single is a shot in what?",
+   "answer": "The dark",
+   "wrong": [
+    "The arm",
+    "The heart",
+    "The night"
+   ],
+   "song": "Shot in the Dark",
+   "artist": "AC/DC",
+   "year": 2020,
+   "era": "20s",
+   "difficulty": "easy",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/b1/be/13b1befd-e4d0-5b9a-5ad9-aac91be1dd26/mzaf_6092735441137620934.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-heat-above",
+   "prompt": "Which band, forever compared to Led Zeppelin, released “Heat Above” in 2021?",
+   "answer": "Greta Van Fleet",
+   "wrong": [
+    "Rival Sons",
+    "The Struts",
+    "Dirty Honey"
+   ],
+   "song": "Heat Above",
+   "artist": "Greta Van Fleet",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/00/18/020018b3-03f1-34fc-81c6-bc54e106b8d2/mzaf_10039827265627774134.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-troubles-coming",
+   "prompt": "Royal Blood’s 2020 single warns that what is coming?",
+   "answer": "Trouble",
+   "wrong": [
+    "Winter",
+    "The end",
+    "Morning"
+   ],
+   "song": "Trouble's Coming",
+   "artist": "Royal Blood",
+   "year": 2020,
+   "era": "20s",
+   "difficulty": "easy",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/e6/f0/c8e6f09e-0b9a-dc68-a35f-fc864c0d3dca/mzaf_3992587231993656273.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-blackout-turnstile",
+   "prompt": "Which Baltimore hardcore band broke through with 2021’s “BLACKOUT”?",
+   "answer": "Turnstile",
+   "wrong": [
+    "Knocked Loose",
+    "Code Orange",
+    "Militarie Gun"
+   ],
+   "song": "BLACKOUT",
+   "artist": "Turnstile",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "hard",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/72/96/55729631-b8bb-9bb4-eed1-2ef01d77768d/mzaf_11256081667780001792.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-lux-aeterna",
+   "prompt": "Metallica’s 2022 single takes a Latin title meaning eternal what?",
+   "answer": "Light",
+   "wrong": [
+    "Night",
+    "Fire",
+    "Silence"
+   ],
+   "song": "Lux Æterna",
+   "artist": "Metallica",
+   "year": 2022,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/b3/77/86b3779a-7574-ad55-1759-6fdbdbd18b7b/mzaf_12160772979332886428.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-summoning",
+   "prompt": "Which masked British band broke through with 2023’s “The Summoning”?",
+   "answer": "Sleep Token",
+   "wrong": [
+    "Bad Omens",
+    "Spiritbox",
+    "Polyphia"
+   ],
+   "song": "The Summoning",
+   "artist": "Sleep Token",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "hard",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/8c/4c/418c4c89-6056-b5b4-caf8-d84bcda1e7e1/mzaf_398933378199833694.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-emptiness-machine",
+   "prompt": "Linkin Park’s 2024 comeback introduced which new co-vocalist?",
+   "answer": "Emily Armstrong",
+   "wrong": [
+    "Lzzy Hale",
+    "Maria Brink",
+    "Taylor Momsen"
+   ],
+   "song": "The Emptiness Machine",
+   "artist": "Linkin Park",
+   "year": 2024,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/a6/2e/00a62e99-9490-05bb-bf2b-d2e4a970cccf/mzaf_11652535840552440791.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-american-dream",
+   "prompt": "Green Day’s 2023 single says the American Dream is doing what?",
+   "answer": "Killing me",
+   "wrong": [
+    "Already over",
+    "All a lie",
+    "Up for sale"
+   ],
+   "song": "The American Dream Is Killing Me",
+   "artist": "Green Day",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": null
+  },
+  {
+   "id": "cd-r-this-is-why",
+   "prompt": "Paramore’s 2023 title track gives the reason for doing what?",
+   "answer": "Not leaving the house",
+   "wrong": [
+    "Breaking up",
+    "Starting again",
+    "Staying angry"
+   ],
+   "song": "This Is Why",
+   "artist": "Paramore",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/da/24/2dda24f0-d857-ec3a-bf9f-95ab460a912d/mzaf_14648604563983904871.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-mirrorball",
+   "prompt": "Arctic Monkeys’ 2022 single insists that there had better be a what?",
+   "answer": "Mirrorball",
+   "wrong": [
+    "Last dance",
+    "Good reason",
+    "Encore"
+   ],
+   "song": "There'd Better Be a Mirrorball",
+   "artist": "Arctic Monkeys",
+   "year": 2022,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/39/a7/a839a724-e8d8-3cac-1347-d524a7d46c7f/mzaf_17115094785134563408.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-kyoto",
+   "prompt": "Phoebe Bridgers’ 2020 single is named after which city?",
+   "answer": "Kyoto",
+   "wrong": [
+    "Tokyo",
+    "Osaka",
+    "Seoul"
+   ],
+   "song": "Kyoto",
+   "artist": "Phoebe Bridgers",
+   "year": 2020,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/c9/e7/63c9e7cb-bda6-c688-4e42-3c291142c4e6/mzaf_13471645985779711381.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-chaise-longue",
+   "prompt": "Wet Leg’s 2021 debut is named after which piece of furniture?",
+   "answer": "A chaise longue",
+   "wrong": [
+    "A davenport",
+    "An ottoman",
+    "A chesterfield"
+   ],
+   "song": "Chaise Longue",
+   "artist": "Wet Leg",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/d7/fb/7cd7fb76-1e06-a789-d660-0acdc0ebb7e4/mzaf_14092996379524574973.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-physical",
+   "prompt": "Dua Lipa’s 2020 single borrows which Olivia Newton-John title?",
+   "answer": "Physical",
+   "wrong": [
+    "Magic",
+    "Xanadu",
+    "Hopelessly Devoted"
+   ],
+   "song": "Physical",
+   "artist": "Dua Lipa",
+   "year": 2020,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/45/78/874578c1-d683-d1e6-00e4-08848279fa3a/mzaf_17519393520049027931.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-friday-riton",
+   "prompt": "Which day gives its name to the 2021 Riton and Nightcrawlers hit built on a 1990s house track?",
+   "answer": "Friday",
+   "wrong": [
+    "Saturday",
+    "Sunday",
+    "Monday"
+   ],
+   "song": "Friday",
+   "artist": "Riton & Nightcrawlers",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/84/55/588455f5-0e51-7e44-1edd-c3bb912075aa/mzaf_11305063938219909536.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-do-it-to-it",
+   "prompt": "Acraze’s 2021 breakout is built on which 2000s Cherish song?",
+   "answer": "Do It to It",
+   "wrong": [
+    "Unappreciated",
+    "Miss P.",
+    "Killa"
+   ],
+   "song": "Do It to It",
+   "artist": "Acraze",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "hard",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/5a/73/845a73bc-72ed-7d04-45ed-2cb3640c5176/mzaf_7222525151534462997.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-the-business",
+   "prompt": "Tiësto’s 2020 hit says it is time to get down to what?",
+   "answer": "Business",
+   "wrong": [
+    "Basics",
+    "The floor",
+    "It"
+   ],
+   "song": "The Business",
+   "artist": "Tiësto",
+   "year": 2020,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/ca/ca/1ecaca66-201b-eba5-bb0c-841255770bc6/mzaf_15243505698877449639.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-breaking-me",
+   "prompt": "Topic and A7S’s 2020 hit asks why you keep doing what?",
+   "answer": "Breaking him",
+   "wrong": [
+    "Calling him",
+    "Lying to him",
+    "Walking away"
+   ],
+   "song": "Breaking Me",
+   "artist": "Topic",
+   "year": 2020,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/98/51/1998518e-4d51-fe7e-6259-a29c66562b8a/mzaf_13039807513016356064.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-hypnotized",
+   "prompt": "Purple Disco Machine’s 2020 hit with Sophie and the Giants describes being what?",
+   "answer": "Hypnotized",
+   "wrong": [
+    "Paralysed",
+    "Mesmerised",
+    "Electrified"
+   ],
+   "song": "Hypnotized",
+   "artist": "Purple Disco Machine",
+   "year": 2020,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/fd/f0/0cfdf0c4-6133-3a68-4d9d-9285085c01f2/mzaf_11033803523750570351.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-break-my-soul",
+   "prompt": "Beyoncé’s 2022 house single declares that you will not do what to her soul?",
+   "answer": "Break it",
+   "wrong": [
+    "Buy it",
+    "Touch it",
+    "Own it"
+   ],
+   "song": "BREAK MY SOUL",
+   "artist": "Beyoncé",
+   "year": 2022,
+   "era": "20s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/60/b4/fa60b48b-5906-0a64-6853-92b5c648c953/mzaf_1241862116086704234.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-nanana",
+   "prompt": "Peggy Gou’s 2023 hit repeats which nonsense syllable?",
+   "answer": "Nanana",
+   "wrong": [
+    "Lalala",
+    "Dadada",
+    "Oooh-ooh"
+   ],
+   "song": "(It Goes Like) Nanana",
+   "artist": "Peggy Gou",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/e2/01/27e2014d-97a7-10db-5817-7dc62d921aca/mzaf_3911250850694510008.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-turn-on-lights",
+   "prompt": "Whose 2022 collaboration with Swedish House Mafia turned a Future vocal into a dance track?",
+   "answer": "Fred again..",
+   "wrong": [
+    "Four Tet",
+    "Skrillex",
+    "Jamie xx"
+   ],
+   "song": "Turn On the Lights again..",
+   "artist": "Fred again..",
+   "year": 2022,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/59/f4/da59f435-c5c6-a59a-fda4-6a91280ae78e/mzaf_11844129053502098178.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-remember-becky",
+   "prompt": "Becky Hill and David Guetta’s 2021 hit asks whether you do what?",
+   "answer": "Remember",
+   "wrong": [
+    "Regret it",
+    "Still care",
+    "Miss it"
+   ],
+   "song": "Remember",
+   "artist": "Becky Hill & David Guetta",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/9b/8c/569b8c9e-d9cd-094f-cdfb-77c3de62cee8/mzaf_11999897808980542285.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-moth-to-flame",
+   "prompt": "Swedish House Mafia and The Weeknd compare the pull to a moth drawn to what?",
+   "answer": "A flame",
+   "wrong": [
+    "A light",
+    "The dark",
+    "A window"
+   ],
+   "song": "Moth to a Flame",
+   "artist": "Swedish House Mafia & The Weeknd",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/99/be/6c99be24-7f24-de03-7647-3ff9581dfc86/mzaf_9493434511982786814.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-von-dutch",
+   "prompt": "Charli XCX’s 2024 single is named after which early-2000s trucker-cap brand?",
+   "answer": "Von Dutch",
+   "wrong": [
+    "Ed Hardy",
+    "Juicy Couture",
+    "Baby Phat"
+   ],
+   "song": "Von Dutch",
+   "artist": "Charli XCX",
+   "year": 2024,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": null
+  },
+  {
+   "id": "cd-d-out-out",
+   "prompt": "Joel Corry and Jax Jones’s 2021 hit features Charli XCX and which rapper?",
+   "answer": "Saweetie",
+   "wrong": [
+    "Megan Thee Stallion",
+    "Doja Cat",
+    "Latto"
+   ],
+   "song": "OUT OUT",
+   "artist": "Joel Corry & Jax Jones",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/fe/2a/e1fe2aa6-91ae-34b8-5760-c94d358cbdae/mzaf_14620480313523314365.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-wasted-on-you",
+   "prompt": "Morgan Wallen’s 2021 hit says all that whiskey and all that time were what?",
+   "answer": "Wasted on you",
+   "wrong": [
+    "Worth it",
+    "For nothing",
+    "A mistake"
+   ],
+   "song": "Wasted on You",
+   "artist": "Morgan Wallen",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/4b/26/184b2625-2be8-e79a-035f-d10ecec1f657/mzaf_9980193967122904947.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-forever-after-all",
+   "prompt": "Luke Combs’s 2020 hit compares a good dog and a cold beer to the chance of what?",
+   "answer": "Forever after all",
+   "wrong": [
+    "Getting it right",
+    "A second chance",
+    "Something better"
+   ],
+   "song": "Forever After All",
+   "artist": "Luke Combs",
+   "year": 2020,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/d0/35/d0d03550-65ea-45d2-1be6-faf214ddc92d/mzaf_9639560876099986601.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-remember-everything",
+   "prompt": "Which singer duets with Zach Bryan on 2023’s “I Remember Everything”?",
+   "answer": "Kacey Musgraves",
+   "wrong": [
+    "Maren Morris",
+    "Lainey Wilson",
+    "Miranda Lambert"
+   ],
+   "song": "I Remember Everything",
+   "artist": "Zach Bryan",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/45/a6/6345a6ae-7bbf-3d4f-c221-6795462e41e6/mzaf_15573528478892003939.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-son-of-sinner",
+   "prompt": "Jelly Roll’s 2022 breakthrough calls himself the son of a what?",
+   "answer": "Sinner",
+   "wrong": [
+    "Preacher",
+    "Gambler",
+    "Soldier"
+   ],
+   "song": "Son of a Sinner",
+   "artist": "Jelly Roll",
+   "year": 2022,
+   "era": "20s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/83/ae/7b83aebb-b1e3-b28d-99e4-41708343afc4/mzaf_726982155377460951.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-rock-hard-place",
+   "prompt": "Bailey Zimmerman’s 2022 hit says the marriage is stuck between a rock and what?",
+   "answer": "A hard place",
+   "wrong": [
+    "A closed door",
+    "The highway",
+    "A cold bed"
+   ],
+   "song": "Rock and a Hard Place",
+   "artist": "Bailey Zimmerman",
+   "year": 2022,
+   "era": "20s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/c7/be/7bc7be45-0ba4-c7bf-c781-c6878bb41ad0/mzaf_1908642675644291661.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-til-you-cant",
+   "prompt": "Cody Johnson’s 2021 hit urges you to do a thing while you can, because one day you what?",
+   "answer": "Can’t",
+   "wrong": [
+    "Will not want to",
+    "Forget how",
+    "Run out of road"
+   ],
+   "song": "'Til You Can't",
+   "artist": "Cody Johnson",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/59/2a/4f592a12-c7ad-63a1-d180-eba9494a2a19/mzaf_16859784372588566812.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-fancy-like",
+   "prompt": "Walker Hayes’s 2021 viral hit says they get fancy at which restaurant chain?",
+   "answer": "Applebee’s",
+   "wrong": [
+    "Olive Garden",
+    "Chili’s",
+    "Cracker Barrel"
+   ],
+   "song": "Fancy Like",
+   "artist": "Walker Hayes",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/ba/7f/b0ba7f67-0a0c-9559-b921-d1d8b6f61189/mzaf_14690450010948312920.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-peek-a-boo",
+   "prompt": "Which Siouxsie and the Banshees single from 1988 is named after a children’s game?",
+   "answer": "Peek-a-Boo",
+   "wrong": [
+    "Hide and Seek",
+    "Kiss Chase",
+    "Blind Man’s Buff"
+   ],
+   "song": "Peek-a-Boo",
+   "artist": "Siouxsie and the Banshees",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "hard",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/97/7a/63977a39-3a03-b8e8-6bb1-d3a680a60ede/mzaf_12715914238587821187.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-so-alive",
+   "prompt": "Love and Rockets’ 1989 hit says he does not know what it is, but she makes him feel so what?",
+   "answer": "Alive",
+   "wrong": [
+    "Strange",
+    "Young",
+    "Lost"
+   ],
+   "song": "So Alive",
+   "artist": "Love and Rockets",
+   "year": 1989,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/38/c3/9e38c37e-9709-56b9-313b-45894845bbda/mzaf_11413186855545141596.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-just-like-honey",
+   "prompt": "The Jesus and Mary Chain’s 1985 single, which closes Lost in Translation, compares her to what?",
+   "answer": "Honey",
+   "wrong": [
+    "Sugar",
+    "Velvet",
+    "Smoke"
+   ],
+   "song": "Just Like Honey",
+   "artist": "The Jesus and Mary Chain",
+   "year": 1985,
+   "era": "80s",
+   "difficulty": "hard",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/2d/eb/892deb19-2c21-713c-587a-cfe4cb274aec/mzaf_7221212972122186571.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-me-myself-i",
+   "prompt": "De La Soul’s 1989 hit insists the only person they need to be is who?",
+   "answer": "Me, myself and I",
+   "wrong": [
+    "Nobody else",
+    "The real one",
+    "Somebody new"
+   ],
+   "song": "Me Myself and I",
+   "artist": "De La Soul",
+   "year": 1989,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/f9/b1/59f9b16e-e931-2b25-267f-a8dfd7581fc9/mzaf_12900603430412658280.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-express-yourself",
+   "prompt": "N.W.A’s 1988 single, notable for containing no profanity at all, tells you to do what?",
+   "answer": "Express yourself",
+   "wrong": [
+    "Speak your mind",
+    "Say it loud",
+    "Stand your ground"
+   ],
+   "song": "Express Yourself",
+   "artist": "N.W.A",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/ce/ef/acceefa2-ed5d-0571-72e1-720aed77da9a/mzaf_5609410482279190006.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-looking-new-love",
+   "prompt": "Jody Watley’s 1987 debut dismisses an ex with which two-word kiss-off?",
+   "answer": "Hasta la vista",
+   "wrong": [
+    "Adios amigo",
+    "So long, sucker",
+    "Don’t call me"
+   ],
+   "song": "Looking for a New Love",
+   "artist": "Jody Watley",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "hard",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/bd/f1/0fbdf118-77c0-be43-764f-6a972c7272d4/mzaf_4179427189934047200.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-head-to-toe",
+   "prompt": "Lisa Lisa and Cult Jam’s 1987 number one says she is in love from where to where?",
+   "answer": "Head to toe",
+   "wrong": [
+    "Dusk to dawn",
+    "Here to there",
+    "Top to bottom"
+   ],
+   "song": "Head to Toe",
+   "artist": "Lisa Lisa and Cult Jam",
+   "year": 1987,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/dc/a5/86dca5ab-3911-135a-0e70-27c317f3ce52/mzaf_7276715033212246736.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-gone-country",
+   "prompt": "Alan Jackson’s 1994 hit describes performers from other genres suddenly going what?",
+   "answer": "Country",
+   "wrong": [
+    "Broke",
+    "Solo",
+    "Quiet"
+   ],
+   "song": "Gone Country",
+   "artist": "Alan Jackson",
+   "year": 1994,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/5a/e2/105ae2a4-1161-b5a8-b8c8-96f42e819c8c/mzaf_5145514548616522767.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-i-swear",
+   "prompt": "John Michael Montgomery swears by the moon and the stars in the sky that he will do what?",
+   "answer": "Be there",
+   "wrong": [
+    "Never leave",
+    "Love her forever",
+    "Come home"
+   ],
+   "song": "I Swear",
+   "artist": "John Michael Montgomery",
+   "year": 1993,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/9c/a8/399ca896-7656-849e-8ef9-8e94056e9e43/mzaf_10314927989625158094.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-amazed",
+   "prompt": "Lonestar’s 1999 crossover says that every time he looks at her, he is what?",
+   "answer": "Amazed",
+   "wrong": [
+    "Undone",
+    "Lost",
+    "Home"
+   ],
+   "song": "Amazed",
+   "artist": "Lonestar",
+   "year": 1999,
+   "era": "90s",
+   "difficulty": "easy",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/89/3a/f2893ab2-4ad4-e99a-e680-adcb44bbb35c/mzaf_6992577157085897972.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-no-limit",
+   "prompt": "Which Dutch-Belgian duo insisted in 1993 that there was no limit?",
+   "answer": "2 Unlimited",
+   "wrong": [
+    "Technotronic",
+    "Snap!",
+    "2 Brothers on the 4th Floor"
+   ],
+   "song": "No Limit",
+   "artist": "2 Unlimited",
+   "year": 1993,
+   "era": "90s",
+   "difficulty": "easy",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/f7/5f/90f75f7b-1c8d-3b7f-b538-a9c3245a7398/mzaf_18045952777873120519.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-mr-vain",
+   "prompt": "Culture Beat’s 1993 number one is named after a man with which failing?",
+   "answer": "Vanity",
+   "wrong": [
+    "Greed",
+    "Cowardice",
+    "Jealousy"
+   ],
+   "song": "Mr. Vain",
+   "artist": "Culture Beat",
+   "year": 1993,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/45/66/a9456645-8db6-81d1-4eb3-bbd68018d258/mzaf_16304234407853947250.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-hip-hop-hooray",
+   "prompt": "Naughty by Nature’s 1993 hit pairs “hip hop” with which cheer?",
+   "answer": "Hooray",
+   "wrong": [
+    "Hoorah",
+    "Hallelujah",
+    "All day"
+   ],
+   "song": "Hip Hop Hooray",
+   "artist": "Naughty by Nature",
+   "year": 1993,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/f8/53/47f853fa-c411-8d8c-87c5-911916118e9c/mzaf_2779878926236897517.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-your-man",
+   "prompt": "Josh Turner’s 2005 hit asks her to lock the door and turn the lights down low, so he can be what?",
+   "answer": "Her man",
+   "wrong": [
+    "Close to her",
+    "Alone with her",
+    "The only one"
+   ],
+   "song": "Your Man",
+   "artist": "Josh Turner",
+   "year": 2005,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/e2/fe/16e2fec7-4b8d-0a29-a8ba-e2bfb4856e3a/mzaf_9749203563275592108.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-c-gunpowder-lead",
+   "prompt": "Miranda Lambert’s 2007 single says she is going home to load what?",
+   "answer": "Her shotgun",
+   "wrong": [
+    "The truck",
+    "The dishwasher",
+    "Her suitcase"
+   ],
+   "song": "Gunpowder & Lead",
+   "artist": "Miranda Lambert",
+   "year": 2007,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/02/09/ed0209d6-519e-aa83-8203-8d0ddd2ef205/mzaf_7155730839813746170.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-heaven-sammy",
+   "prompt": "DJ Sammy’s 2002 dance cover of a Bryan Adams ballad takes which one-word title?",
+   "answer": "Heaven",
+   "wrong": [
+    "Angel",
+    "Forever",
+    "Paradise"
+   ],
+   "song": "Heaven",
+   "artist": "DJ Sammy",
+   "year": 2002,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/5a/2e/075a2e98-8eff-da28-ee7c-2e7321b1065f/mzaf_5524670371023674355.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-castles-in-sky",
+   "prompt": "Ian Van Dahl’s 2000 trance hit builds castles where?",
+   "answer": "In the sky",
+   "wrong": [
+    "On sand",
+    "In the air",
+    "Out of glass"
+   ],
+   "song": "Castles in the Sky",
+   "artist": "Ian Van Dahl",
+   "year": 2000,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/59/c7/1959c7ee-0ffa-f03a-bb2a-3dd204af6a54/mzaf_16635192052208115631.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-my-my-my",
+   "prompt": "Armand Van Helden’s 2004 hit repeats which three-word exclamation?",
+   "answer": "My my my",
+   "wrong": [
+    "Oh oh oh",
+    "Go go go",
+    "Now now now"
+   ],
+   "song": "My My My",
+   "artist": "Armand Van Helden",
+   "year": 2004,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/5f/b6/f45fb64d-538c-b74b-b228-e9974d773884/mzaf_16642130206938343619.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-team-lorde",
+   "prompt": "Lorde’s 2013 single says we live in cities you will never see on what?",
+   "answer": "Screen",
+   "wrong": [
+    "A map",
+    "Postcards",
+    "The news"
+   ],
+   "song": "Team",
+   "artist": "Lorde",
+   "year": 2013,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/c2/46/74c24675-7cdd-d09e-b39c-223a2881686d/mzaf_13266583961202843842.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-black-summer",
+   "prompt": "Which band returned with guitarist John Frusciante for 2022’s “Black Summer”?",
+   "answer": "Red Hot Chili Peppers",
+   "wrong": [
+    "Pearl Jam",
+    "Foo Fighters",
+    "Incubus"
+   ],
+   "song": "Black Summer",
+   "artist": "Red Hot Chili Peppers",
+   "year": 2022,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/37/03/703703b4-49ae-395b-f351-5d40882d1c8c/mzaf_2012844397394830132.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-nothing-matters",
+   "prompt": "Which London band’s debut single “Nothing Matters” arrived in 2023?",
+   "answer": "The Last Dinner Party",
+   "wrong": [
+    "Wet Leg",
+    "Wolf Alice",
+    "Dry Cleaning"
+   ],
+   "song": "Nothing Matters",
+   "artist": "The Last Dinner Party",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "hard",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/ef/b3/81efb3ef-f0a3-5b9b-70ea-c28fe2f1a5bf/mzaf_6235088223664714645.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-lost-in-yesterday",
+   "prompt": "Tame Impala’s 2020 single says that if it calls you, you will be lost where?",
+   "answer": "In yesterday",
+   "wrong": [
+    "In the moment",
+    "On the way",
+    "To the world"
+   ],
+   "song": "Lost in Yesterday",
+   "artist": "Tame Impala",
+   "year": 2020,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/79/40/34794034-6f06-1e3b-d7e4-fdffed149340/mzaf_7420643418625855928.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-glue-song",
+   "prompt": "beabadoobee’s 2023 single says she is stuck to you like what?",
+   "answer": "Glue",
+   "wrong": [
+    "Tape",
+    "A shadow",
+    "A bad habit"
+   ],
+   "song": "Glue Song",
+   "artist": "beabadoobee",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/6f/60/f96f6026-4134-b49b-234b-275b8ff5b6c9/mzaf_17653663805376085940.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-potion",
+   "prompt": "Calvin Harris’s 2022 track with Dua Lipa and Young Thug compares her to what?",
+   "answer": "A potion",
+   "wrong": [
+    "A fever",
+    "A spell",
+    "Pure gold"
+   ],
+   "song": "Potion",
+   "artist": "Calvin Harris",
+   "year": 2022,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/f2/fb/e3f2fb8f-e3cf-396d-261c-7763421cbc5b/mzaf_4222087321385191467.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-like-that",
+   "prompt": "Whose guest verse on Future and Metro Boomin’s 2024 “Like That” reignited a famous feud?",
+   "answer": "Kendrick Lamar",
+   "wrong": [
+    "J. Cole",
+    "Drake",
+    "Rick Ross"
+   ],
+   "song": "Like That",
+   "artist": "Future & Metro Boomin",
+   "year": 2024,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/a1/62/f3a16204-9799-d6a6-1aa4-96ee3502471c/mzaf_13967808582282742708.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-savage",
+   "prompt": "Megan Thee Stallion describes herself as classy, bougie and what?",
+   "answer": "Ratchet",
+   "wrong": [
+    "Flawless",
+    "Reckless",
+    "Restless"
+   ],
+   "song": "Savage",
+   "artist": "Megan Thee Stallion",
+   "year": 2020,
+   "era": "20s",
+   "difficulty": "easy",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/8d/0f/f68d0fbe-0943-7ac0-e43c-1f39f1b0b286/mzaf_3593784148630317126.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-the-show-fresh",
+   "prompt": "Doug E. Fresh’s 1985 single is credited with popularising which vocal technique?",
+   "answer": "Beatboxing",
+   "wrong": [
+    "Scratching",
+    "Scatting",
+    "Toasting"
+   ],
+   "song": "The Show",
+   "artist": "Doug E. Fresh and the Get Fresh Crew",
+   "year": 1985,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/7f/fd/fb7ffd4e-c69e-003e-9aaf-19e396d134c8/mzaf_11119585435792312430.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-h-woo-hah",
+   "prompt": "Busta Rhymes’s 1996 breakout claims to have got you all in what?",
+   "answer": "Check",
+   "wrong": [
+    "Line",
+    "Trouble",
+    "Order"
+   ],
+   "song": "Woo Hah!! Got You All in Check",
+   "artist": "Busta Rhymes",
+   "year": 1996,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/42/5f/6f425fa2-fab9-776a-3f0a-427b06606d5e/mzaf_17819087156561651311.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-d-whatever-kygo",
+   "prompt": "Kygo’s 2024 hit with Ava Max is built on which Shania Twain song?",
+   "answer": "That Don’t Impress Me Much",
+   "wrong": [
+    "Man! I Feel Like a Woman",
+    "You’re Still the One",
+    "Any Man of Mine"
+   ],
+   "song": "Whatever",
+   "artist": "Kygo & Ava Max",
+   "year": 2024,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/bd/15/74bd15c5-aca1-ce7d-7e77-87a017c08be4/mzaf_13302091439089206588.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-r-come-closer",
+   "prompt": "Cage the Elephant’s 2013 single asks you to come a little what?",
+   "answer": "Closer",
+   "wrong": [
+    "Nearer",
+    "Lower",
+    "Quieter"
+   ],
+   "song": "Come a Little Closer",
+   "artist": "Cage the Elephant",
+   "year": 2013,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/01/65/f6016519-fec2-b555-f0aa-e2a4129f3ebe/mzaf_12333489294508430440.plus.aac.p.m4a"
+  },
+  {
+   "id": "cd-a-starburster",
+   "prompt": "Which Dublin band released “Starburster” in 2024?",
+   "answer": "Fontaines D.C.",
+   "wrong": [
+    "The Murder Capital",
+    "Inhaler",
+    "Pillow Queens"
+   ],
+   "song": "Starburster",
+   "artist": "Fontaines D.C.",
+   "year": 2024,
+   "era": "20s",
+   "difficulty": "hard",
+   "genre": "alt",
+   "preview": null
   }
  ]
 }
