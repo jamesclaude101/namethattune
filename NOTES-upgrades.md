@@ -221,3 +221,66 @@ why the empty half of the TV went unnoticed for a week.
 It now measures the document, uses the app's real class names, covers all
 six host screens, and reports what fraction of the screen each one fills —
 the number that would have caught the whole thing immediately.
+
+---
+
+## Round five — filling the thin cells, and two more dealer bugs
+
+Picking one era **and** one genre used to run the bank dry: '20s rock was
+seven songs, '80s alternative five. The dealer coped by widening, but "'80s
+country" quietly becoming an '80s pop round is not what was asked for.
+
+150 new questions across the 18 thinnest cells, so all 30 now hold at least
+20. Bank v9 → v10, 690 → 840 questions.
+
+| genre | added | genre | added |
+|---|---|---|---|
+| country | +47 | alt | +23 |
+| dance | +46 | rock | +18 |
+| hiphop | +15 | | |
+
+Three rounds of ten in **every** era-and-genre cell, ten runs each: no song
+repeats anywhere, no short rounds. Eight rounds of ordinary play: none either.
+
+### Two more ways the dealer was repeating songs
+
+**The song key was comparing spellings, not songs.** "Umbrella" by "Rihanna"
+and by "Rihanna ft. Jay-Z" were two different songs to it, as were "I Wanna
+Dance with Somebody" with and without its "(Who Loves Me)", and "Texas Hold
+'Em" either side of its apostrophe. **23 such pairs** were in the bank, each
+able to put the same song in a round twice and give away its own answer. The
+key now drops bracketed text and keeps only the primary artist. Every group
+it merges was checked across all 840: each really is one song.
+
+**Widening counted questions when it should have counted songs.** '90s
+alternative is 22 questions over 18 songs — after one round twelve questions
+remain but only eight songs. "Plenty left," said the old count, and the next
+round repeated two of them.
+
+### What checking the new questions caught
+
+Writing 150 questions produced mistakes worth catching before they shipped:
+
+- **28 songs were already in the bank** under another genre, caught only
+  because the check compared songs rather than ids.
+- **Five more** surfaced only once the comparison ignored featured artists —
+  "Walk This Way" was filed to "Run-DMC & Aerosmith", so my "Run-DMC" version
+  looked new.
+- **Regard's "Ride It" is a 2019 record** and had no business in a '20s cell.
+- **"Moody" was a wrong answer** to a Megan Thee Stallion question — she sings
+  it two lines after the right one.
+- **Three questions contained their own answers**, including a 2 Unlimited
+  question whose answer was "Limit".
+
+### Clips
+
+823 of 840 now play one, up from 666 of 690 — the lookup also filled twelve
+gaps in the older questions. Two matches were thrown out on inspection: a
+Rage Against the Machine **tribute act** called "Rage Against Power Machines",
+and a "You Oughta Know" by someone who is not Alanis Morissette. Both got in
+through the same hole — the loose matcher compared artist *prefixes*, and an
+artist written in non-Latin characters squashed to an empty string, which is
+a prefix of everything. 25 clips sampled at random all play.
+
+> A clip of the wrong song is worse than silence, so a doubtful match stores
+> nothing. The same goes for the matcher that decides it.
