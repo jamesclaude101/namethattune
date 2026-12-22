@@ -284,3 +284,29 @@ a prefix of everything. 25 clips sampled at random all play.
 
 > A clip of the wrong song is worse than silence, so a doubtful match stores
 > nothing. The same goes for the matcher that decides it.
+
+### Filled, and then actually filled
+
+The first 150 got every cell to around 20 *questions*, and three rounds of
+ten ran clean everywhere. But a round can be **twenty** questions, and at that
+length 14 of the 30 cells still had to widen — because what a round draws on
+is distinct **songs**, and 20 questions is only 16 to 19 songs once a cell has
+two questions on anything.
+
+31 more songs fixed that. Every cell now holds at least 20:
+
+| | 80s | 90s | 00s | 10s | 20s |
+|---|---|---|---|---|---|
+| pop | 38 | 37 | 41 | 52 | 57 |
+| rock | 43 | 28 | 20 | 20 | 20 |
+| hiphop | 20 | 20 | 23 | 23 | 20 |
+| alt | 20 | 20 | 21 | 20 | 20 |
+| dance | 20 | 20 | 20 | 20 | 20 |
+| country | 20 | 20 | 20 | 20 | 20 |
+
+Rounds of 5, 10, 15 **and 20** now stay inside their chosen era and genre in
+all 30 cells. Bank v11, 871 questions, 762 distinct songs.
+
+Ten of the first 31 had to be swapped: the song was already in the bank under
+another genre. A song lives in exactly one cell, so a thin cell cannot be
+filled with one the bank already has — it needs songs it has never seen.

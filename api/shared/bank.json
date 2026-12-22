@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "note": "Source of truth for questions. 'answer' is the correct choice; 'wrong' holds the three distractors. Choice order is shuffled per room on the server, so order here never matters. Questions paraphrase lyrics rather than quoting them.",
  "questions": [
   {
@@ -1734,7 +1734,7 @@
    "era": "90s",
    "difficulty": "medium",
    "genre": "rock",
-   "preview": null
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/a5/cb/c6a5cbe1-ad0a-cbb3-60ba-94b47633264d/mzaf_13017983252857576451.plus.aac.p.m4a"
   },
   {
    "id": "mr-jones",
@@ -14281,6 +14281,533 @@
    "difficulty": "hard",
    "genre": "alt",
    "preview": null
+  },
+  {
+   "id": "cf-r-my-girl-jet",
+   "prompt": "Which Australian band built a 2003 hit on a stomping bassline and a question about whether she would be his girl?",
+   "answer": "Jet",
+   "wrong": [
+    "The Vines",
+    "Wolfmother",
+    "Silverchair"
+   ],
+   "song": "Are You Gonna Be My Girl",
+   "artist": "Jet",
+   "year": 2003,
+   "era": "00s",
+   "difficulty": "easy",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/05/68/a30568bc-12a6-40be-d9e3-a38d67a57406/mzaf_7011945816603607065.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-r-aint-it-fun",
+   "prompt": "Which 2013 Paramore single tells someone they will have to manage outside their own little world?",
+   "answer": "Ain't It Fun",
+   "wrong": [
+    "Still Into You",
+    "Hard Times",
+    "Decode"
+   ],
+   "song": "Ain't It Fun",
+   "artist": "Paramore",
+   "year": 2013,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/32/af/7032af75-739e-92a0-06d2-57cfe24b764f/mzaf_13313070376586254935.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-r-r-u-mine",
+   "prompt": "Which Arctic Monkeys single opens on a drum stomp and a question about whether she belongs to him?",
+   "answer": "R U Mine?",
+   "wrong": [
+    "Do I Wanna Know?",
+    "Arabella",
+    "Snap Out of It"
+   ],
+   "song": "R U Mine?",
+   "artist": "Arctic Monkeys",
+   "year": 2013,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/a7/cd/8ba7cd05-803c-83af-ad6d-9013fb5be098/mzaf_16975583515541474606.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-r-uma-thurman",
+   "prompt": "Which Fall Out Boy single is built on the surf-rock theme from The Munsters?",
+   "answer": "Uma Thurman",
+   "wrong": [
+    "Centuries",
+    "Irresistible",
+    "The Phoenix"
+   ],
+   "song": "Uma Thurman",
+   "artist": "Fall Out Boy",
+   "year": 2015,
+   "era": "10s",
+   "difficulty": "hard",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/ca/68/c0ca6832-cc5f-093c-0a56-45d3120f9e28/mzaf_4937252664108737657.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-r-dark-necessities",
+   "prompt": "Which 2016 Red Hot Chili Peppers single opens on a lone piano figure before the bass walks in?",
+   "answer": "Dark Necessities",
+   "wrong": [
+    "Go Robot",
+    "Sick Love",
+    "Can't Stop"
+   ],
+   "song": "Dark Necessities",
+   "artist": "Red Hot Chili Peppers",
+   "year": 2016,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/b9/bf/c2b9bfe5-440c-48cf-4b9e-7921c1768e66/mzaf_14394701260435106542.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-h-hypnotize",
+   "prompt": "Which Notorious B.I.G. single, out weeks before his death, is built on Herb Alpert's Rise?",
+   "answer": "Hypnotize",
+   "wrong": [
+    "Big Poppa",
+    "One More Chance",
+    "Warning"
+   ],
+   "song": "Hypnotize",
+   "artist": "The Notorious B.I.G.",
+   "year": 1997,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/ed/2d/82ed2d5c-e269-a2f8-4074-bfd671230912/mzaf_14060270109158674573.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-h-shoop",
+   "prompt": "Which 1993 Salt-N-Pepa single has the group sizing up a man as he walks past?",
+   "answer": "Shoop",
+   "wrong": [
+    "Push It",
+    "Whatta Man",
+    "None of Your Business"
+   ],
+   "song": "Shoop",
+   "artist": "Salt-N-Pepa",
+   "year": 1993,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/a9/d4/07a9d4e8-e19c-b8b4-a8cd-6432dc02012f/mzaf_4167754591619843725.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-h-rich-flex",
+   "prompt": "Which track opens the 2022 Drake and 21 Savage joint album by asking 21 to do something for him?",
+   "answer": "Rich Flex",
+   "wrong": [
+    "Spin Bout U",
+    "Circo Loco",
+    "Jimmy Cooks"
+   ],
+   "song": "Rich Flex",
+   "artist": "Drake & 21 Savage",
+   "year": 2022,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/85/19/5d851900-855b-2ddd-7579-d2261f312201/mzaf_8425567731498196475.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-a-budapest",
+   "prompt": "Which George Ezra single lists everything he would give away, beginning with a house in Hungary?",
+   "answer": "Budapest",
+   "wrong": [
+    "Shotgun",
+    "Blame It on Me",
+    "Paradise"
+   ],
+   "song": "Budapest",
+   "artist": "George Ezra",
+   "year": 2014,
+   "era": "10s",
+   "difficulty": "easy",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/b5/95/30b595d4-f469-ce5e-8ea2-4e87101d106b/mzaf_9683876537324989197.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-a-cough-syrup",
+   "prompt": "Which Young the Giant song asks for a remedy to get through one more dark day?",
+   "answer": "Cough Syrup",
+   "wrong": [
+    "My Body",
+    "Apartment",
+    "Silvertongue"
+   ],
+   "song": "Cough Syrup",
+   "artist": "Young the Giant",
+   "year": 2011,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/65/a8/6365a857-d243-dd7c-bf0f-7f5342aa0ce7/mzaf_6934020868745562060.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-a-safe-and-sound",
+   "prompt": "Which Capital Cities single rides a trumpet hook and a promise to stay even if the sky comes down?",
+   "answer": "Safe and Sound",
+   "wrong": [
+    "Kangaroo Court",
+    "Farrah Fawcett Hair",
+    "One Minute More"
+   ],
+   "song": "Safe and Sound",
+   "artist": "Capital Cities",
+   "year": 2013,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/13/67/1d1367e8-394c-ef92-9237-c4175ba038c1/mzaf_12971151638979749050.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-a-dial-drunk",
+   "prompt": "Which Noah Kahan song has him pulled over at the roadside and refusing to hang up?",
+   "answer": "Dial Drunk",
+   "wrong": [
+    "Stick Season",
+    "Northern Attitude",
+    "She Calls Me Back"
+   ],
+   "song": "Dial Drunk",
+   "artist": "Noah Kahan",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/f5/7a/cbf57ad3-1832-3778-7cd7-e8399ede8e2c/mzaf_11826080457791986411.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-a-silk-chiffon",
+   "prompt": "Which MUNA single, with Phoebe Bridgers guesting, is a sunlit song about how soft life can feel?",
+   "answer": "Silk Chiffon",
+   "wrong": [
+    "Anything But Me",
+    "Kind of Girl",
+    "Number One Fan"
+   ],
+   "song": "Silk Chiffon",
+   "artist": "MUNA",
+   "year": 2021,
+   "era": "20s",
+   "difficulty": "hard",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/dc/a2/dedca226-5c2c-7767-6d14-a1fc0b133d65/mzaf_3625606279159258339.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-a-chihiro",
+   "prompt": "Which Billie Eilish track takes its name from the heroine of a Studio Ghibli film?",
+   "answer": "Chihiro",
+   "wrong": [
+    "Lunch",
+    "The Greatest",
+    "Wildflower"
+   ],
+   "song": "Chihiro",
+   "artist": "Billie Eilish",
+   "year": 2024,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/41/6b/30416b6a-a895-a8e5-0b92-6206fff0bb0a/mzaf_12575392156288065852.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-d-setting-sun",
+   "prompt": "Which Chemical Brothers single has Noel Gallagher singing through a wall of distortion?",
+   "answer": "Setting Sun",
+   "wrong": [
+    "Block Rockin' Beats",
+    "Hey Boy Hey Girl",
+    "Let Forever Be"
+   ],
+   "song": "Setting Sun",
+   "artist": "The Chemical Brothers",
+   "year": 1996,
+   "era": "90s",
+   "difficulty": "hard",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/93/f2/7093f2bb-d202-fe78-44f9-c47cb358b636/mzaf_9322225153294587540.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-d-right-here",
+   "prompt": "Which Fatboy Slim single came with a video running evolution from a single cell to a modern human?",
+   "answer": "Right Here, Right Now",
+   "wrong": [
+    "Praise You",
+    "The Rockafeller Skank",
+    "Gangster Trippin"
+   ],
+   "song": "Right Here, Right Now",
+   "artist": "Fatboy Slim",
+   "year": 1999,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/35/5c/e0355cb5-f29e-0904-9713-0b330a6ceab5/mzaf_9004063799453027448.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-d-animals-garrix",
+   "prompt": "Which track topped charts in 2013 and was made by a Dutch producer who was still seventeen?",
+   "answer": "Animals",
+   "wrong": [
+    "Tremor",
+    "Scared to Be Lonely",
+    "In the Name of Love"
+   ],
+   "song": "Animals",
+   "artist": "Martin Garrix",
+   "year": 2013,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/ca/53/8fca53bf-328f-4006-fb9c-eef2feee7790/mzaf_17242236602085711440.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-d-summer-harris",
+   "prompt": "Which 2014 Calvin Harris single remembers a romance that started when the weather turned?",
+   "answer": "Summer",
+   "wrong": [
+    "Feel So Close",
+    "Blame",
+    "How Deep Is Your Love"
+   ],
+   "song": "Summer",
+   "artist": "Calvin Harris",
+   "year": 2014,
+   "era": "10s",
+   "difficulty": "medium",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/32/f1/c332f138-aa3c-52b8-c414-e85111b58bf5/mzaf_12226515580236242706.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-c-burn-it-down",
+   "prompt": "Which Parker McCollum single would rather see the whole place go up than be left standing?",
+   "answer": "Burn It Down",
+   "wrong": [
+    "Pretty Heart",
+    "To Be Loved by You",
+    "Handle on You"
+   ],
+   "song": "Burn It Down",
+   "artist": "Parker McCollum",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "hard",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/9a/c7/d49ac7ec-1925-4599-41ec-d005a9c2c614/mzaf_13451928870617263024.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-c-memory-lane",
+   "prompt": "Which Old Dominion single turns a street name into somewhere he keeps driving back to?",
+   "answer": "Memory Lane",
+   "wrong": [
+    "One Man Band",
+    "Written in the Sand",
+    "No Such Thing as a Broken Heart"
+   ],
+   "song": "Memory Lane",
+   "artist": "Old Dominion",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/03/80/5d03804d-7089-c875-eb88-85cb1ab15bec/mzaf_1881420362057778683.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-c-world-on-fire",
+   "prompt": "Which 2023 Nate Smith single describes a love that burned down everything around it?",
+   "answer": "World on Fire",
+   "wrong": [
+    "Whiskey on You",
+    "Bulletproof",
+    "One of These Days"
+   ],
+   "song": "World on Fire",
+   "artist": "Nate Smith",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/e3/49/21e349ec-7fc4-9e05-5aaf-7d47f97aaf95/mzaf_6782389861492309844.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-r-hysteria-muse",
+   "prompt": "Which Muse single is carried by one of rock's most recognisable bass riffs and a plea to be let loose?",
+   "answer": "Hysteria",
+   "wrong": [
+    "Time Is Running Out",
+    "Starlight",
+    "Plug In Baby"
+   ],
+   "song": "Hysteria",
+   "artist": "Muse",
+   "year": 2003,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/de/8a/1dde8ac0-8a73-cf53-3a5d-a2c0f5d164e7/mzaf_5926496846307080829.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-r-island-sun",
+   "prompt": "Which Weezer single pictures somewhere nobody is sad and the singer never has to worry?",
+   "answer": "Island in the Sun",
+   "wrong": [
+    "Hash Pipe",
+    "Beverly Hills",
+    "Perfect Situation"
+   ],
+   "song": "Island in the Sun",
+   "artist": "Weezer",
+   "year": 2001,
+   "era": "00s",
+   "difficulty": "easy",
+   "genre": "rock",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/a6/03/52a6032e-39c0-fd3e-555d-ce683f3d9d31/mzaf_7707796819108024384.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-h-follow-leader",
+   "prompt": "Which Eric B. & Rakim track is often held up as the moment rap lyrics got properly complicated?",
+   "answer": "Follow the Leader",
+   "wrong": [
+    "Paid in Full",
+    "I Know You Got Soul",
+    "Microphone Fiend"
+   ],
+   "song": "Follow the Leader",
+   "artist": "Eric B. & Rakim",
+   "year": 1988,
+   "era": "80s",
+   "difficulty": "hard",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/e6/ce/cae6ceb5-56ba-edfb-816a-7a80d1692a9a/mzaf_9804776201664271839.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-h-just-wanna-rock",
+   "prompt": "Which Lil Uzi Vert track turned a Jersey club beat into a 2022 dance craze?",
+   "answer": "Just Wanna Rock",
+   "wrong": [
+    "XO Tour Llif3",
+    "Money Longer",
+    "Endless Fashion"
+   ],
+   "song": "Just Wanna Rock",
+   "artist": "Lil Uzi Vert",
+   "year": 2022,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "hiphop",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/88/0d/fb880d53-897a-3215-08e7-02a921bfa56f/mzaf_14704373119531038328.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-a-how-soon-is-now",
+   "prompt": "Which Smiths song opens on a shimmering tremolo guitar and calls its singer the son and heir of nothing much?",
+   "answer": "How Soon Is Now?",
+   "wrong": [
+    "This Charming Man",
+    "Panic",
+    "Bigmouth Strikes Again"
+   ],
+   "song": "How Soon Is Now?",
+   "artist": "The Smiths",
+   "year": 1985,
+   "era": "80s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/7c/b9/797cb9fe-5a63-b2c2-7121-eca6983667ee/mzaf_4227671507266869327.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-a-no-rain",
+   "prompt": "Which 1993 single is remembered as much for the girl in the bee costume as for the song?",
+   "answer": "No Rain",
+   "wrong": [
+    "Tonight, Tonight",
+    "Today",
+    "Santeria"
+   ],
+   "song": "No Rain",
+   "artist": "Blind Melon",
+   "year": 1993,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/9c/e4/b29ce4f6-0941-407b-4142-e3467b61a6e6/mzaf_10492408241419156996.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-a-interstate",
+   "prompt": "Which Stone Temple Pilots single rides a loping groove and a confession about lying?",
+   "answer": "Interstate Love Song",
+   "wrong": [
+    "Plush",
+    "Vasoline",
+    "Creep"
+   ],
+   "song": "Interstate Love Song",
+   "artist": "Stone Temple Pilots",
+   "year": 1994,
+   "era": "90s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/a1/02/57a102c2-30d3-a201-f488-d240149f3690/mzaf_9729283249699995301.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-a-bad-idea",
+   "prompt": "Which Olivia Rodrigo single talks itself into going back to an ex while admitting it is a mistake?",
+   "answer": "Bad Idea Right?",
+   "wrong": [
+    "Get Him Back!",
+    "Vampire",
+    "Brutal"
+   ],
+   "song": "Bad Idea Right?",
+   "artist": "Olivia Rodrigo",
+   "year": 2023,
+   "era": "20s",
+   "difficulty": "medium",
+   "genre": "alt",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/a4/a8/eda4a89f-53c6-b02d-7d6f-538a54a5f981/mzaf_8747814302721747990.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-d-dont-leave-me",
+   "prompt": "Which 1986 Communards cover became the biggest-selling single in Britain that year?",
+   "answer": "Don't Leave Me This Way",
+   "wrong": [
+    "Never Can Say Goodbye",
+    "So Cold the Night",
+    "Tomorrow"
+   ],
+   "song": "Don't Leave Me This Way",
+   "artist": "The Communards",
+   "year": 1986,
+   "era": "80s",
+   "difficulty": "hard",
+   "genre": "dance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/10/b4/bf10b43e-5167-884e-802a-d3393452e3b1/mzaf_4840152207575629047.plus.aac.p.m4a"
+  },
+  {
+   "id": "cf-c-beer-for-horses",
+   "prompt": "Which Toby Keith duet with Willie Nelson toasts rounding up the bad guys?",
+   "answer": "Beer for My Horses",
+   "wrong": [
+    "Should've Been a Cowboy",
+    "How Do You Like Me Now?!",
+    "Red Solo Cup"
+   ],
+   "song": "Beer for My Horses",
+   "artist": "Toby Keith & Willie Nelson",
+   "year": 2003,
+   "era": "00s",
+   "difficulty": "medium",
+   "genre": "country",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/85/a0/21/85a021be-e687-3f6f-2794-4f73983a7294/mzaf_15073408081868102210.plus.aac.p.m4a"
   }
  ]
 }
